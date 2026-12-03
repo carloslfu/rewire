@@ -421,7 +421,7 @@ fn main(@builtin(workgroup_id) wg: vec3u, @builtin(local_invocation_index) li: u
  * Query and key normalization, position rotation, and the cache write (keys and values as halves).
  * One workgroup per token; 128 threads, one per dimension of a head.
  */
-export function qkRopeKernel(c: KernelConsts) {
+export function qkRopeKernel(c: KernelConsts, keepUnrotated = false) {
   const H = c.cfg.queryHeads, KV = c.cfg.kvHeads, D = c.cfg.headSize, HALF = D / 2;
   const maxCtx = c.cfg.maxContext;
   return /* wgsl */ `
@@ -469,7 +469,7 @@ fn main(@builtin(workgroup_id) wg: vec3u, @builtin(local_invocation_index) d: u3
   for (var h = 0u; h < ${KV}u; h++) {
     let idx = t * ${KV * D}u + h * ${D}u + d;
     let r = norm_rot(k[idx], qkn[${D}u + d], d, pos);
-    kout[idx] = r;
+    ${keepUnrotated ? `kout[pos * ${KV * D}u + h * ${D}u + d] = buf[d];` : "kout[idx] = r;"}
     buf[d] = r;
     workgroupBarrier();
     if (d < ${HALF}u) {

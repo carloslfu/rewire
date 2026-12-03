@@ -162,6 +162,7 @@ export class Conversation {
   readonly forced: GPUBuffer;
   /** Mappable buffers that receive each step's results, read a few steps behind. */
   readonly stage: GPUBuffer[] = [];
+  private capturedKeys?: { firstLayer: number; buffer: GPUBuffer };
   private geometryFloors = new Set<number>();
   private geometryBuffers?: { before: GPUBuffer; after: GPUBuffer };
   private chunkPlan: Dispatch[];
@@ -215,7 +216,7 @@ export class Conversation {
   destroy() {
     for (const b of [this.ct, this.SP, this.x, this.h, this.q, this.k, this.kout, this.v, this.att, this.o,
       this.mid, this.h2, this.act, this.m, this.xn, this.rinv, this.intok, this.tok, this.parts, this.scores,
-      this.cand, this.sampleOut, this.candLp, this.pushes, this.forced, this.lessonZ, ...this.kcache, ...this.vcache, ...this.stage, this.capture,
+      this.cand, this.sampleOut, this.candLp, this.pushes, this.forced, this.lessonZ, ...this.kcache, ...this.vcache, ...this.stage, this.capture, this.capturedKeys?.buffer,
       this.geometryBuffers?.before, this.geometryBuffers?.after, this.insp?.buf, this.insp?.rows, this.insp?.g, this.insp?.u]) b?.destroy();
   }
 
@@ -311,6 +312,34 @@ export class Conversation {
     ];
   }
 
+  /** Capture Qwen's normalized attention keys before position rotation, using the inference pass itself. */
+  enableKeyCapture(firstLayer: number) {
+    if (!Number.isInteger(firstLayer) || firstLayer < 0 || firstLayer >= this.cfg.floors || this.capturedKeys)
+      throw new Error("Invalid attention key capture");
+    const bytes = (this.cfg.floors - firstLayer) * this.context * this.cfg.kvHeads * this.cfg.headSize * 4;
+    this.capturedKeys = { firstLayer, buffer: storage(this.dev, bytes, "pre-rotation attention keys") };
+    this.chunkPlan = this.forwardPlan(8, false);
+    this.stepPlan = this.forwardPlan(1, true);
+  }
+
+  /** Return [layer][position][KV head][dimension] for the requested cached positions. */
+  async readCapturedKeys(start: number, count: number): Promise<Float32Array> {
+    const capture = this.capturedKeys;
+    if (!capture || !Number.isInteger(start) || !Number.isInteger(count) || start < 0 || count < 1 || start + count > this.length)
+      throw new Error("Invalid attention key range");
+    const stride = this.cfg.kvHeads * this.cfg.headSize * 4, layerBytes = count * stride;
+    const layers = this.cfg.floors - capture.firstLayer;
+    const out = this.dev.createBuffer({ size: layers * layerBytes, usage: BU.MAP_READ | BU.COPY_DST });
+    try {
+      const enc = this.dev.createCommandEncoder();
+      for (let l = 0; l < layers; l++)
+        enc.copyBufferToBuffer(capture.buffer, (l * this.context + start) * stride, out, l * layerBytes, layerBytes);
+      this.dev.queue.submit([enc.finish()]);
+      await out.mapAsync(GPUMapMode.READ);
+      return new Float32Array(out.getMappedRange().slice(0));
+    } finally { out.destroy(); }
+  }
+
   /** Where the chunk plan splits after floor L's rotation (the attention map keeps queries there). */
   private ropeAt: number[] = [];
 
@@ -347,8 +376,13 @@ export class Conversation {
       plan.push(this.mm("q", W, H * D, TB, rows, fw.q, this.h, this.q, m.mmUniform(L, "q")));
       plan.push(this.mm("k", W, KV * D, TB, rows, fw.k, this.h, this.k, m.mmUniform(L, "k")));
       plan.push(this.mm("v", W, KV * D, TB, rows, fw.v, this.h, this.v, m.mmUniform(L, "v")));
-      plan.push({ pipeline: rope, group: bind(dev, rope, [this.q, this.k, this.v, fw.qkNorm, m.rope, this.SP,
-        this.kcache[L], this.vcache[L], this.kout]), x: rows });
+      const cap = this.capturedKeys;
+      const keepKeys = cap && L >= cap.firstLayer;
+      const rot = keepKeys ? this.cachePipe("rope-key-capture", c => K.qkRopeKernel(c, true)) : rope;
+      const layerSize = this.context * KV * D * 4;
+      const keysOut = keepKeys ? { buffer: cap.buffer, offset: (L - cap.firstLayer) * layerSize, size: layerSize } : this.kout;
+      plan.push({ pipeline: rot, group: bind(dev, rot, [this.q, this.k, this.v, fw.qkNorm, m.rope, this.SP,
+        this.kcache[L], this.vcache[L], keysOut]), x: rows });
       if (!single) this.ropeAt[L] = plan.length;
       plan.push({ pipeline: attn, group: bind(dev, attn, [this.q, this.kcache[L], this.vcache[L], this.ct, this.SP, uni, this.att]), x: rows, y: H });
       if (this.geometryFloors.has(L)) {

@@ -680,7 +680,162 @@
     "surprise": 0.6801662445068359
    }
   ],
-  "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61"
+  "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61",
+  "episodes": {
+   "8/1": [
+    {
+     "seed": 13,
+     "start": 13,
+     "q": 0.007876355433489579,
+     "seedQ": 0.007876355433489579,
+     "choices": 6
+    },
+    {
+     "seed": 29,
+     "start": 29,
+     "q": 0.007439991507100285,
+     "seedQ": 0.007439991507100285,
+     "choices": 9
+    },
+    {
+     "seed": 43,
+     "start": 37,
+     "q": 0.008555134490676741,
+     "seedQ": 0.005774895685554116,
+     "choices": 7
+    }
+   ],
+   "8/2": [
+    {
+     "seed": 13,
+     "start": 13,
+     "q": 0.007876355433489579,
+     "seedQ": 0.007876355433489579,
+     "choices": 6
+    },
+    {
+     "seed": 29,
+     "start": 29,
+     "q": 0.007439991507100285,
+     "seedQ": 0.007439991507100285,
+     "choices": 9
+    },
+    {
+     "seed": 43,
+     "start": 37,
+     "q": 0.008555134490676741,
+     "seedQ": 0.005774895685554116,
+     "choices": 7
+    }
+   ],
+   "16/1": [
+    {
+     "seed": 29,
+     "start": 29,
+     "q": 0.008632034513475217,
+     "seedQ": 0.008632034513475217,
+     "choices": 22
+    },
+    {
+     "seed": 43,
+     "start": 37,
+     "q": 0.008555134490676741,
+     "seedQ": 0.005774895685554116,
+     "choices": 7
+    }
+   ],
+   "16/2": [
+    {
+     "seed": 29,
+     "start": 29,
+     "q": 0.008632034513475217,
+     "seedQ": 0.008632034513475217,
+     "choices": 22
+    }
+   ],
+   "32/1": [
+    {
+     "seed": 30,
+     "start": 29,
+     "q": 0.008982590096527465,
+     "seedQ": 0.00895030416813114,
+     "choices": 23
+    },
+    {
+     "seed": 43,
+     "start": 37,
+     "q": 0.008555134490676741,
+     "seedQ": 0.005774895685554116,
+     "choices": 7
+    }
+   ],
+   "32/2": [
+    {
+     "seed": 30,
+     "start": 29,
+     "q": 0.008982590096527465,
+     "seedQ": 0.00895030416813114,
+     "choices": 23
+    },
+    {
+     "seed": 43,
+     "start": 37,
+     "q": 0.008555134490676741,
+     "seedQ": 0.005774895685554116,
+     "choices": 7
+    }
+   ],
+   "64/1": [
+    {
+     "seed": 30,
+     "start": 29,
+     "q": 0.008982590096527465,
+     "seedQ": 0.00895030416813114,
+     "choices": 23
+    },
+    {
+     "seed": 43,
+     "start": 37,
+     "q": 0.008555134490676741,
+     "seedQ": 0.005774895685554116,
+     "choices": 7
+    }
+   ],
+   "64/2": [
+    {
+     "seed": 30,
+     "start": 29,
+     "q": 0.008982590096527465,
+     "seedQ": 0.00895030416813114,
+     "choices": 23
+    }
+   ],
+   "128/1": [
+    {
+     "seed": 30,
+     "start": 29,
+     "q": 0.008982590096527465,
+     "seedQ": 0.00895030416813114,
+     "choices": 23
+    },
+    {
+     "seed": 43,
+     "start": 37,
+     "q": 0.008555134490676741,
+     "seedQ": 0.005774895685554116,
+     "choices": 7
+    }
+   ],
+   "128/2": [
+    {
+     "seed": 30,
+     "start": 29,
+     "q": 0.008982590096527465,
+     "seedQ": 0.00895030416813114,
+     "choices": 23
+    }
+   ]
+  }
  },
  {
   "text": "Mara filled the kettle and set it on the stove. A porter walked the empty platform. She took two cups from the shelf.\n\nHe switched off the lights and locked the gate. Across town, the last train pulled out of the station. When the water boiled, she poured the tea.",
@@ -1363,7 +1518,111 @@
     "surprise": 0.693572998046875
    }
   ],
-  "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61"
+  "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61",
+  "episodes": {
+   "8/1": [
+    {
+     "seed": 13,
+     "start": 11,
+     "q": 0.008786379631339325,
+     "seedQ": 0.0076198679678709524,
+     "choices": 6
+    },
+    {
+     "seed": 25,
+     "start": 19,
+     "q": 0.008071329545404127,
+     "seedQ": 0.002899433038753285,
+     "choices": 7
+    },
+    {
+     "seed": 37,
+     "start": 28,
+     "q": 0.00709820291624616,
+     "seedQ": 0.00678649868428749,
+     "choices": 11
+    },
+    {
+     "seed": 49,
+     "start": 37,
+     "q": 0.00778487674314704,
+     "seedQ": 0.004550129587571616,
+     "choices": 14
+    }
+   ],
+   "8/2": [
+    {
+     "seed": 13,
+     "start": 11,
+     "q": 0.008786379631339325,
+     "seedQ": 0.0076198679678709524,
+     "choices": 6
+    },
+    {
+     "seed": 37,
+     "start": 35,
+     "q": 0.007346484253434704,
+     "seedQ": 0.0071631096460690324,
+     "choices": 19
+    }
+   ],
+   "16/1": [
+    {
+     "seed": 37,
+     "start": 36,
+     "q": 0.00675556118110604,
+     "seedQ": 0.006702093188041824,
+     "choices": 30
+    }
+   ],
+   "16/2": [
+    {
+     "seed": 37,
+     "start": 36,
+     "q": 0.00675556118110604,
+     "seedQ": 0.006702093188041824,
+     "choices": 30
+    }
+   ],
+   "32/1": [
+    {
+     "seed": 37,
+     "start": 36,
+     "q": 0.00675556118110604,
+     "seedQ": 0.006702093188041824,
+     "choices": 30
+    }
+   ],
+   "32/2": [
+    {
+     "seed": 37,
+     "start": 36,
+     "q": 0.00675556118110604,
+     "seedQ": 0.006702093188041824,
+     "choices": 30
+    }
+   ],
+   "64/1": [
+    {
+     "seed": 37,
+     "start": 36,
+     "q": 0.00675556118110604,
+     "seedQ": 0.006702093188041824,
+     "choices": 30
+    }
+   ],
+   "64/2": [],
+   "128/1": [
+    {
+     "seed": 37,
+     "start": 36,
+     "q": 0.00675556118110604,
+     "seedQ": 0.006702093188041824,
+     "choices": 30
+    }
+   ],
+   "128/2": []
+  }
  },
  {
   "text": "The light was blue. The light was blue. The light was blue. The light was blue. The light was apricot. The light was apricot. The light was apricot.",
@@ -1783,6 +2042,11249 @@
     "surprise": 0.027181625366210938
    }
   ],
-  "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61"
+  "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61",
+  "episodes": {
+   "8/1": [
+    {
+     "seed": 20,
+     "start": 11,
+     "q": 0.008051439088978887,
+     "seedQ": 0.004492796951970857,
+     "choices": 13
+    }
+   ],
+   "8/2": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ],
+   "16/1": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ],
+   "16/2": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ],
+   "32/1": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ],
+   "32/2": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ],
+   "64/1": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ],
+   "64/2": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ],
+   "128/1": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ],
+   "128/2": [
+    {
+     "seed": 23,
+     "start": 11,
+     "q": 0.00790708683562509,
+     "seedQ": 0.005403506295036498,
+     "choices": 16
+    }
+   ]
+  }
+ },
+ {
+  "text": "At six every morning, Lena unlocked the ticket booth, counted the coins in the drawer, and set the brass ferry key on its hook. On Friday she counted the coins twice. The hook was empty. She checked the drawer under the receipt rolls and the pockets of yesterday's coat. Outside, the first passengers were lining up with their bicycles.\n\nThe man at the front of the queue took off one glove to check his watch. Lena knew his bicycle by the shopping bag tied over its torn saddle. Usually he bought his ticket without getting off. Today he put a foot on the ground and asked if there was anything he could do. She gave him a piece of chalk and asked him to put the departure time on the board. That bought her another minute.\n\nHer phone rang. It was her father, calling from the slip across the river. He asked whether she could see the red canoe. She stepped onto the landing. A child was kneeling in the bow, holding a paddle too big for him. The current was taking him sideways under the footbridge.\n\nFor a moment she thought the child was waving. Then the paddle came down flat on the water, and she heard the hollow slap a little after she saw it. Her father was still talking. She put the phone on the counter without hanging up. From the little black speaker his voice went on asking whether she had heard him.\n\nLena ran past the ticket window. The boatman had already untied his skiff. She climbed in and pointed under the bridge, where the tip of the paddle kept flashing in the shade. When they came alongside, the boy handed her the paddle first, as if he had borrowed it and was bringing it back.\n\nThey brought the canoe back on a short rope. On the way the boy told Lena that the painter had been tied, he was sure of it. She thought he meant a man with a brush until he pointed to the wet rope at his feet. His grandfather had taught him the word. He was trying very hard to tell the story in the right order.\n\nOn the landing, the man with the covered saddle was holding the gate open. Someone had taken the chalk from him. Instead of a departure time the board said WAIT HERE. The passengers had put their bicycles against the rail to leave a path. Only when the boy was on the steps did Lena notice how cold her hands were.\n\nBy half past seven the boy was eating toast in the booth. His mother sat beside him with both hands around a paper cup. From the phone on the counter came the sound of gulls. Her father had left his own phone on the wall at the far slip. She picked hers up, said that everyone was safe, and waited until he came back to answer.\n\nLena opened the drawer to make change for the first crossing. There, caught in the fold of a roll of tickets, was the brass key. She left it there a moment longer.",
+  "tokens": [
+   {
+    "text": "At",
+    "bytes": [
+     65,
+     116
+    ],
+    "id": 1655,
+    "surprise": null
+   },
+   {
+    "text": " six",
+    "bytes": [
+     32,
+     115,
+     105,
+     120
+    ],
+    "id": 4743,
+    "surprise": 14.043095588684082
+   },
+   {
+    "text": " every",
+    "bytes": [
+     32,
+     101,
+     118,
+     101,
+     114,
+     121
+    ],
+    "id": 1449,
+    "surprise": 11.251031875610352
+   },
+   {
+    "text": " morning",
+    "bytes": [
+     32,
+     109,
+     111,
+     114,
+     110,
+     105,
+     110,
+     103
+    ],
+    "id": 6556,
+    "surprise": 2.8452110290527344
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 0.14574241638183594
+   },
+   {
+    "text": " Lena",
+    "bytes": [
+     32,
+     76,
+     101,
+     110,
+     97
+    ],
+    "id": 81062,
+    "surprise": 10.208507537841797
+   },
+   {
+    "text": " unlocked",
+    "bytes": [
+     32,
+     117,
+     110,
+     108,
+     111,
+     99,
+     107,
+     101,
+     100
+    ],
+    "id": 35618,
+    "surprise": 11.852422714233398
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.9476776123046875
+   },
+   {
+    "text": " ticket",
+    "bytes": [
+     32,
+     116,
+     105,
+     99,
+     107,
+     101,
+     116
+    ],
+    "id": 11727,
+    "surprise": 10.993792533874512
+   },
+   {
+    "text": " booth",
+    "bytes": [
+     32,
+     98,
+     111,
+     111,
+     116,
+     104
+    ],
+    "id": 35406,
+    "surprise": 3.11777400970459
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 1.7254772186279297
+   },
+   {
+    "text": " counted",
+    "bytes": [
+     32,
+     99,
+     111,
+     117,
+     110,
+     116,
+     101,
+     100
+    ],
+    "id": 29994,
+    "surprise": 6.251142501831055
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.42023658752441406
+   },
+   {
+    "text": " coins",
+    "bytes": [
+     32,
+     99,
+     111,
+     105,
+     110,
+     115
+    ],
+    "id": 18762,
+    "surprise": 4.539237976074219
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 2.249814987182617
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.546722412109375
+   },
+   {
+    "text": " drawer",
+    "bytes": [
+     32,
+     100,
+     114,
+     97,
+     119,
+     101,
+     114
+    ],
+    "id": 26482,
+    "surprise": 4.262369155883789
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 0.2586650848388672
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 0.12810707092285156
+   },
+   {
+    "text": " set",
+    "bytes": [
+     32,
+     115,
+     101,
+     116
+    ],
+    "id": 738,
+    "surprise": 4.65822696685791
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 1.3020992279052734
+   },
+   {
+    "text": " brass",
+    "bytes": [
+     32,
+     98,
+     114,
+     97,
+     115,
+     115
+    ],
+    "id": 36038,
+    "surprise": 9.235445022583008
+   },
+   {
+    "text": " ferry",
+    "bytes": [
+     32,
+     102,
+     101,
+     114,
+     114,
+     121
+    ],
+    "id": 51550,
+    "surprise": 11.692375183105469
+   },
+   {
+    "text": " key",
+    "bytes": [
+     32,
+     107,
+     101,
+     121
+    ],
+    "id": 1376,
+    "surprise": 8.172147750854492
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 2.541579246520996
+   },
+   {
+    "text": " its",
+    "bytes": [
+     32,
+     105,
+     116,
+     115
+    ],
+    "id": 1181,
+    "surprise": 4.2841949462890625
+   },
+   {
+    "text": " hook",
+    "bytes": [
+     32,
+     104,
+     111,
+     111,
+     107
+    ],
+    "id": 9704,
+    "surprise": 4.496560096740723
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.19985198974609375
+   },
+   {
+    "text": " On",
+    "bytes": [
+     32,
+     79,
+     110
+    ],
+    "id": 1913,
+    "surprise": 4.610462188720703
+   },
+   {
+    "text": " Friday",
+    "bytes": [
+     32,
+     70,
+     114,
+     105,
+     100,
+     97,
+     121
+    ],
+    "id": 6602,
+    "surprise": 6.729097366333008
+   },
+   {
+    "text": " she",
+    "bytes": [
+     32,
+     115,
+     104,
+     101
+    ],
+    "id": 1340,
+    "surprise": 3.194478988647461
+   },
+   {
+    "text": " counted",
+    "bytes": [
+     32,
+     99,
+     111,
+     117,
+     110,
+     116,
+     101,
+     100
+    ],
+    "id": 29994,
+    "surprise": 3.709263801574707
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.4639434814453125
+   },
+   {
+    "text": " coins",
+    "bytes": [
+     32,
+     99,
+     111,
+     105,
+     110,
+     115
+    ],
+    "id": 18762,
+    "surprise": 0.2795829772949219
+   },
+   {
+    "text": " twice",
+    "bytes": [
+     32,
+     116,
+     119,
+     105,
+     99,
+     101
+    ],
+    "id": 10917,
+    "surprise": 5.050433158874512
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.9987831115722656
+   },
+   {
+    "text": " The",
+    "bytes": [
+     32,
+     84,
+     104,
+     101
+    ],
+    "id": 576,
+    "surprise": 2.137277603149414
+   },
+   {
+    "text": " hook",
+    "bytes": [
+     32,
+     104,
+     111,
+     111,
+     107
+    ],
+    "id": 9704,
+    "surprise": 8.19551944732666
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 1.9405040740966797
+   },
+   {
+    "text": " empty",
+    "bytes": [
+     32,
+     101,
+     109,
+     112,
+     116,
+     121
+    ],
+    "id": 4287,
+    "surprise": 6.587643623352051
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.560302734375
+   },
+   {
+    "text": " She",
+    "bytes": [
+     32,
+     83,
+     104,
+     101
+    ],
+    "id": 2932,
+    "surprise": 1.758798599243164
+   },
+   {
+    "text": " checked",
+    "bytes": [
+     32,
+     99,
+     104,
+     101,
+     99,
+     107,
+     101,
+     100
+    ],
+    "id": 10067,
+    "surprise": 5.606846809387207
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.41300010681152344
+   },
+   {
+    "text": " drawer",
+    "bytes": [
+     32,
+     100,
+     114,
+     97,
+     119,
+     101,
+     114
+    ],
+    "id": 26482,
+    "surprise": 2.4713850021362305
+   },
+   {
+    "text": " under",
+    "bytes": [
+     32,
+     117,
+     110,
+     100,
+     101,
+     114
+    ],
+    "id": 1212,
+    "surprise": 8.336685180664062
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.8322544097900391
+   },
+   {
+    "text": " receipt",
+    "bytes": [
+     32,
+     114,
+     101,
+     99,
+     101,
+     105,
+     112,
+     116
+    ],
+    "id": 22567,
+    "surprise": 9.840240478515625
+   },
+   {
+    "text": " rolls",
+    "bytes": [
+     32,
+     114,
+     111,
+     108,
+     108,
+     115
+    ],
+    "id": 27373,
+    "surprise": 16.598058700561523
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 2.0899925231933594
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 5.10115909576416
+   },
+   {
+    "text": " pockets",
+    "bytes": [
+     32,
+     112,
+     111,
+     99,
+     107,
+     101,
+     116,
+     115
+    ],
+    "id": 29178,
+    "surprise": 10.971366882324219
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 0.8459205627441406
+   },
+   {
+    "text": " yesterday",
+    "bytes": [
+     32,
+     121,
+     101,
+     115,
+     116,
+     101,
+     114,
+     100,
+     97,
+     121
+    ],
+    "id": 13671,
+    "surprise": 10.162303924560547
+   },
+   {
+    "text": "'s",
+    "bytes": [
+     39,
+     115
+    ],
+    "id": 594,
+    "surprise": 0.18973159790039062
+   },
+   {
+    "text": " coat",
+    "bytes": [
+     32,
+     99,
+     111,
+     97,
+     116
+    ],
+    "id": 22875,
+    "surprise": 4.281089782714844
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.5689125061035156
+   },
+   {
+    "text": " Outside",
+    "bytes": [
+     32,
+     79,
+     117,
+     116,
+     115,
+     105,
+     100,
+     101
+    ],
+    "id": 41151,
+    "surprise": 8.93283748626709
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 1.1873607635498047
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.2338409423828125
+   },
+   {
+    "text": " first",
+    "bytes": [
+     32,
+     102,
+     105,
+     114,
+     115,
+     116
+    ],
+    "id": 1156,
+    "surprise": 5.2865190505981445
+   },
+   {
+    "text": " passengers",
+    "bytes": [
+     32,
+     112,
+     97,
+     115,
+     115,
+     101,
+     110,
+     103,
+     101,
+     114,
+     115
+    ],
+    "id": 22172,
+    "surprise": 9.686467170715332
+   },
+   {
+    "text": " were",
+    "bytes": [
+     32,
+     119,
+     101,
+     114,
+     101
+    ],
+    "id": 1033,
+    "surprise": 2.4343223571777344
+   },
+   {
+    "text": " lining",
+    "bytes": [
+     32,
+     108,
+     105,
+     110,
+     105,
+     110,
+     103
+    ],
+    "id": 35371,
+    "surprise": 8.198833465576172
+   },
+   {
+    "text": " up",
+    "bytes": [
+     32,
+     117,
+     112
+    ],
+    "id": 705,
+    "surprise": 0.029737472534179688
+   },
+   {
+    "text": " with",
+    "bytes": [
+     32,
+     119,
+     105,
+     116,
+     104
+    ],
+    "id": 448,
+    "surprise": 4.476526260375977
+   },
+   {
+    "text": " their",
+    "bytes": [
+     32,
+     116,
+     104,
+     101,
+     105,
+     114
+    ],
+    "id": 862,
+    "surprise": 1.9511699676513672
+   },
+   {
+    "text": " bicycles",
+    "bytes": [
+     32,
+     98,
+     105,
+     99,
+     121,
+     99,
+     108,
+     101,
+     115
+    ],
+    "id": 72861,
+    "surprise": 4.164213180541992
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 6.8199462890625
+   },
+   {
+    "text": "The",
+    "bytes": [
+     84,
+     104,
+     101
+    ],
+    "id": 785,
+    "surprise": 2.4994258880615234
+   },
+   {
+    "text": " man",
+    "bytes": [
+     32,
+     109,
+     97,
+     110
+    ],
+    "id": 883,
+    "surprise": 8.524284362792969
+   },
+   {
+    "text": " at",
+    "bytes": [
+     32,
+     97,
+     116
+    ],
+    "id": 518,
+    "surprise": 3.731472969055176
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.04580497741699219
+   },
+   {
+    "text": " front",
+    "bytes": [
+     32,
+     102,
+     114,
+     111,
+     110,
+     116
+    ],
+    "id": 4065,
+    "surprise": 4.06771183013916
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 1.6827068328857422
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.010669708251953125
+   },
+   {
+    "text": " queue",
+    "bytes": [
+     32,
+     113,
+     117,
+     101,
+     117,
+     101
+    ],
+    "id": 7177,
+    "surprise": 4.401817321777344
+   },
+   {
+    "text": " took",
+    "bytes": [
+     32,
+     116,
+     111,
+     111,
+     107
+    ],
+    "id": 3867,
+    "surprise": 5.151622772216797
+   },
+   {
+    "text": " off",
+    "bytes": [
+     32,
+     111,
+     102,
+     102
+    ],
+    "id": 1007,
+    "surprise": 2.007427215576172
+   },
+   {
+    "text": " one",
+    "bytes": [
+     32,
+     111,
+     110,
+     101
+    ],
+    "id": 825,
+    "surprise": 5.699637413024902
+   },
+   {
+    "text": " glove",
+    "bytes": [
+     32,
+     103,
+     108,
+     111,
+     118,
+     101
+    ],
+    "id": 55420,
+    "surprise": 7.496472358703613
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 4.537055969238281
+   },
+   {
+    "text": " check",
+    "bytes": [
+     32,
+     99,
+     104,
+     101,
+     99,
+     107
+    ],
+    "id": 1779,
+    "surprise": 4.021759986877441
+   },
+   {
+    "text": " his",
+    "bytes": [
+     32,
+     104,
+     105,
+     115
+    ],
+    "id": 806,
+    "surprise": 2.1681880950927734
+   },
+   {
+    "text": " watch",
+    "bytes": [
+     32,
+     119,
+     97,
+     116,
+     99,
+     104
+    ],
+    "id": 3736,
+    "surprise": 3.41831111907959
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.33933258056640625
+   },
+   {
+    "text": " Lena",
+    "bytes": [
+     32,
+     76,
+     101,
+     110,
+     97
+    ],
+    "id": 81062,
+    "surprise": 2.371662139892578
+   },
+   {
+    "text": " knew",
+    "bytes": [
+     32,
+     107,
+     110,
+     101,
+     119
+    ],
+    "id": 6876,
+    "surprise": 5.120000839233398
+   },
+   {
+    "text": " his",
+    "bytes": [
+     32,
+     104,
+     105,
+     115
+    ],
+    "id": 806,
+    "surprise": 5.011022567749023
+   },
+   {
+    "text": " bicycle",
+    "bytes": [
+     32,
+     98,
+     105,
+     99,
+     121,
+     99,
+     108,
+     101
+    ],
+    "id": 34986,
+    "surprise": 10.220305442810059
+   },
+   {
+    "text": " by",
+    "bytes": [
+     32,
+     98,
+     121
+    ],
+    "id": 553,
+    "surprise": 8.751472473144531
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 2.694032669067383
+   },
+   {
+    "text": " shopping",
+    "bytes": [
+     32,
+     115,
+     104,
+     111,
+     112,
+     112,
+     105,
+     110,
+     103
+    ],
+    "id": 11919,
+    "surprise": 12.58344841003418
+   },
+   {
+    "text": " bag",
+    "bytes": [
+     32,
+     98,
+     97,
+     103
+    ],
+    "id": 8968,
+    "surprise": 3.1302194595336914
+   },
+   {
+    "text": " tied",
+    "bytes": [
+     32,
+     116,
+     105,
+     101,
+     100
+    ],
+    "id": 17339,
+    "surprise": 8.273710250854492
+   },
+   {
+    "text": " over",
+    "bytes": [
+     32,
+     111,
+     118,
+     101,
+     114
+    ],
+    "id": 916,
+    "surprise": 6.153070449829102
+   },
+   {
+    "text": " its",
+    "bytes": [
+     32,
+     105,
+     116,
+     115
+    ],
+    "id": 1181,
+    "surprise": 1.9059772491455078
+   },
+   {
+    "text": " torn",
+    "bytes": [
+     32,
+     116,
+     111,
+     114,
+     110
+    ],
+    "id": 21145,
+    "surprise": 14.31904125213623
+   },
+   {
+    "text": " saddle",
+    "bytes": [
+     32,
+     115,
+     97,
+     100,
+     100,
+     108,
+     101
+    ],
+    "id": 60758,
+    "surprise": 6.311548233032227
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.12598228454589844
+   },
+   {
+    "text": " Usually",
+    "bytes": [
+     32,
+     85,
+     115,
+     117,
+     97,
+     108,
+     108,
+     121
+    ],
+    "id": 32967,
+    "surprise": 10.172992706298828
+   },
+   {
+    "text": " he",
+    "bytes": [
+     32,
+     104,
+     101
+    ],
+    "id": 566,
+    "surprise": 3.0835838317871094
+   },
+   {
+    "text": " bought",
+    "bytes": [
+     32,
+     98,
+     111,
+     117,
+     103,
+     104,
+     116
+    ],
+    "id": 10788,
+    "surprise": 6.3999481201171875
+   },
+   {
+    "text": " his",
+    "bytes": [
+     32,
+     104,
+     105,
+     115
+    ],
+    "id": 806,
+    "surprise": 3.425649642944336
+   },
+   {
+    "text": " ticket",
+    "bytes": [
+     32,
+     116,
+     105,
+     99,
+     107,
+     101,
+     116
+    ],
+    "id": 11727,
+    "surprise": 4.199928283691406
+   },
+   {
+    "text": " without",
+    "bytes": [
+     32,
+     119,
+     105,
+     116,
+     104,
+     111,
+     117,
+     116
+    ],
+    "id": 2041,
+    "surprise": 5.827895164489746
+   },
+   {
+    "text": " getting",
+    "bytes": [
+     32,
+     103,
+     101,
+     116,
+     116,
+     105,
+     110,
+     103
+    ],
+    "id": 3709,
+    "surprise": 6.660076141357422
+   },
+   {
+    "text": " off",
+    "bytes": [
+     32,
+     111,
+     102,
+     102
+    ],
+    "id": 1007,
+    "surprise": 3.1621646881103516
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.2829456329345703
+   },
+   {
+    "text": " Today",
+    "bytes": [
+     32,
+     84,
+     111,
+     100,
+     97,
+     121
+    ],
+    "id": 11201,
+    "surprise": 2.6146697998046875
+   },
+   {
+    "text": " he",
+    "bytes": [
+     32,
+     104,
+     101
+    ],
+    "id": 566,
+    "surprise": 1.5414581298828125
+   },
+   {
+    "text": " put",
+    "bytes": [
+     32,
+     112,
+     117,
+     116
+    ],
+    "id": 2182,
+    "surprise": 4.433356285095215
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 3.4310245513916016
+   },
+   {
+    "text": " foot",
+    "bytes": [
+     32,
+     102,
+     111,
+     111,
+     116
+    ],
+    "id": 4478,
+    "surprise": 5.858583450317383
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 1.2254962921142578
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.05222511291503906
+   },
+   {
+    "text": " ground",
+    "bytes": [
+     32,
+     103,
+     114,
+     111,
+     117,
+     110,
+     100
+    ],
+    "id": 4910,
+    "surprise": 1.2935218811035156
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 2.2286911010742188
+   },
+   {
+    "text": " asked",
+    "bytes": [
+     32,
+     97,
+     115,
+     107,
+     101,
+     100
+    ],
+    "id": 4588,
+    "surprise": 4.488376617431641
+   },
+   {
+    "text": " if",
+    "bytes": [
+     32,
+     105,
+     102
+    ],
+    "id": 421,
+    "surprise": 1.9344768524169922
+   },
+   {
+    "text": " there",
+    "bytes": [
+     32,
+     116,
+     104,
+     101,
+     114,
+     101
+    ],
+    "id": 1052,
+    "surprise": 2.98565673828125
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 0.1936321258544922
+   },
+   {
+    "text": " anything",
+    "bytes": [
+     32,
+     97,
+     110,
+     121,
+     116,
+     104,
+     105,
+     110,
+     103
+    ],
+    "id": 4113,
+    "surprise": 3.853862762451172
+   },
+   {
+    "text": " he",
+    "bytes": [
+     32,
+     104,
+     101
+    ],
+    "id": 566,
+    "surprise": 2.4717674255371094
+   },
+   {
+    "text": " could",
+    "bytes": [
+     32,
+     99,
+     111,
+     117,
+     108,
+     100
+    ],
+    "id": 1410,
+    "surprise": 0.1276397705078125
+   },
+   {
+    "text": " do",
+    "bytes": [
+     32,
+     100,
+     111
+    ],
+    "id": 653,
+    "surprise": 2.270395278930664
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.0479354858398438
+   },
+   {
+    "text": " She",
+    "bytes": [
+     32,
+     83,
+     104,
+     101
+    ],
+    "id": 2932,
+    "surprise": 3.11653995513916
+   },
+   {
+    "text": " gave",
+    "bytes": [
+     32,
+     103,
+     97,
+     118,
+     101
+    ],
+    "id": 6551,
+    "surprise": 3.583918571472168
+   },
+   {
+    "text": " him",
+    "bytes": [
+     32,
+     104,
+     105,
+     109
+    ],
+    "id": 1435,
+    "surprise": 0.04985618591308594
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 0.5332832336425781
+   },
+   {
+    "text": " piece",
+    "bytes": [
+     32,
+     112,
+     105,
+     101,
+     99,
+     101
+    ],
+    "id": 6573,
+    "surprise": 4.860784530639648
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 0.0030536651611328125
+   },
+   {
+    "text": " chalk",
+    "bytes": [
+     32,
+     99,
+     104,
+     97,
+     108,
+     107
+    ],
+    "id": 42359,
+    "surprise": 6.151850700378418
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 1.4650688171386719
+   },
+   {
+    "text": " asked",
+    "bytes": [
+     32,
+     97,
+     115,
+     107,
+     101,
+     100
+    ],
+    "id": 4588,
+    "surprise": 2.6506996154785156
+   },
+   {
+    "text": " him",
+    "bytes": [
+     32,
+     104,
+     105,
+     109
+    ],
+    "id": 1435,
+    "surprise": 0.7252044677734375
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 0.18216896057128906
+   },
+   {
+    "text": " put",
+    "bytes": [
+     32,
+     112,
+     117,
+     116
+    ],
+    "id": 2182,
+    "surprise": 2.4128055572509766
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 1.5105113983154297
+   },
+   {
+    "text": " departure",
+    "bytes": [
+     32,
+     100,
+     101,
+     112,
+     97,
+     114,
+     116,
+     117,
+     114,
+     101
+    ],
+    "id": 24915,
+    "surprise": 10.434122085571289
+   },
+   {
+    "text": " time",
+    "bytes": [
+     32,
+     116,
+     105,
+     109,
+     101
+    ],
+    "id": 882,
+    "surprise": 1.4350032806396484
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 0.47907257080078125
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.28618431091308594
+   },
+   {
+    "text": " board",
+    "bytes": [
+     32,
+     98,
+     111,
+     97,
+     114,
+     100
+    ],
+    "id": 4479,
+    "surprise": 2.2028656005859375
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.3840618133544922
+   },
+   {
+    "text": " That",
+    "bytes": [
+     32,
+     84,
+     104,
+     97,
+     116
+    ],
+    "id": 2938,
+    "surprise": 4.776599884033203
+   },
+   {
+    "text": " bought",
+    "bytes": [
+     32,
+     98,
+     111,
+     117,
+     103,
+     104,
+     116
+    ],
+    "id": 10788,
+    "surprise": 12.547466278076172
+   },
+   {
+    "text": " her",
+    "bytes": [
+     32,
+     104,
+     101,
+     114
+    ],
+    "id": 1059,
+    "surprise": 11.122190475463867
+   },
+   {
+    "text": " another",
+    "bytes": [
+     32,
+     97,
+     110,
+     111,
+     116,
+     104,
+     101,
+     114
+    ],
+    "id": 2441,
+    "surprise": 8.648938179016113
+   },
+   {
+    "text": " minute",
+    "bytes": [
+     32,
+     109,
+     105,
+     110,
+     117,
+     116,
+     101
+    ],
+    "id": 9383,
+    "surprise": 6.441462516784668
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 1.7714118957519531
+   },
+   {
+    "text": "Her",
+    "bytes": [
+     72,
+     101,
+     114
+    ],
+    "id": 20705,
+    "surprise": 5.95362663269043
+   },
+   {
+    "text": " phone",
+    "bytes": [
+     32,
+     112,
+     104,
+     111,
+     110,
+     101
+    ],
+    "id": 4540,
+    "surprise": 8.0313081741333
+   },
+   {
+    "text": " rang",
+    "bytes": [
+     32,
+     114,
+     97,
+     110,
+     103
+    ],
+    "id": 42100,
+    "surprise": 1.1526508331298828
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.1902408599853516
+   },
+   {
+    "text": " It",
+    "bytes": [
+     32,
+     73,
+     116
+    ],
+    "id": 1084,
+    "surprise": 2.125143051147461
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 0.0728759765625
+   },
+   {
+    "text": " her",
+    "bytes": [
+     32,
+     104,
+     101,
+     114
+    ],
+    "id": 1059,
+    "surprise": 3.245769500732422
+   },
+   {
+    "text": " father",
+    "bytes": [
+     32,
+     102,
+     97,
+     116,
+     104,
+     101,
+     114
+    ],
+    "id": 6981,
+    "surprise": 3.2601585388183594
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 1.228363037109375
+   },
+   {
+    "text": " calling",
+    "bytes": [
+     32,
+     99,
+     97,
+     108,
+     108,
+     105,
+     110,
+     103
+    ],
+    "id": 8098,
+    "surprise": 3.512017250061035
+   },
+   {
+    "text": " from",
+    "bytes": [
+     32,
+     102,
+     114,
+     111,
+     109
+    ],
+    "id": 504,
+    "surprise": 1.1858386993408203
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.6880588531494141
+   },
+   {
+    "text": " slip",
+    "bytes": [
+     32,
+     115,
+     108,
+     105,
+     112
+    ],
+    "id": 21134,
+    "surprise": 10.746850967407227
+   },
+   {
+    "text": " across",
+    "bytes": [
+     32,
+     97,
+     99,
+     114,
+     111,
+     115,
+     115
+    ],
+    "id": 3941,
+    "surprise": 14.118377685546875
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.02980804443359375
+   },
+   {
+    "text": " river",
+    "bytes": [
+     32,
+     114,
+     105,
+     118,
+     101,
+     114
+    ],
+    "id": 14796,
+    "surprise": 1.552215576171875
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.2536659240722656
+   },
+   {
+    "text": " He",
+    "bytes": [
+     32,
+     72,
+     101
+    ],
+    "id": 1260,
+    "surprise": 2.0264205932617188
+   },
+   {
+    "text": " asked",
+    "bytes": [
+     32,
+     97,
+     115,
+     107,
+     101,
+     100
+    ],
+    "id": 4588,
+    "surprise": 1.5345954895019531
+   },
+   {
+    "text": " whether",
+    "bytes": [
+     32,
+     119,
+     104,
+     101,
+     116,
+     104,
+     101,
+     114
+    ],
+    "id": 3425,
+    "surprise": 5.352602958679199
+   },
+   {
+    "text": " she",
+    "bytes": [
+     32,
+     115,
+     104,
+     101
+    ],
+    "id": 1340,
+    "surprise": 1.3047504425048828
+   },
+   {
+    "text": " could",
+    "bytes": [
+     32,
+     99,
+     111,
+     117,
+     108,
+     100
+    ],
+    "id": 1410,
+    "surprise": 1.6443004608154297
+   },
+   {
+    "text": " see",
+    "bytes": [
+     32,
+     115,
+     101,
+     101
+    ],
+    "id": 1490,
+    "surprise": 5.1134185791015625
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.5152263641357422
+   },
+   {
+    "text": " red",
+    "bytes": [
+     32,
+     114,
+     101,
+     100
+    ],
+    "id": 2518,
+    "surprise": 7.517165184020996
+   },
+   {
+    "text": " canoe",
+    "bytes": [
+     32,
+     99,
+     97,
+     110,
+     111,
+     101
+    ],
+    "id": 83489,
+    "surprise": 9.754738807678223
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.6288089752197266
+   },
+   {
+    "text": " She",
+    "bytes": [
+     32,
+     83,
+     104,
+     101
+    ],
+    "id": 2932,
+    "surprise": 1.0222663879394531
+   },
+   {
+    "text": " stepped",
+    "bytes": [
+     32,
+     115,
+     116,
+     101,
+     112,
+     112,
+     101,
+     100
+    ],
+    "id": 24326,
+    "surprise": 10.357532501220703
+   },
+   {
+    "text": " onto",
+    "bytes": [
+     32,
+     111,
+     110,
+     116,
+     111
+    ],
+    "id": 8630,
+    "surprise": 3.1083202362060547
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.15511512756347656
+   },
+   {
+    "text": " landing",
+    "bytes": [
+     32,
+     108,
+     97,
+     110,
+     100,
+     105,
+     110,
+     103
+    ],
+    "id": 20327,
+    "surprise": 7.570498466491699
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.7004241943359375
+   },
+   {
+    "text": " A",
+    "bytes": [
+     32,
+     65
+    ],
+    "id": 362,
+    "surprise": 4.542398452758789
+   },
+   {
+    "text": " child",
+    "bytes": [
+     32,
+     99,
+     104,
+     105,
+     108,
+     100
+    ],
+    "id": 1682,
+    "surprise": 3.580860137939453
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 1.268545150756836
+   },
+   {
+    "text": " kneeling",
+    "bytes": [
+     32,
+     107,
+     110,
+     101,
+     101,
+     108,
+     105,
+     110,
+     103
+    ],
+    "id": 99015,
+    "surprise": 9.052606582641602
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 2.8122119903564453
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.24042510986328125
+   },
+   {
+    "text": " bow",
+    "bytes": [
+     32,
+     98,
+     111,
+     119
+    ],
+    "id": 15273,
+    "surprise": 6.582573890686035
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 1.3832130432128906
+   },
+   {
+    "text": " holding",
+    "bytes": [
+     32,
+     104,
+     111,
+     108,
+     100,
+     105,
+     110,
+     103
+    ],
+    "id": 9963,
+    "surprise": 2.6676130294799805
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 0.3066692352294922
+   },
+   {
+    "text": " paddle",
+    "bytes": [
+     32,
+     112,
+     97,
+     100,
+     100,
+     108,
+     101
+    ],
+    "id": 39303,
+    "surprise": 5.892062187194824
+   },
+   {
+    "text": " too",
+    "bytes": [
+     32,
+     116,
+     111,
+     111
+    ],
+    "id": 2238,
+    "surprise": 13.072897911071777
+   },
+   {
+    "text": " big",
+    "bytes": [
+     32,
+     98,
+     105,
+     103
+    ],
+    "id": 2409,
+    "surprise": 3.2904109954833984
+   },
+   {
+    "text": " for",
+    "bytes": [
+     32,
+     102,
+     111,
+     114
+    ],
+    "id": 369,
+    "surprise": 0.3058147430419922
+   },
+   {
+    "text": " him",
+    "bytes": [
+     32,
+     104,
+     105,
+     109
+    ],
+    "id": 1435,
+    "surprise": 2.1169815063476562
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.16956710815429688
+   },
+   {
+    "text": " The",
+    "bytes": [
+     32,
+     84,
+     104,
+     101
+    ],
+    "id": 576,
+    "surprise": 1.3260021209716797
+   },
+   {
+    "text": " current",
+    "bytes": [
+     32,
+     99,
+     117,
+     114,
+     114,
+     101,
+     110,
+     116
+    ],
+    "id": 1482,
+    "surprise": 7.381349563598633
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 0.46973419189453125
+   },
+   {
+    "text": " taking",
+    "bytes": [
+     32,
+     116,
+     97,
+     107,
+     105,
+     110,
+     103
+    ],
+    "id": 4633,
+    "surprise": 6.797731399536133
+   },
+   {
+    "text": " him",
+    "bytes": [
+     32,
+     104,
+     105,
+     109
+    ],
+    "id": 1435,
+    "surprise": 0.742767333984375
+   },
+   {
+    "text": " sideways",
+    "bytes": [
+     32,
+     115,
+     105,
+     100,
+     101,
+     119,
+     97,
+     121,
+     115
+    ],
+    "id": 73729,
+    "surprise": 7.018984794616699
+   },
+   {
+    "text": " under",
+    "bytes": [
+     32,
+     117,
+     110,
+     100,
+     101,
+     114
+    ],
+    "id": 1212,
+    "surprise": 9.891057014465332
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.11857032775878906
+   },
+   {
+    "text": " foot",
+    "bytes": [
+     32,
+     102,
+     111,
+     111,
+     116
+    ],
+    "id": 4478,
+    "surprise": 7.547033309936523
+   },
+   {
+    "text": "bridge",
+    "bytes": [
+     98,
+     114,
+     105,
+     100,
+     103,
+     101
+    ],
+    "id": 13709,
+    "surprise": 5.101716995239258
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 1.3918209075927734
+   },
+   {
+    "text": "For",
+    "bytes": [
+     70,
+     111,
+     114
+    ],
+    "id": 2461,
+    "surprise": 6.848780632019043
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 2.4462623596191406
+   },
+   {
+    "text": " moment",
+    "bytes": [
+     32,
+     109,
+     111,
+     109,
+     101,
+     110,
+     116
+    ],
+    "id": 4445,
+    "surprise": 1.0808067321777344
+   },
+   {
+    "text": " she",
+    "bytes": [
+     32,
+     115,
+     104,
+     101
+    ],
+    "id": 1340,
+    "surprise": 2.6887664794921875
+   },
+   {
+    "text": " thought",
+    "bytes": [
+     32,
+     116,
+     104,
+     111,
+     117,
+     103,
+     104,
+     116
+    ],
+    "id": 3381,
+    "surprise": 1.918252944946289
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 1.982574462890625
+   },
+   {
+    "text": " child",
+    "bytes": [
+     32,
+     99,
+     104,
+     105,
+     108,
+     100
+    ],
+    "id": 1682,
+    "surprise": 1.2095680236816406
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 0.43360137939453125
+   },
+   {
+    "text": " waving",
+    "bytes": [
+     32,
+     119,
+     97,
+     118,
+     105,
+     110,
+     103
+    ],
+    "id": 63111,
+    "surprise": 5.807096481323242
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.5827751159667969
+   },
+   {
+    "text": " Then",
+    "bytes": [
+     32,
+     84,
+     104,
+     101,
+     110
+    ],
+    "id": 5005,
+    "surprise": 1.7725830078125
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 2.6752586364746094
+   },
+   {
+    "text": " paddle",
+    "bytes": [
+     32,
+     112,
+     97,
+     100,
+     100,
+     108,
+     101
+    ],
+    "id": 39303,
+    "surprise": 4.304635047912598
+   },
+   {
+    "text": " came",
+    "bytes": [
+     32,
+     99,
+     97,
+     109,
+     101
+    ],
+    "id": 3697,
+    "surprise": 4.078726768493652
+   },
+   {
+    "text": " down",
+    "bytes": [
+     32,
+     100,
+     111,
+     119,
+     110
+    ],
+    "id": 1495,
+    "surprise": 1.898794174194336
+   },
+   {
+    "text": " flat",
+    "bytes": [
+     32,
+     102,
+     108,
+     97,
+     116
+    ],
+    "id": 10063,
+    "surprise": 8.079980850219727
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 2.1781883239746094
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.12323951721191406
+   },
+   {
+    "text": " water",
+    "bytes": [
+     32,
+     119,
+     97,
+     116,
+     101,
+     114
+    ],
+    "id": 3015,
+    "surprise": 2.716472625732422
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 1.5377330780029297
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 0.3592529296875
+   },
+   {
+    "text": " she",
+    "bytes": [
+     32,
+     115,
+     104,
+     101
+    ],
+    "id": 1340,
+    "surprise": 1.457672119140625
+   },
+   {
+    "text": " heard",
+    "bytes": [
+     32,
+     104,
+     101,
+     97,
+     114,
+     100
+    ],
+    "id": 6617,
+    "surprise": 4.711328506469727
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.7550926208496094
+   },
+   {
+    "text": " hollow",
+    "bytes": [
+     32,
+     104,
+     111,
+     108,
+     108,
+     111,
+     119
+    ],
+    "id": 41802,
+    "surprise": 9.900341033935547
+   },
+   {
+    "text": " slap",
+    "bytes": [
+     32,
+     115,
+     108,
+     97,
+     112
+    ],
+    "id": 50052,
+    "surprise": 10.12216567993164
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 8.22858715057373
+   },
+   {
+    "text": " little",
+    "bytes": [
+     32,
+     108,
+     105,
+     116,
+     116,
+     108,
+     101
+    ],
+    "id": 2632,
+    "surprise": 3.7077226638793945
+   },
+   {
+    "text": " after",
+    "bytes": [
+     32,
+     97,
+     102,
+     116,
+     101,
+     114
+    ],
+    "id": 1283,
+    "surprise": 4.1449480056762695
+   },
+   {
+    "text": " she",
+    "bytes": [
+     32,
+     115,
+     104,
+     101
+    ],
+    "id": 1340,
+    "surprise": 4.719814300537109
+   },
+   {
+    "text": " saw",
+    "bytes": [
+     32,
+     115,
+     97,
+     119
+    ],
+    "id": 5485,
+    "surprise": 3.3587894439697266
+   },
+   {
+    "text": " it",
+    "bytes": [
+     32,
+     105,
+     116
+    ],
+    "id": 432,
+    "surprise": 2.756502151489258
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.3051605224609375
+   },
+   {
+    "text": " Her",
+    "bytes": [
+     32,
+     72,
+     101,
+     114
+    ],
+    "id": 6252,
+    "surprise": 5.084433555603027
+   },
+   {
+    "text": " father",
+    "bytes": [
+     32,
+     102,
+     97,
+     116,
+     104,
+     101,
+     114
+    ],
+    "id": 6981,
+    "surprise": 0.7315292358398438
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 2.175954818725586
+   },
+   {
+    "text": " still",
+    "bytes": [
+     32,
+     115,
+     116,
+     105,
+     108,
+     108
+    ],
+    "id": 2058,
+    "surprise": 4.522322654724121
+   },
+   {
+    "text": " talking",
+    "bytes": [
+     32,
+     116,
+     97,
+     108,
+     107,
+     105,
+     110,
+     103
+    ],
+    "id": 7404,
+    "surprise": 2.617168426513672
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.3053016662597656
+   },
+   {
+    "text": " She",
+    "bytes": [
+     32,
+     83,
+     104,
+     101
+    ],
+    "id": 2932,
+    "surprise": 0.9811000823974609
+   },
+   {
+    "text": " put",
+    "bytes": [
+     32,
+     112,
+     117,
+     116
+    ],
+    "id": 2182,
+    "surprise": 3.4227476119995117
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.7300205230712891
+   },
+   {
+    "text": " phone",
+    "bytes": [
+     32,
+     112,
+     104,
+     111,
+     110,
+     101
+    ],
+    "id": 4540,
+    "surprise": 0.7366523742675781
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 0.9073028564453125
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.1298828125
+   },
+   {
+    "text": " counter",
+    "bytes": [
+     32,
+     99,
+     111,
+     117,
+     110,
+     116,
+     101,
+     114
+    ],
+    "id": 5546,
+    "surprise": 4.243476867675781
+   },
+   {
+    "text": " without",
+    "bytes": [
+     32,
+     119,
+     105,
+     116,
+     104,
+     111,
+     117,
+     116
+    ],
+    "id": 2041,
+    "surprise": 7.810403823852539
+   },
+   {
+    "text": " hanging",
+    "bytes": [
+     32,
+     104,
+     97,
+     110,
+     103,
+     105,
+     110,
+     103
+    ],
+    "id": 20704,
+    "surprise": 9.891581535339355
+   },
+   {
+    "text": " up",
+    "bytes": [
+     32,
+     117,
+     112
+    ],
+    "id": 705,
+    "surprise": 0.17766380310058594
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.7979297637939453
+   },
+   {
+    "text": " From",
+    "bytes": [
+     32,
+     70,
+     114,
+     111,
+     109
+    ],
+    "id": 5542,
+    "surprise": 7.110827445983887
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.3736705780029297
+   },
+   {
+    "text": " little",
+    "bytes": [
+     32,
+     108,
+     105,
+     116,
+     116,
+     108,
+     101
+    ],
+    "id": 2632,
+    "surprise": 7.656586647033691
+   },
+   {
+    "text": " black",
+    "bytes": [
+     32,
+     98,
+     108,
+     97,
+     99,
+     107
+    ],
+    "id": 3691,
+    "surprise": 4.088319778442383
+   },
+   {
+    "text": " speaker",
+    "bytes": [
+     32,
+     115,
+     112,
+     101,
+     97,
+     107,
+     101,
+     114
+    ],
+    "id": 18601,
+    "surprise": 13.393118858337402
+   },
+   {
+    "text": " his",
+    "bytes": [
+     32,
+     104,
+     105,
+     115
+    ],
+    "id": 806,
+    "surprise": 12.269569396972656
+   },
+   {
+    "text": " voice",
+    "bytes": [
+     32,
+     118,
+     111,
+     105,
+     99,
+     101
+    ],
+    "id": 7743,
+    "surprise": 0.4161357879638672
+   },
+   {
+    "text": " went",
+    "bytes": [
+     32,
+     119,
+     101,
+     110,
+     116
+    ],
+    "id": 3937,
+    "surprise": 5.138607025146484
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 2.3746891021728516
+   },
+   {
+    "text": " asking",
+    "bytes": [
+     32,
+     97,
+     115,
+     107,
+     105,
+     110,
+     103
+    ],
+    "id": 10161,
+    "surprise": 12.332469940185547
+   },
+   {
+    "text": " whether",
+    "bytes": [
+     32,
+     119,
+     104,
+     101,
+     116,
+     104,
+     101,
+     114
+    ],
+    "id": 3425,
+    "surprise": 3.705367088317871
+   },
+   {
+    "text": " she",
+    "bytes": [
+     32,
+     115,
+     104,
+     101
+    ],
+    "id": 1340,
+    "surprise": 0.35137939453125
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 2.8304901123046875
+   },
+   {
+    "text": " heard",
+    "bytes": [
+     32,
+     104,
+     101,
+     97,
+     114,
+     100
+    ],
+    "id": 6617,
+    "surprise": 3.253826141357422
+   },
+   {
+    "text": " him",
+    "bytes": [
+     32,
+     104,
+     105,
+     109
+    ],
+    "id": 1435,
+    "surprise": 3.7789077758789062
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 1.418020248413086
+   },
+   {
+    "text": "L",
+    "bytes": [
+     76
+    ],
+    "id": 43,
+    "surprise": 2.019641876220703
+   },
+   {
+    "text": "ena",
+    "bytes": [
+     101,
+     110,
+     97
+    ],
+    "id": 7157,
+    "surprise": 0.016866683959960938
+   },
+   {
+    "text": " ran",
+    "bytes": [
+     32,
+     114,
+     97,
+     110
+    ],
+    "id": 10613,
+    "surprise": 6.818315505981445
+   },
+   {
+    "text": " past",
+    "bytes": [
+     32,
+     112,
+     97,
+     115,
+     116
+    ],
+    "id": 3267,
+    "surprise": 5.746553421020508
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.042377471923828125
+   },
+   {
+    "text": " ticket",
+    "bytes": [
+     32,
+     116,
+     105,
+     99,
+     107,
+     101,
+     116
+    ],
+    "id": 11727,
+    "surprise": 4.588198661804199
+   },
+   {
+    "text": " window",
+    "bytes": [
+     32,
+     119,
+     105,
+     110,
+     100,
+     111,
+     119
+    ],
+    "id": 3241,
+    "surprise": 6.285549163818359
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.6935062408447266
+   },
+   {
+    "text": " The",
+    "bytes": [
+     32,
+     84,
+     104,
+     101
+    ],
+    "id": 576,
+    "surprise": 0.8258914947509766
+   },
+   {
+    "text": " boat",
+    "bytes": [
+     32,
+     98,
+     111,
+     97,
+     116
+    ],
+    "id": 15328,
+    "surprise": 7.0571441650390625
+   },
+   {
+    "text": "man",
+    "bytes": [
+     109,
+     97,
+     110
+    ],
+    "id": 1515,
+    "surprise": 5.206935882568359
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 1.817962646484375
+   },
+   {
+    "text": " already",
+    "bytes": [
+     32,
+     97,
+     108,
+     114,
+     101,
+     97,
+     100,
+     121
+    ],
+    "id": 2669,
+    "surprise": 2.424825668334961
+   },
+   {
+    "text": " unt",
+    "bytes": [
+     32,
+     117,
+     110,
+     116
+    ],
+    "id": 13065,
+    "surprise": 7.964404106140137
+   },
+   {
+    "text": "ied",
+    "bytes": [
+     105,
+     101,
+     100
+    ],
+    "id": 1122,
+    "surprise": 0.0062084197998046875
+   },
+   {
+    "text": " his",
+    "bytes": [
+     32,
+     104,
+     105,
+     115
+    ],
+    "id": 806,
+    "surprise": 1.2072162628173828
+   },
+   {
+    "text": " sk",
+    "bytes": [
+     32,
+     115,
+     107
+    ],
+    "id": 1901,
+    "surprise": 9.038928985595703
+   },
+   {
+    "text": "iff",
+    "bytes": [
+     105,
+     102,
+     102
+    ],
+    "id": 3092,
+    "surprise": 1.4468441009521484
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.9361476898193359
+   },
+   {
+    "text": " She",
+    "bytes": [
+     32,
+     83,
+     104,
+     101
+    ],
+    "id": 2932,
+    "surprise": 1.9617938995361328
+   },
+   {
+    "text": " climbed",
+    "bytes": [
+     32,
+     99,
+     108,
+     105,
+     109,
+     98,
+     101,
+     100
+    ],
+    "id": 44419,
+    "surprise": 4.909494400024414
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 7.740203857421875
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 2.212923049926758
+   },
+   {
+    "text": " pointed",
+    "bytes": [
+     32,
+     112,
+     111,
+     105,
+     110,
+     116,
+     101,
+     100
+    ],
+    "id": 14283,
+    "surprise": 7.433282852172852
+   },
+   {
+    "text": " under",
+    "bytes": [
+     32,
+     117,
+     110,
+     100,
+     101,
+     114
+    ],
+    "id": 1212,
+    "surprise": 13.046889305114746
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.03453254699707031
+   },
+   {
+    "text": " bridge",
+    "bytes": [
+     32,
+     98,
+     114,
+     105,
+     100,
+     103,
+     101
+    ],
+    "id": 14164,
+    "surprise": 2.9971160888671875
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 2.6574764251708984
+   },
+   {
+    "text": " where",
+    "bytes": [
+     32,
+     119,
+     104,
+     101,
+     114,
+     101
+    ],
+    "id": 1380,
+    "surprise": 1.8428401947021484
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.23323631286621094
+   },
+   {
+    "text": " tip",
+    "bytes": [
+     32,
+     116,
+     105,
+     112
+    ],
+    "id": 11552,
+    "surprise": 8.347114562988281
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 0.1777973175048828
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.3683643341064453
+   },
+   {
+    "text": " paddle",
+    "bytes": [
+     32,
+     112,
+     97,
+     100,
+     100,
+     108,
+     101
+    ],
+    "id": 39303,
+    "surprise": 6.832144737243652
+   },
+   {
+    "text": " kept",
+    "bytes": [
+     32,
+     107,
+     101,
+     112,
+     116
+    ],
+    "id": 8604,
+    "surprise": 7.071057319641113
+   },
+   {
+    "text": " flashing",
+    "bytes": [
+     32,
+     102,
+     108,
+     97,
+     115,
+     104,
+     105,
+     110,
+     103
+    ],
+    "id": 49757,
+    "surprise": 7.8361663818359375
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 2.367441177368164
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.024587631225585938
+   },
+   {
+    "text": " shade",
+    "bytes": [
+     32,
+     115,
+     104,
+     97,
+     100,
+     101
+    ],
+    "id": 27501,
+    "surprise": 9.004725456237793
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.2866058349609375
+   },
+   {
+    "text": " When",
+    "bytes": [
+     32,
+     87,
+     104,
+     101,
+     110
+    ],
+    "id": 3197,
+    "surprise": 4.631648063659668
+   },
+   {
+    "text": " they",
+    "bytes": [
+     32,
+     116,
+     104,
+     101,
+     121
+    ],
+    "id": 807,
+    "surprise": 4.818753242492676
+   },
+   {
+    "text": " came",
+    "bytes": [
+     32,
+     99,
+     97,
+     109,
+     101
+    ],
+    "id": 3697,
+    "surprise": 2.690725326538086
+   },
+   {
+    "text": " alongside",
+    "bytes": [
+     32,
+     97,
+     108,
+     111,
+     110,
+     103,
+     115,
+     105,
+     100,
+     101
+    ],
+    "id": 16263,
+    "surprise": 7.662769317626953
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 0.162994384765625
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.4359283447265625
+   },
+   {
+    "text": " boy",
+    "bytes": [
+     32,
+     98,
+     111,
+     121
+    ],
+    "id": 8171,
+    "surprise": 3.7191295623779297
+   },
+   {
+    "text": " handed",
+    "bytes": [
+     32,
+     104,
+     97,
+     110,
+     100,
+     101,
+     100
+    ],
+    "id": 22593,
+    "surprise": 7.460797309875488
+   },
+   {
+    "text": " her",
+    "bytes": [
+     32,
+     104,
+     101,
+     114
+    ],
+    "id": 1059,
+    "surprise": 1.6448097229003906
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.9614028930664062
+   },
+   {
+    "text": " paddle",
+    "bytes": [
+     32,
+     112,
+     97,
+     100,
+     100,
+     108,
+     101
+    ],
+    "id": 39303,
+    "surprise": 0.28583717346191406
+   },
+   {
+    "text": " first",
+    "bytes": [
+     32,
+     102,
+     105,
+     114,
+     115,
+     116
+    ],
+    "id": 1156,
+    "surprise": 9.031486511230469
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 1.6107330322265625
+   },
+   {
+    "text": " as",
+    "bytes": [
+     32,
+     97,
+     115
+    ],
+    "id": 438,
+    "surprise": 5.506389617919922
+   },
+   {
+    "text": " if",
+    "bytes": [
+     32,
+     105,
+     102
+    ],
+    "id": 421,
+    "surprise": 0.23328208923339844
+   },
+   {
+    "text": " he",
+    "bytes": [
+     32,
+     104,
+     101
+    ],
+    "id": 566,
+    "surprise": 1.5679054260253906
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 1.4031448364257812
+   },
+   {
+    "text": " borrowed",
+    "bytes": [
+     32,
+     98,
+     111,
+     114,
+     114,
+     111,
+     119,
+     101,
+     100
+    ],
+    "id": 45564,
+    "surprise": 8.738543510437012
+   },
+   {
+    "text": " it",
+    "bytes": [
+     32,
+     105,
+     116
+    ],
+    "id": 432,
+    "surprise": 0.048053741455078125
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 5.279282569885254
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 2.1800880432128906
+   },
+   {
+    "text": " bringing",
+    "bytes": [
+     32,
+     98,
+     114,
+     105,
+     110,
+     103,
+     105,
+     110,
+     103
+    ],
+    "id": 12678,
+    "surprise": 6.555276870727539
+   },
+   {
+    "text": " it",
+    "bytes": [
+     32,
+     105,
+     116
+    ],
+    "id": 432,
+    "surprise": 0.3251914978027344
+   },
+   {
+    "text": " back",
+    "bytes": [
+     32,
+     98,
+     97,
+     99,
+     107
+    ],
+    "id": 1182,
+    "surprise": 0.3092517852783203
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 1.6928787231445312
+   },
+   {
+    "text": "They",
+    "bytes": [
+     84,
+     104,
+     101,
+     121
+    ],
+    "id": 6865,
+    "surprise": 4.452628135681152
+   },
+   {
+    "text": " brought",
+    "bytes": [
+     32,
+     98,
+     114,
+     111,
+     117,
+     103,
+     104,
+     116
+    ],
+    "id": 7117,
+    "surprise": 6.324853897094727
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.4051170349121094
+   },
+   {
+    "text": " canoe",
+    "bytes": [
+     32,
+     99,
+     97,
+     110,
+     111,
+     101
+    ],
+    "id": 83489,
+    "surprise": 0.9204959869384766
+   },
+   {
+    "text": " back",
+    "bytes": [
+     32,
+     98,
+     97,
+     99,
+     107
+    ],
+    "id": 1182,
+    "surprise": 1.469655990600586
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 4.852975845336914
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 5.40838623046875
+   },
+   {
+    "text": " short",
+    "bytes": [
+     32,
+     115,
+     104,
+     111,
+     114,
+     116
+    ],
+    "id": 2805,
+    "surprise": 5.585328102111816
+   },
+   {
+    "text": " rope",
+    "bytes": [
+     32,
+     114,
+     111,
+     112,
+     101
+    ],
+    "id": 33420,
+    "surprise": 3.921663284301758
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.44428443908691406
+   },
+   {
+    "text": " On",
+    "bytes": [
+     32,
+     79,
+     110
+    ],
+    "id": 1913,
+    "surprise": 6.126774787902832
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.06995010375976562
+   },
+   {
+    "text": " way",
+    "bytes": [
+     32,
+     119,
+     97,
+     121
+    ],
+    "id": 1616,
+    "surprise": 2.730963706970215
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 3.2919979095458984
+   },
+   {
+    "text": " boy",
+    "bytes": [
+     32,
+     98,
+     111,
+     121
+    ],
+    "id": 8171,
+    "surprise": 1.862131118774414
+   },
+   {
+    "text": " told",
+    "bytes": [
+     32,
+     116,
+     111,
+     108,
+     100
+    ],
+    "id": 3229,
+    "surprise": 4.504306793212891
+   },
+   {
+    "text": " Lena",
+    "bytes": [
+     32,
+     76,
+     101,
+     110,
+     97
+    ],
+    "id": 81062,
+    "surprise": 5.526079177856445
+   },
+   {
+    "text": " that",
+    "bytes": [
+     32,
+     116,
+     104,
+     97,
+     116
+    ],
+    "id": 429,
+    "surprise": 1.1364459991455078
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 1.2914371490478516
+   },
+   {
+    "text": " painter",
+    "bytes": [
+     32,
+     112,
+     97,
+     105,
+     110,
+     116,
+     101,
+     114
+    ],
+    "id": 29481,
+    "surprise": 8.779902458190918
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 0.9014949798583984
+   },
+   {
+    "text": " been",
+    "bytes": [
+     32,
+     98,
+     101,
+     101,
+     110
+    ],
+    "id": 1012,
+    "surprise": 1.6260757446289062
+   },
+   {
+    "text": " tied",
+    "bytes": [
+     32,
+     116,
+     105,
+     101,
+     100
+    ],
+    "id": 17339,
+    "surprise": 8.917582511901855
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 4.770725250244141
+   },
+   {
+    "text": " he",
+    "bytes": [
+     32,
+     104,
+     101
+    ],
+    "id": 566,
+    "surprise": 7.036041259765625
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 1.7389450073242188
+   },
+   {
+    "text": " sure",
+    "bytes": [
+     32,
+     115,
+     117,
+     114,
+     101
+    ],
+    "id": 2704,
+    "surprise": 5.934243202209473
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 1.7815227508544922
+   },
+   {
+    "text": " it",
+    "bytes": [
+     32,
+     105,
+     116
+    ],
+    "id": 432,
+    "surprise": 0.44466209411621094
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.9758396148681641
+   },
+   {
+    "text": " She",
+    "bytes": [
+     32,
+     83,
+     104,
+     101
+    ],
+    "id": 2932,
+    "surprise": 2.000764846801758
+   },
+   {
+    "text": " thought",
+    "bytes": [
+     32,
+     116,
+     104,
+     111,
+     117,
+     103,
+     104,
+     116
+    ],
+    "id": 3381,
+    "surprise": 3.8845081329345703
+   },
+   {
+    "text": " he",
+    "bytes": [
+     32,
+     104,
+     101
+    ],
+    "id": 566,
+    "surprise": 2.10308837890625
+   },
+   {
+    "text": " meant",
+    "bytes": [
+     32,
+     109,
+     101,
+     97,
+     110,
+     116
+    ],
+    "id": 8791,
+    "surprise": 4.723428726196289
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 1.627389907836914
+   },
+   {
+    "text": " man",
+    "bytes": [
+     32,
+     109,
+     97,
+     110
+    ],
+    "id": 883,
+    "surprise": 2.4919939041137695
+   },
+   {
+    "text": " with",
+    "bytes": [
+     32,
+     119,
+     105,
+     116,
+     104
+    ],
+    "id": 448,
+    "surprise": 2.1142921447753906
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 0.11024665832519531
+   },
+   {
+    "text": " brush",
+    "bytes": [
+     32,
+     98,
+     114,
+     117,
+     115,
+     104
+    ],
+    "id": 15625,
+    "surprise": 3.6093692779541016
+   },
+   {
+    "text": " until",
+    "bytes": [
+     32,
+     117,
+     110,
+     116,
+     105,
+     108
+    ],
+    "id": 3080,
+    "surprise": 10.72908878326416
+   },
+   {
+    "text": " he",
+    "bytes": [
+     32,
+     104,
+     101
+    ],
+    "id": 566,
+    "surprise": 2.4319381713867188
+   },
+   {
+    "text": " pointed",
+    "bytes": [
+     32,
+     112,
+     111,
+     105,
+     110,
+     116,
+     101,
+     100
+    ],
+    "id": 14283,
+    "surprise": 4.183172225952148
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 3.317768096923828
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.6593570709228516
+   },
+   {
+    "text": " wet",
+    "bytes": [
+     32,
+     119,
+     101,
+     116
+    ],
+    "id": 14401,
+    "surprise": 9.016151428222656
+   },
+   {
+    "text": " rope",
+    "bytes": [
+     32,
+     114,
+     111,
+     112,
+     101
+    ],
+    "id": 33420,
+    "surprise": 7.0379486083984375
+   },
+   {
+    "text": " at",
+    "bytes": [
+     32,
+     97,
+     116
+    ],
+    "id": 518,
+    "surprise": 5.333691596984863
+   },
+   {
+    "text": " his",
+    "bytes": [
+     32,
+     104,
+     105,
+     115
+    ],
+    "id": 806,
+    "surprise": 2.2707576751708984
+   },
+   {
+    "text": " feet",
+    "bytes": [
+     32,
+     102,
+     101,
+     101,
+     116
+    ],
+    "id": 7541,
+    "surprise": 1.08966064453125
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.6780929565429688
+   },
+   {
+    "text": " His",
+    "bytes": [
+     32,
+     72,
+     105,
+     115
+    ],
+    "id": 5301,
+    "surprise": 4.558843612670898
+   },
+   {
+    "text": " grandfather",
+    "bytes": [
+     32,
+     103,
+     114,
+     97,
+     110,
+     100,
+     102,
+     97,
+     116,
+     104,
+     101,
+     114
+    ],
+    "id": 37850,
+    "surprise": 7.945443153381348
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 1.6035022735595703
+   },
+   {
+    "text": " taught",
+    "bytes": [
+     32,
+     116,
+     97,
+     117,
+     103,
+     104,
+     116
+    ],
+    "id": 15599,
+    "surprise": 5.082004547119141
+   },
+   {
+    "text": " him",
+    "bytes": [
+     32,
+     104,
+     105,
+     109
+    ],
+    "id": 1435,
+    "surprise": 0.013975143432617188
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 3.4218215942382812
+   },
+   {
+    "text": " word",
+    "bytes": [
+     32,
+     119,
+     111,
+     114,
+     100
+    ],
+    "id": 3409,
+    "surprise": 9.546817779541016
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.6833972930908203
+   },
+   {
+    "text": " He",
+    "bytes": [
+     32,
+     72,
+     101
+    ],
+    "id": 1260,
+    "surprise": 1.8291339874267578
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 1.9506397247314453
+   },
+   {
+    "text": " trying",
+    "bytes": [
+     32,
+     116,
+     114,
+     121,
+     105,
+     110,
+     103
+    ],
+    "id": 4460,
+    "surprise": 5.9342451095581055
+   },
+   {
+    "text": " very",
+    "bytes": [
+     32,
+     118,
+     101,
+     114,
+     121
+    ],
+    "id": 1602,
+    "surprise": 7.273785591125488
+   },
+   {
+    "text": " hard",
+    "bytes": [
+     32,
+     104,
+     97,
+     114,
+     100
+    ],
+    "id": 2588,
+    "surprise": 0.000804901123046875
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 0.5891551971435547
+   },
+   {
+    "text": " tell",
+    "bytes": [
+     32,
+     116,
+     101,
+     108,
+     108
+    ],
+    "id": 3291,
+    "surprise": 2.814838409423828
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.27877235412597656
+   },
+   {
+    "text": " story",
+    "bytes": [
+     32,
+     115,
+     116,
+     111,
+     114,
+     121
+    ],
+    "id": 3364,
+    "surprise": 3.083963394165039
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 4.824462890625
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 2.181882858276367
+   },
+   {
+    "text": " right",
+    "bytes": [
+     32,
+     114,
+     105,
+     103,
+     104,
+     116
+    ],
+    "id": 1290,
+    "surprise": 3.3344860076904297
+   },
+   {
+    "text": " order",
+    "bytes": [
+     32,
+     111,
+     114,
+     100,
+     101,
+     114
+    ],
+    "id": 1973,
+    "surprise": 7.496393203735352
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 0.28989219665527344
+   },
+   {
+    "text": "On",
+    "bytes": [
+     79,
+     110
+    ],
+    "id": 1925,
+    "surprise": 5.746249198913574
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.18511199951171875
+   },
+   {
+    "text": " landing",
+    "bytes": [
+     32,
+     108,
+     97,
+     110,
+     100,
+     105,
+     110,
+     103
+    ],
+    "id": 20327,
+    "surprise": 8.244643211364746
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 0.2512474060058594
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.4758892059326172
+   },
+   {
+    "text": " man",
+    "bytes": [
+     32,
+     109,
+     97,
+     110
+    ],
+    "id": 883,
+    "surprise": 1.7156600952148438
+   },
+   {
+    "text": " with",
+    "bytes": [
+     32,
+     119,
+     105,
+     116,
+     104
+    ],
+    "id": 448,
+    "surprise": 2.556570053100586
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.009778976440429688
+   },
+   {
+    "text": " covered",
+    "bytes": [
+     32,
+     99,
+     111,
+     118,
+     101,
+     114,
+     101,
+     100
+    ],
+    "id": 9761,
+    "surprise": 10.918540000915527
+   },
+   {
+    "text": " saddle",
+    "bytes": [
+     32,
+     115,
+     97,
+     100,
+     100,
+     108,
+     101
+    ],
+    "id": 60758,
+    "surprise": 8.861109733581543
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 0.6728363037109375
+   },
+   {
+    "text": " holding",
+    "bytes": [
+     32,
+     104,
+     111,
+     108,
+     100,
+     105,
+     110,
+     103
+    ],
+    "id": 9963,
+    "surprise": 4.45159912109375
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 1.5866527557373047
+   },
+   {
+    "text": " gate",
+    "bytes": [
+     32,
+     103,
+     97,
+     116,
+     101
+    ],
+    "id": 18126,
+    "surprise": 6.849784851074219
+   },
+   {
+    "text": " open",
+    "bytes": [
+     32,
+     111,
+     112,
+     101,
+     110
+    ],
+    "id": 1787,
+    "surprise": 4.75385856628418
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.18993568420410156
+   },
+   {
+    "text": " Someone",
+    "bytes": [
+     32,
+     83,
+     111,
+     109,
+     101,
+     111,
+     110,
+     101
+    ],
+    "id": 34172,
+    "surprise": 8.113985061645508
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 0.8854656219482422
+   },
+   {
+    "text": " taken",
+    "bytes": [
+     32,
+     116,
+     97,
+     107,
+     101,
+     110
+    ],
+    "id": 4429,
+    "surprise": 2.2884140014648438
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.7460155487060547
+   },
+   {
+    "text": " chalk",
+    "bytes": [
+     32,
+     99,
+     104,
+     97,
+     108,
+     107
+    ],
+    "id": 42359,
+    "surprise": 6.919999122619629
+   },
+   {
+    "text": " from",
+    "bytes": [
+     32,
+     102,
+     114,
+     111,
+     109
+    ],
+    "id": 504,
+    "surprise": 0.4575328826904297
+   },
+   {
+    "text": " him",
+    "bytes": [
+     32,
+     104,
+     105,
+     109
+    ],
+    "id": 1435,
+    "surprise": 6.761021614074707
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.5581016540527344
+   },
+   {
+    "text": " Instead",
+    "bytes": [
+     32,
+     73,
+     110,
+     115,
+     116,
+     101,
+     97,
+     100
+    ],
+    "id": 12090,
+    "surprise": 8.084930419921875
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 0.22688674926757812
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 1.9494800567626953
+   },
+   {
+    "text": " departure",
+    "bytes": [
+     32,
+     100,
+     101,
+     112,
+     97,
+     114,
+     116,
+     117,
+     114,
+     101
+    ],
+    "id": 24915,
+    "surprise": 6.949590682983398
+   },
+   {
+    "text": " time",
+    "bytes": [
+     32,
+     116,
+     105,
+     109,
+     101
+    ],
+    "id": 882,
+    "surprise": 0.5245876312255859
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 4.851097106933594
+   },
+   {
+    "text": " board",
+    "bytes": [
+     32,
+     98,
+     111,
+     97,
+     114,
+     100
+    ],
+    "id": 4479,
+    "surprise": 1.2720527648925781
+   },
+   {
+    "text": " said",
+    "bytes": [
+     32,
+     115,
+     97,
+     105,
+     100
+    ],
+    "id": 1053,
+    "surprise": 1.9885368347167969
+   },
+   {
+    "text": " WAIT",
+    "bytes": [
+     32,
+     87,
+     65,
+     73,
+     84
+    ],
+    "id": 54390,
+    "surprise": 12.682611465454102
+   },
+   {
+    "text": " HERE",
+    "bytes": [
+     32,
+     72,
+     69,
+     82,
+     69
+    ],
+    "id": 19249,
+    "surprise": 6.1739349365234375
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.42466163635253906
+   },
+   {
+    "text": " The",
+    "bytes": [
+     32,
+     84,
+     104,
+     101
+    ],
+    "id": 576,
+    "surprise": 1.0627479553222656
+   },
+   {
+    "text": " passengers",
+    "bytes": [
+     32,
+     112,
+     97,
+     115,
+     115,
+     101,
+     110,
+     103,
+     101,
+     114,
+     115
+    ],
+    "id": 22172,
+    "surprise": 5.508593559265137
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 2.111083984375
+   },
+   {
+    "text": " put",
+    "bytes": [
+     32,
+     112,
+     117,
+     116
+    ],
+    "id": 2182,
+    "surprise": 4.681943893432617
+   },
+   {
+    "text": " their",
+    "bytes": [
+     32,
+     116,
+     104,
+     101,
+     105,
+     114
+    ],
+    "id": 862,
+    "surprise": 1.4001617431640625
+   },
+   {
+    "text": " bicycles",
+    "bytes": [
+     32,
+     98,
+     105,
+     99,
+     121,
+     99,
+     108,
+     101,
+     115
+    ],
+    "id": 72861,
+    "surprise": 1.4477348327636719
+   },
+   {
+    "text": " against",
+    "bytes": [
+     32,
+     97,
+     103,
+     97,
+     105,
+     110,
+     115,
+     116
+    ],
+    "id": 2348,
+    "surprise": 7.988446235656738
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.030462265014648438
+   },
+   {
+    "text": " rail",
+    "bytes": [
+     32,
+     114,
+     97,
+     105,
+     108
+    ],
+    "id": 13569,
+    "surprise": 4.444982528686523
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 4.966030120849609
+   },
+   {
+    "text": " leave",
+    "bytes": [
+     32,
+     108,
+     101,
+     97,
+     118,
+     101
+    ],
+    "id": 5274,
+    "surprise": 4.435445785522461
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 7.176298141479492
+   },
+   {
+    "text": " path",
+    "bytes": [
+     32,
+     112,
+     97,
+     116,
+     104
+    ],
+    "id": 1815,
+    "surprise": 2.8259029388427734
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.0718841552734375
+   },
+   {
+    "text": " Only",
+    "bytes": [
+     32,
+     79,
+     110,
+     108,
+     121
+    ],
+    "id": 8278,
+    "surprise": 6.245055198669434
+   },
+   {
+    "text": " when",
+    "bytes": [
+     32,
+     119,
+     104,
+     101,
+     110
+    ],
+    "id": 979,
+    "surprise": 5.65681266784668
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.42899322509765625
+   },
+   {
+    "text": " boy",
+    "bytes": [
+     32,
+     98,
+     111,
+     121
+    ],
+    "id": 8171,
+    "surprise": 3.412059783935547
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 3.238880157470703
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 3.028768539428711
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.2635021209716797
+   },
+   {
+    "text": " steps",
+    "bytes": [
+     32,
+     115,
+     116,
+     101,
+     112,
+     115
+    ],
+    "id": 7354,
+    "surprise": 7.301955223083496
+   },
+   {
+    "text": " did",
+    "bytes": [
+     32,
+     100,
+     105,
+     100
+    ],
+    "id": 1521,
+    "surprise": 2.091075897216797
+   },
+   {
+    "text": " Lena",
+    "bytes": [
+     32,
+     76,
+     101,
+     110,
+     97
+    ],
+    "id": 81062,
+    "surprise": 2.0996627807617188
+   },
+   {
+    "text": " notice",
+    "bytes": [
+     32,
+     110,
+     111,
+     116,
+     105,
+     99,
+     101
+    ],
+    "id": 5293,
+    "surprise": 2.7855491638183594
+   },
+   {
+    "text": " how",
+    "bytes": [
+     32,
+     104,
+     111,
+     119
+    ],
+    "id": 1246,
+    "surprise": 6.343705177307129
+   },
+   {
+    "text": " cold",
+    "bytes": [
+     32,
+     99,
+     111,
+     108,
+     100
+    ],
+    "id": 9255,
+    "surprise": 6.202832221984863
+   },
+   {
+    "text": " her",
+    "bytes": [
+     32,
+     104,
+     101,
+     114
+    ],
+    "id": 1059,
+    "surprise": 8.214372634887695
+   },
+   {
+    "text": " hands",
+    "bytes": [
+     32,
+     104,
+     97,
+     110,
+     100,
+     115
+    ],
+    "id": 6078,
+    "surprise": 1.7284927368164062
+   },
+   {
+    "text": " were",
+    "bytes": [
+     32,
+     119,
+     101,
+     114,
+     101
+    ],
+    "id": 1033,
+    "surprise": 0.23102569580078125
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 0.9608745574951172
+   },
+   {
+    "text": "By",
+    "bytes": [
+     66,
+     121
+    ],
+    "id": 1359,
+    "surprise": 7.904641151428223
+   },
+   {
+    "text": " half",
+    "bytes": [
+     32,
+     104,
+     97,
+     108,
+     102
+    ],
+    "id": 4279,
+    "surprise": 8.402880668640137
+   },
+   {
+    "text": " past",
+    "bytes": [
+     32,
+     112,
+     97,
+     115,
+     116
+    ],
+    "id": 3267,
+    "surprise": 3.3338146209716797
+   },
+   {
+    "text": " seven",
+    "bytes": [
+     32,
+     115,
+     101,
+     118,
+     101,
+     110
+    ],
+    "id": 8094,
+    "surprise": 3.9917917251586914
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 2.756237030029297
+   },
+   {
+    "text": " boy",
+    "bytes": [
+     32,
+     98,
+     111,
+     121
+    ],
+    "id": 8171,
+    "surprise": 5.44296932220459
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 0.9748897552490234
+   },
+   {
+    "text": " eating",
+    "bytes": [
+     32,
+     101,
+     97,
+     116,
+     105,
+     110,
+     103
+    ],
+    "id": 12182,
+    "surprise": 9.584609985351562
+   },
+   {
+    "text": " toast",
+    "bytes": [
+     32,
+     116,
+     111,
+     97,
+     115,
+     116
+    ],
+    "id": 22405,
+    "surprise": 10.68134880065918
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 2.452005386352539
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.10436439514160156
+   },
+   {
+    "text": " booth",
+    "bytes": [
+     32,
+     98,
+     111,
+     111,
+     116,
+     104
+    ],
+    "id": 35406,
+    "surprise": 6.570366859436035
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.14630126953125
+   },
+   {
+    "text": " His",
+    "bytes": [
+     32,
+     72,
+     105,
+     115
+    ],
+    "id": 5301,
+    "surprise": 3.228504180908203
+   },
+   {
+    "text": " mother",
+    "bytes": [
+     32,
+     109,
+     111,
+     116,
+     104,
+     101,
+     114
+    ],
+    "id": 6554,
+    "surprise": 3.585529327392578
+   },
+   {
+    "text": " sat",
+    "bytes": [
+     32,
+     115,
+     97,
+     116
+    ],
+    "id": 7578,
+    "surprise": 4.692207336425781
+   },
+   {
+    "text": " beside",
+    "bytes": [
+     32,
+     98,
+     101,
+     115,
+     105,
+     100,
+     101
+    ],
+    "id": 29388,
+    "surprise": 1.7949504852294922
+   },
+   {
+    "text": " him",
+    "bytes": [
+     32,
+     104,
+     105,
+     109
+    ],
+    "id": 1435,
+    "surprise": 0.00922393798828125
+   },
+   {
+    "text": " with",
+    "bytes": [
+     32,
+     119,
+     105,
+     116,
+     104
+    ],
+    "id": 448,
+    "surprise": 3.384317398071289
+   },
+   {
+    "text": " both",
+    "bytes": [
+     32,
+     98,
+     111,
+     116,
+     104
+    ],
+    "id": 2176,
+    "surprise": 8.754782676696777
+   },
+   {
+    "text": " hands",
+    "bytes": [
+     32,
+     104,
+     97,
+     110,
+     100,
+     115
+    ],
+    "id": 6078,
+    "surprise": 0.22022438049316406
+   },
+   {
+    "text": " around",
+    "bytes": [
+     32,
+     97,
+     114,
+     111,
+     117,
+     110,
+     100
+    ],
+    "id": 2163,
+    "surprise": 6.84963321685791
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 4.290075302124023
+   },
+   {
+    "text": " paper",
+    "bytes": [
+     32,
+     112,
+     97,
+     112,
+     101,
+     114
+    ],
+    "id": 5567,
+    "surprise": 6.944724082946777
+   },
+   {
+    "text": " cup",
+    "bytes": [
+     32,
+     99,
+     117,
+     112
+    ],
+    "id": 10525,
+    "surprise": 2.9271011352539062
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.16888046264648438
+   },
+   {
+    "text": " From",
+    "bytes": [
+     32,
+     70,
+     114,
+     111,
+     109
+    ],
+    "id": 5542,
+    "surprise": 7.153271675109863
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.14174270629882812
+   },
+   {
+    "text": " phone",
+    "bytes": [
+     32,
+     112,
+     104,
+     111,
+     110,
+     101
+    ],
+    "id": 4540,
+    "surprise": 5.624850273132324
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 5.474560737609863
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.0748291015625
+   },
+   {
+    "text": " counter",
+    "bytes": [
+     32,
+     99,
+     111,
+     117,
+     110,
+     116,
+     101,
+     114
+    ],
+    "id": 5546,
+    "surprise": 0.5419216156005859
+   },
+   {
+    "text": " came",
+    "bytes": [
+     32,
+     99,
+     97,
+     109,
+     101
+    ],
+    "id": 3697,
+    "surprise": 4.8468122482299805
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.7141170501708984
+   },
+   {
+    "text": " sound",
+    "bytes": [
+     32,
+     115,
+     111,
+     117,
+     110,
+     100
+    ],
+    "id": 5112,
+    "surprise": 0.6341514587402344
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 0.0069789886474609375
+   },
+   {
+    "text": " g",
+    "bytes": [
+     32,
+     103
+    ],
+    "id": 342,
+    "surprise": 10.210853576660156
+   },
+   {
+    "text": "ulls",
+    "bytes": [
+     117,
+     108,
+     108,
+     115
+    ],
+    "id": 70423,
+    "surprise": 4.5199737548828125
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.6238346099853516
+   },
+   {
+    "text": " Her",
+    "bytes": [
+     32,
+     72,
+     101,
+     114
+    ],
+    "id": 6252,
+    "surprise": 7.4155120849609375
+   },
+   {
+    "text": " father",
+    "bytes": [
+     32,
+     102,
+     97,
+     116,
+     104,
+     101,
+     114
+    ],
+    "id": 6981,
+    "surprise": 1.8608856201171875
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 1.525644302368164
+   },
+   {
+    "text": " left",
+    "bytes": [
+     32,
+     108,
+     101,
+     102,
+     116
+    ],
+    "id": 2115,
+    "surprise": 3.0312061309814453
+   },
+   {
+    "text": " his",
+    "bytes": [
+     32,
+     104,
+     105,
+     115
+    ],
+    "id": 806,
+    "surprise": 2.722349166870117
+   },
+   {
+    "text": " own",
+    "bytes": [
+     32,
+     111,
+     119,
+     110
+    ],
+    "id": 1828,
+    "surprise": 6.224798202514648
+   },
+   {
+    "text": " phone",
+    "bytes": [
+     32,
+     112,
+     104,
+     111,
+     110,
+     101
+    ],
+    "id": 4540,
+    "surprise": 3.3493499755859375
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 2.578227996826172
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.09876823425292969
+   },
+   {
+    "text": " wall",
+    "bytes": [
+     32,
+     119,
+     97,
+     108,
+     108
+    ],
+    "id": 7002,
+    "surprise": 3.078886032104492
+   },
+   {
+    "text": " at",
+    "bytes": [
+     32,
+     97,
+     116
+    ],
+    "id": 518,
+    "surprise": 4.7408447265625
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.439605712890625
+   },
+   {
+    "text": " far",
+    "bytes": [
+     32,
+     102,
+     97,
+     114
+    ],
+    "id": 3041,
+    "surprise": 7.448554992675781
+   },
+   {
+    "text": " slip",
+    "bytes": [
+     32,
+     115,
+     108,
+     105,
+     112
+    ],
+    "id": 21134,
+    "surprise": 18.009857177734375
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.9532928466796875
+   },
+   {
+    "text": " She",
+    "bytes": [
+     32,
+     83,
+     104,
+     101
+    ],
+    "id": 2932,
+    "surprise": 2.464273452758789
+   },
+   {
+    "text": " picked",
+    "bytes": [
+     32,
+     112,
+     105,
+     99,
+     107,
+     101,
+     100
+    ],
+    "id": 12771,
+    "surprise": 5.532665252685547
+   },
+   {
+    "text": " hers",
+    "bytes": [
+     32,
+     104,
+     101,
+     114,
+     115
+    ],
+    "id": 10837,
+    "surprise": 7.727712631225586
+   },
+   {
+    "text": " up",
+    "bytes": [
+     32,
+     117,
+     112
+    ],
+    "id": 705,
+    "surprise": 0.05331993103027344
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 2.0365943908691406
+   },
+   {
+    "text": " said",
+    "bytes": [
+     32,
+     115,
+     97,
+     105,
+     100
+    ],
+    "id": 1053,
+    "surprise": 4.162226676940918
+   },
+   {
+    "text": " that",
+    "bytes": [
+     32,
+     116,
+     104,
+     97,
+     116
+    ],
+    "id": 429,
+    "surprise": 3.966170310974121
+   },
+   {
+    "text": " everyone",
+    "bytes": [
+     32,
+     101,
+     118,
+     101,
+     114,
+     121,
+     111,
+     110,
+     101
+    ],
+    "id": 5019,
+    "surprise": 7.275325775146484
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 1.2921485900878906
+   },
+   {
+    "text": " safe",
+    "bytes": [
+     32,
+     115,
+     97,
+     102,
+     101
+    ],
+    "id": 6092,
+    "surprise": 2.980571746826172
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 0.6320457458496094
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 0.17948341369628906
+   },
+   {
+    "text": " waited",
+    "bytes": [
+     32,
+     119,
+     97,
+     105,
+     116,
+     101,
+     100
+    ],
+    "id": 29215,
+    "surprise": 5.904932975769043
+   },
+   {
+    "text": " until",
+    "bytes": [
+     32,
+     117,
+     110,
+     116,
+     105,
+     108
+    ],
+    "id": 3080,
+    "surprise": 2.881866455078125
+   },
+   {
+    "text": " he",
+    "bytes": [
+     32,
+     104,
+     101
+    ],
+    "id": 566,
+    "surprise": 3.1281299591064453
+   },
+   {
+    "text": " came",
+    "bytes": [
+     32,
+     99,
+     97,
+     109,
+     101
+    ],
+    "id": 3697,
+    "surprise": 1.330392837524414
+   },
+   {
+    "text": " back",
+    "bytes": [
+     32,
+     98,
+     97,
+     99,
+     107
+    ],
+    "id": 1182,
+    "surprise": 0.11547470092773438
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 2.427022933959961
+   },
+   {
+    "text": " answer",
+    "bytes": [
+     32,
+     97,
+     110,
+     115,
+     119,
+     101,
+     114
+    ],
+    "id": 4226,
+    "surprise": 7.543459892272949
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 0.7726860046386719
+   },
+   {
+    "text": "L",
+    "bytes": [
+     76
+    ],
+    "id": 43,
+    "surprise": 2.5147552490234375
+   },
+   {
+    "text": "ena",
+    "bytes": [
+     101,
+     110,
+     97
+    ],
+    "id": 7157,
+    "surprise": 0.002758026123046875
+   },
+   {
+    "text": " opened",
+    "bytes": [
+     32,
+     111,
+     112,
+     101,
+     110,
+     101,
+     100
+    ],
+    "id": 8930,
+    "surprise": 5.572000503540039
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.5786018371582031
+   },
+   {
+    "text": " drawer",
+    "bytes": [
+     32,
+     100,
+     114,
+     97,
+     119,
+     101,
+     114
+    ],
+    "id": 26482,
+    "surprise": 3.756293296813965
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 2.463542938232422
+   },
+   {
+    "text": " make",
+    "bytes": [
+     32,
+     109,
+     97,
+     107,
+     101
+    ],
+    "id": 1281,
+    "surprise": 6.207048416137695
+   },
+   {
+    "text": " change",
+    "bytes": [
+     32,
+     99,
+     104,
+     97,
+     110,
+     103,
+     101
+    ],
+    "id": 2297,
+    "surprise": 3.548696517944336
+   },
+   {
+    "text": " for",
+    "bytes": [
+     32,
+     102,
+     111,
+     114
+    ],
+    "id": 369,
+    "surprise": 0.9796543121337891
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.3395843505859375
+   },
+   {
+    "text": " first",
+    "bytes": [
+     32,
+     102,
+     105,
+     114,
+     115,
+     116
+    ],
+    "id": 1156,
+    "surprise": 6.087425231933594
+   },
+   {
+    "text": " crossing",
+    "bytes": [
+     32,
+     99,
+     114,
+     111,
+     115,
+     115,
+     105,
+     110,
+     103
+    ],
+    "id": 26638,
+    "surprise": 11.638224601745605
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.11152076721191406
+   },
+   {
+    "text": " There",
+    "bytes": [
+     32,
+     84,
+     104,
+     101,
+     114,
+     101
+    ],
+    "id": 2619,
+    "surprise": 4.656070709228516
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 6.861187934875488
+   },
+   {
+    "text": " caught",
+    "bytes": [
+     32,
+     99,
+     97,
+     117,
+     103,
+     104,
+     116
+    ],
+    "id": 10568,
+    "surprise": 8.094264030456543
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 0.4241981506347656
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.16285133361816406
+   },
+   {
+    "text": " fold",
+    "bytes": [
+     32,
+     102,
+     111,
+     108,
+     100
+    ],
+    "id": 11555,
+    "surprise": 6.225833892822266
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 2.2019710540771484
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 3.2505626678466797
+   },
+   {
+    "text": " roll",
+    "bytes": [
+     32,
+     114,
+     111,
+     108,
+     108
+    ],
+    "id": 6502,
+    "surprise": 7.702310562133789
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 2.1410560607910156
+   },
+   {
+    "text": " tickets",
+    "bytes": [
+     32,
+     116,
+     105,
+     99,
+     107,
+     101,
+     116,
+     115
+    ],
+    "id": 14403,
+    "surprise": 7.745260238647461
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 0.0363616943359375
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 1.0830516815185547
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 1.3558177947998047
+   },
+   {
+    "text": " brass",
+    "bytes": [
+     32,
+     98,
+     114,
+     97,
+     115,
+     115
+    ],
+    "id": 36038,
+    "surprise": 10.186222076416016
+   },
+   {
+    "text": " key",
+    "bytes": [
+     32,
+     107,
+     101,
+     121
+    ],
+    "id": 1376,
+    "surprise": 3.097212791442871
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.7689838409423828
+   },
+   {
+    "text": " She",
+    "bytes": [
+     32,
+     83,
+     104,
+     101
+    ],
+    "id": 2932,
+    "surprise": 1.3915596008300781
+   },
+   {
+    "text": " left",
+    "bytes": [
+     32,
+     108,
+     101,
+     102,
+     116
+    ],
+    "id": 2115,
+    "surprise": 5.549944877624512
+   },
+   {
+    "text": " it",
+    "bytes": [
+     32,
+     105,
+     116
+    ],
+    "id": 432,
+    "surprise": 0.6663913726806641
+   },
+   {
+    "text": " there",
+    "bytes": [
+     32,
+     116,
+     104,
+     101,
+     114,
+     101
+    ],
+    "id": 1052,
+    "surprise": 3.517141342163086
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 8.581066131591797
+   },
+   {
+    "text": " moment",
+    "bytes": [
+     32,
+     109,
+     111,
+     109,
+     101,
+     110,
+     116
+    ],
+    "id": 4445,
+    "surprise": 3.320402145385742
+   },
+   {
+    "text": " longer",
+    "bytes": [
+     32,
+     108,
+     111,
+     110,
+     103,
+     101,
+     114
+    ],
+    "id": 5021,
+    "surprise": 6.254589080810547
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 2.5074901580810547
+   }
+  ],
+  "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61",
+  "episodes": {
+   "8/1": [
+    {
+     "seed": 21,
+     "start": 11,
+     "q": 0.007463270577142883,
+     "seedQ": 0.0040577417688387185,
+     "choices": 14
+    },
+    {
+     "seed": 37,
+     "start": 27,
+     "q": 0.00627499861014319,
+     "seedQ": 0.0036253417259666243,
+     "choices": 19
+    },
+    {
+     "seed": 57,
+     "start": 44,
+     "q": 0.006668341835886826,
+     "seedQ": 0.0045174164995857025,
+     "choices": 23
+    },
+    {
+     "seed": 79,
+     "start": 70,
+     "q": 0.00607275037705568,
+     "seedQ": 0.004673701996291357,
+     "choices": 28
+    },
+    {
+     "seed": 89,
+     "start": 78,
+     "q": 0.012056504529353113,
+     "seedQ": 0.005907337375202437,
+     "choices": 12
+    },
+    {
+     "seed": 113,
+     "start": 101,
+     "q": 0.008259555437789057,
+     "seedQ": 0.0046445675074787696,
+     "choices": 28
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.008040417484660445,
+     "seedQ": 0.0035786483784178147,
+     "choices": 56
+    },
+    {
+     "seed": 174,
+     "start": 160,
+     "q": 0.008424498000565772,
+     "seedQ": 0.003316109712064863,
+     "choices": 16
+    },
+    {
+     "seed": 188,
+     "start": 181,
+     "q": 0.01520012354940109,
+     "seedQ": 0.011423053895454172,
+     "choices": 21
+    },
+    {
+     "seed": 196,
+     "start": 189,
+     "q": 0.011725225783781379,
+     "seedQ": 0.006698843679696975,
+     "choices": 8
+    },
+    {
+     "seed": 206,
+     "start": 197,
+     "q": 0.008163405731689388,
+     "seedQ": 0.0037977645360594003,
+     "choices": 10
+    },
+    {
+     "seed": 220,
+     "start": 211,
+     "q": 0.008599575022384065,
+     "seedQ": 0.004127203683864322,
+     "choices": 16
+    },
+    {
+     "seed": 236,
+     "start": 221,
+     "q": 0.0067773527093965835,
+     "seedQ": 0.003231814406221667,
+     "choices": 18
+    },
+    {
+     "seed": 257,
+     "start": 245,
+     "q": 0.012148411584664454,
+     "seedQ": 0.0045699323205290465,
+     "choices": 29
+    },
+    {
+     "seed": 280,
+     "start": 278,
+     "q": 0.011011750878734183,
+     "seedQ": 0.010974442453173805,
+     "choices": 28
+    },
+    {
+     "seed": 376,
+     "start": 327,
+     "q": 0.009095202284363058,
+     "seedQ": 0.004664911273791206,
+     "choices": 91
+    },
+    {
+     "seed": 413,
+     "start": 357,
+     "q": 0.006811933357152772,
+     "seedQ": 0.0031595190793443084,
+     "choices": 79
+    },
+    {
+     "seed": 435,
+     "start": 413,
+     "q": 0.007363223497000193,
+     "seedQ": 0.004732350878365654,
+     "choices": 71
+    },
+    {
+     "seed": 456,
+     "start": 424,
+     "q": 0.010815930968589488,
+     "seedQ": 0.0052232881148895904,
+     "choices": 36
+    },
+    {
+     "seed": 471,
+     "start": 451,
+     "q": 0.01007205118703186,
+     "seedQ": 0.004897818068537396,
+     "choices": 40
+    },
+    {
+     "seed": 500,
+     "start": 480,
+     "q": 0.011585447486052391,
+     "seedQ": 0.006446214138344453,
+     "choices": 42
+    },
+    {
+     "seed": 517,
+     "start": 508,
+     "q": 0.012045800698724407,
+     "seedQ": 0.00543052405558575,
+     "choices": 30
+    },
+    {
+     "seed": 530,
+     "start": 516,
+     "q": 0.005788031296295154,
+     "seedQ": 0.0022652099374169676,
+     "choices": 15
+    },
+    {
+     "seed": 542,
+     "start": 534,
+     "q": 0.01127172839474222,
+     "seedQ": 0.006524480489840223,
+     "choices": 19
+    },
+    {
+     "seed": 576,
+     "start": 555,
+     "q": 0.012906622017373415,
+     "seedQ": 0.00428832200743845,
+     "choices": 35
+    }
+   ],
+   "8/2": [
+    {
+     "seed": 21,
+     "start": 11,
+     "q": 0.007463270577142883,
+     "seedQ": 0.0040577417688387185,
+     "choices": 14
+    },
+    {
+     "seed": 37,
+     "start": 27,
+     "q": 0.00627499861014319,
+     "seedQ": 0.0036253417259666243,
+     "choices": 19
+    },
+    {
+     "seed": 47,
+     "start": 44,
+     "q": 0.008901054571849476,
+     "seedQ": 0.006708269168485992,
+     "choices": 13
+    },
+    {
+     "seed": 80,
+     "start": 77,
+     "q": 0.006189984368307089,
+     "seedQ": 0.004390692384316108,
+     "choices": 29
+    },
+    {
+     "seed": 89,
+     "start": 89,
+     "q": 0.006327831701450237,
+     "seedQ": 0.006327831701450237,
+     "choices": 5
+    },
+    {
+     "seed": 131,
+     "start": 106,
+     "q": 0.007097925872691674,
+     "seedQ": 0.004129749744541722,
+     "choices": 35
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.009875491329667307,
+     "seedQ": 0.004123558595806487,
+     "choices": 51
+    },
+    {
+     "seed": 174,
+     "start": 160,
+     "q": 0.008424498000565772,
+     "seedQ": 0.003316109712064863,
+     "choices": 16
+    },
+    {
+     "seed": 196,
+     "start": 181,
+     "q": 0.015090531546876729,
+     "seedQ": 0.007200323490605731,
+     "choices": 29
+    },
+    {
+     "seed": 207,
+     "start": 189,
+     "q": 0.009538924442324265,
+     "seedQ": 0.0032902444662447072,
+     "choices": 19
+    },
+    {
+     "seed": 227,
+     "start": 211,
+     "q": 0.00820055565362987,
+     "seedQ": 0.004677790060445219,
+     "choices": 31
+    },
+    {
+     "seed": 236,
+     "start": 221,
+     "q": 0.0067773527093965835,
+     "seedQ": 0.003231814406221667,
+     "choices": 18
+    },
+    {
+     "seed": 257,
+     "start": 245,
+     "q": 0.012148411584664454,
+     "seedQ": 0.0045699323205290465,
+     "choices": 29
+    },
+    {
+     "seed": 280,
+     "start": 278,
+     "q": 0.011011750878734183,
+     "seedQ": 0.010974442453173805,
+     "choices": 28
+    },
+    {
+     "seed": 302,
+     "start": 287,
+     "q": 0.013941892208923667,
+     "seedQ": 0.007958118098257971,
+     "choices": 17
+    },
+    {
+     "seed": 362,
+     "start": 324,
+     "q": 0.01176063848178635,
+     "seedQ": 0.009152564996529167,
+     "choices": 68
+    },
+    {
+     "seed": 382,
+     "start": 358,
+     "q": 0.014919490781469702,
+     "seedQ": 0.005421766965026276,
+     "choices": 51
+    },
+    {
+     "seed": 399,
+     "start": 367,
+     "q": 0.00755566165817928,
+     "seedQ": 0.0050107000326656825,
+     "choices": 34
+    },
+    {
+     "seed": 413,
+     "start": 413,
+     "q": 0.007211529404343664,
+     "seedQ": 0.007211529404343664,
+     "choices": 39
+    },
+    {
+     "seed": 423,
+     "start": 421,
+     "q": 0.022530933156786392,
+     "seedQ": 0.012181031223860384,
+     "choices": 3
+    },
+    {
+     "seed": 447,
+     "start": 431,
+     "q": 0.008770744902187128,
+     "seedQ": 0.0050711506919211,
+     "choices": 19
+    },
+    {
+     "seed": 456,
+     "start": 442,
+     "q": 0.01271406129806063,
+     "seedQ": 0.006370714056856186,
+     "choices": 18
+    },
+    {
+     "seed": 500,
+     "start": 480,
+     "q": 0.00995960414324537,
+     "seedQ": 0.0062328878326113335,
+     "choices": 51
+    },
+    {
+     "seed": 517,
+     "start": 508,
+     "q": 0.012045800698724407,
+     "seedQ": 0.00543052405558575,
+     "choices": 30
+    },
+    {
+     "seed": 532,
+     "start": 516,
+     "q": 0.005996582850621768,
+     "seedQ": 0.0031152670452770925,
+     "choices": 17
+    },
+    {
+     "seed": 553,
+     "start": 535,
+     "q": 0.00946216475746145,
+     "seedQ": 0.006032825620898907,
+     "choices": 30
+    },
+    {
+     "seed": 566,
+     "start": 554,
+     "q": 0.014332998907600814,
+     "seedQ": 0.008765471545843062,
+     "choices": 24
+    },
+    {
+     "seed": 582,
+     "start": 567,
+     "q": 0.013115934311298427,
+     "seedQ": 0.003602759155800661,
+     "choices": 21
+    }
+   ],
+   "16/1": [
+    {
+     "seed": 21,
+     "start": 11,
+     "q": 0.007463270577142883,
+     "seedQ": 0.0040577417688387185,
+     "choices": 14
+    },
+    {
+     "seed": 37,
+     "start": 27,
+     "q": 0.00627499861014319,
+     "seedQ": 0.0036253417259666243,
+     "choices": 19
+    },
+    {
+     "seed": 70,
+     "start": 51,
+     "q": 0.005172708020121541,
+     "seedQ": 0.003810696183769169,
+     "choices": 36
+    },
+    {
+     "seed": 80,
+     "start": 70,
+     "q": 0.007003563592170803,
+     "seedQ": 0.004694062834909918,
+     "choices": 22
+    },
+    {
+     "seed": 89,
+     "start": 78,
+     "q": 0.012056504529353113,
+     "seedQ": 0.005907337375202437,
+     "choices": 12
+    },
+    {
+     "seed": 131,
+     "start": 101,
+     "q": 0.007768531662335848,
+     "seedQ": 0.004352958342001556,
+     "choices": 46
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.008040417484660445,
+     "seedQ": 0.0035786483784178147,
+     "choices": 56
+    },
+    {
+     "seed": 176,
+     "start": 160,
+     "q": 0.00798762176140111,
+     "seedQ": 0.0036893652943115196,
+     "choices": 18
+    },
+    {
+     "seed": 196,
+     "start": 181,
+     "q": 0.015090531546876729,
+     "seedQ": 0.007200323490605731,
+     "choices": 29
+    },
+    {
+     "seed": 227,
+     "start": 192,
+     "q": 0.009817888732548491,
+     "seedQ": 0.004175283258519125,
+     "choices": 39
+    },
+    {
+     "seed": 257,
+     "start": 244,
+     "q": 0.00661578691258613,
+     "seedQ": 0.003592871977282197,
+     "choices": 58
+    },
+    {
+     "seed": 287,
+     "start": 278,
+     "q": 0.013632023669161886,
+     "seedQ": 0.007978437588792797,
+     "choices": 36
+    },
+    {
+     "seed": 316,
+     "start": 288,
+     "q": 0.010305545308814806,
+     "seedQ": 0.003906980867350307,
+     "choices": 31
+    },
+    {
+     "seed": 353,
+     "start": 324,
+     "q": 0.010555604967978416,
+     "seedQ": 0.006909504090771401,
+     "choices": 58
+    },
+    {
+     "seed": 382,
+     "start": 358,
+     "q": 0.014919490781469702,
+     "seedQ": 0.005421766965026276,
+     "choices": 51
+    },
+    {
+     "seed": 413,
+     "start": 413,
+     "q": 0.0066232598374816876,
+     "seedQ": 0.0066232598374816876,
+     "choices": 48
+    },
+    {
+     "seed": 439,
+     "start": 421,
+     "q": 0.01361023001522485,
+     "seedQ": 0.006521210687661427,
+     "choices": 19
+    },
+    {
+     "seed": 456,
+     "start": 439,
+     "q": 0.00900464564922393,
+     "seedQ": 0.00535258631983182,
+     "choices": 28
+    },
+    {
+     "seed": 500,
+     "start": 480,
+     "q": 0.009665429562721761,
+     "seedQ": 0.006142628429065433,
+     "choices": 54
+    },
+    {
+     "seed": 517,
+     "start": 508,
+     "q": 0.012045800698724407,
+     "seedQ": 0.00543052405558575,
+     "choices": 30
+    },
+    {
+     "seed": 553,
+     "start": 535,
+     "q": 0.0068957588968289185,
+     "seedQ": 0.005461305675350081,
+     "choices": 38
+    }
+   ],
+   "16/2": [
+    {
+     "seed": 22,
+     "start": 11,
+     "q": 0.0072050286003018105,
+     "seedQ": 0.002992052915596455,
+     "choices": 15
+    },
+    {
+     "seed": 45,
+     "start": 28,
+     "q": 0.006843065984917074,
+     "seedQ": 0.0058496051232487245,
+     "choices": 27
+    },
+    {
+     "seed": 89,
+     "start": 77,
+     "q": 0.00829294878721959,
+     "seedQ": 0.004701139242822672,
+     "choices": 54
+    },
+    {
+     "seed": 131,
+     "start": 101,
+     "q": 0.007739272721937668,
+     "seedQ": 0.004280751827935636,
+     "choices": 47
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.008040417484660445,
+     "seedQ": 0.0035786483784178147,
+     "choices": 56
+    },
+    {
+     "seed": 196,
+     "start": 180,
+     "q": 0.01165046102618511,
+     "seedQ": 0.0056289642526869965,
+     "choices": 38
+    },
+    {
+     "seed": 227,
+     "start": 188,
+     "q": 0.01011308698534076,
+     "seedQ": 0.004126906435597988,
+     "choices": 40
+    },
+    {
+     "seed": 236,
+     "start": 211,
+     "q": 0.008105961495986302,
+     "seedQ": 0.004226178590627905,
+     "choices": 41
+    },
+    {
+     "seed": 258,
+     "start": 244,
+     "q": 0.012783016396690827,
+     "seedQ": 0.005178002365237133,
+     "choices": 40
+    },
+    {
+     "seed": 294,
+     "start": 280,
+     "q": 0.01291058954142521,
+     "seedQ": 0.005669941640169429,
+     "choices": 43
+    },
+    {
+     "seed": 302,
+     "start": 288,
+     "q": 0.013271728082775741,
+     "seedQ": 0.007937373361485034,
+     "choices": 15
+    },
+    {
+     "seed": 362,
+     "start": 324,
+     "q": 0.011878360888787104,
+     "seedQ": 0.00927180471759892,
+     "choices": 67
+    },
+    {
+     "seed": 382,
+     "start": 358,
+     "q": 0.014919490781469702,
+     "seedQ": 0.005421766965026276,
+     "choices": 51
+    },
+    {
+     "seed": 399,
+     "start": 367,
+     "q": 0.00755566165817928,
+     "seedQ": 0.0050107000326656825,
+     "choices": 34
+    },
+    {
+     "seed": 417,
+     "start": 414,
+     "q": 0.007692791390274789,
+     "seedQ": 0.007371340641828095,
+     "choices": 43
+    },
+    {
+     "seed": 447,
+     "start": 424,
+     "q": 0.012079101071061,
+     "seedQ": 0.006616467697561079,
+     "choices": 26
+    },
+    {
+     "seed": 488,
+     "start": 451,
+     "q": 0.009436853921458016,
+     "seedQ": 0.006183916353472707,
+     "choices": 57
+    },
+    {
+     "seed": 517,
+     "start": 480,
+     "q": 0.012281879866462536,
+     "seedQ": 0.004914565154599981,
+     "choices": 59
+    },
+    {
+     "seed": 533,
+     "start": 507,
+     "q": 0.009386593136535337,
+     "seedQ": 0.003630611358570013,
+     "choices": 46
+    },
+    {
+     "seed": 566,
+     "start": 554,
+     "q": 0.00874542757160357,
+     "seedQ": 0.006040698496517671,
+     "choices": 52
+    }
+   ],
+   "32/1": [
+    {
+     "seed": 21,
+     "start": 11,
+     "q": 0.007463270577142883,
+     "seedQ": 0.0040577417688387185,
+     "choices": 14
+    },
+    {
+     "seed": 37,
+     "start": 27,
+     "q": 0.00627499861014319,
+     "seedQ": 0.0036253417259666243,
+     "choices": 19
+    },
+    {
+     "seed": 45,
+     "start": 42,
+     "q": 0.007055196538914732,
+     "seedQ": 0.0060589625554355875,
+     "choices": 11
+    },
+    {
+     "seed": 89,
+     "start": 77,
+     "q": 0.007376228174036492,
+     "seedQ": 0.0034481820983617295,
+     "choices": 40
+    },
+    {
+     "seed": 133,
+     "start": 101,
+     "q": 0.007175737437374985,
+     "seedQ": 0.003921566439901825,
+     "choices": 49
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.008040417484660445,
+     "seedQ": 0.0035786483784178147,
+     "choices": 56
+    },
+    {
+     "seed": 177,
+     "start": 160,
+     "q": 0.008514104090965174,
+     "seedQ": 0.004782208501951546,
+     "choices": 19
+    },
+    {
+     "seed": 196,
+     "start": 181,
+     "q": 0.015090531546876729,
+     "seedQ": 0.007200323490605731,
+     "choices": 29
+    },
+    {
+     "seed": 227,
+     "start": 192,
+     "q": 0.009817888732548491,
+     "seedQ": 0.004175283258519125,
+     "choices": 39
+    },
+    {
+     "seed": 236,
+     "start": 211,
+     "q": 0.00769827757894842,
+     "seedQ": 0.004070769230359428,
+     "choices": 37
+    },
+    {
+     "seed": 258,
+     "start": 244,
+     "q": 0.012783016396690827,
+     "seedQ": 0.005178002365237133,
+     "choices": 40
+    },
+    {
+     "seed": 294,
+     "start": 280,
+     "q": 0.01291058954142521,
+     "seedQ": 0.005669941640169429,
+     "choices": 43
+    },
+    {
+     "seed": 353,
+     "start": 324,
+     "q": 0.010247127666936084,
+     "seedQ": 0.006772913076618869,
+     "choices": 66
+    },
+    {
+     "seed": 362,
+     "start": 357,
+     "q": 0.010704448641637887,
+     "seedQ": 0.008985435033103562,
+     "choices": 31
+    },
+    {
+     "seed": 382,
+     "start": 366,
+     "q": 0.012514399010331911,
+     "seedQ": 0.0043418926303016026,
+     "choices": 18
+    },
+    {
+     "seed": 413,
+     "start": 413,
+     "q": 0.006990728100365495,
+     "seedQ": 0.006990728100365495,
+     "choices": 40
+    },
+    {
+     "seed": 456,
+     "start": 424,
+     "q": 0.010815930968589488,
+     "seedQ": 0.0052232881148895904,
+     "choices": 36
+    },
+    {
+     "seed": 471,
+     "start": 451,
+     "q": 0.01007205118703186,
+     "seedQ": 0.004897818068537396,
+     "choices": 40
+    },
+    {
+     "seed": 500,
+     "start": 480,
+     "q": 0.011585447486052391,
+     "seedQ": 0.006446214138344453,
+     "choices": 42
+    },
+    {
+     "seed": 517,
+     "start": 508,
+     "q": 0.012045800698724407,
+     "seedQ": 0.00543052405558575,
+     "choices": 30
+    },
+    {
+     "seed": 553,
+     "start": 535,
+     "q": 0.0068957588968289185,
+     "seedQ": 0.005461305675350081,
+     "choices": 38
+    },
+    {
+     "seed": 566,
+     "start": 554,
+     "q": 0.014332998907600814,
+     "seedQ": 0.008765471545843062,
+     "choices": 24
+    }
+   ],
+   "32/2": [
+    {
+     "seed": 48,
+     "start": 44,
+     "q": 0.006408260350641626,
+     "seedQ": 0.005420731863024775,
+     "choices": 41
+    },
+    {
+     "seed": 89,
+     "start": 77,
+     "q": 0.007488936716026795,
+     "seedQ": 0.0033769896352806583,
+     "choices": 38
+    },
+    {
+     "seed": 140,
+     "start": 118,
+     "q": 0.006338429051589045,
+     "seedQ": 0.004258581567054054,
+     "choices": 56
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.013377739287290913,
+     "seedQ": 0.00431966082856261,
+     "choices": 39
+    },
+    {
+     "seed": 196,
+     "start": 180,
+     "q": 0.01165046102618511,
+     "seedQ": 0.0056289642526869965,
+     "choices": 38
+    },
+    {
+     "seed": 236,
+     "start": 188,
+     "q": 0.007815347559848515,
+     "seedQ": 0.003649484345406573,
+     "choices": 49
+    },
+    {
+     "seed": 259,
+     "start": 245,
+     "q": 0.004749078044834543,
+     "seedQ": 0.0023869848475936983,
+     "choices": 64
+    },
+    {
+     "seed": 302,
+     "start": 281,
+     "q": 0.011801762597724752,
+     "seedQ": 0.00444250236883692,
+     "choices": 50
+    },
+    {
+     "seed": 362,
+     "start": 324,
+     "q": 0.011058747676692293,
+     "seedQ": 0.008840319268380248,
+     "choices": 74
+    },
+    {
+     "seed": 382,
+     "start": 358,
+     "q": 0.014919490781469702,
+     "seedQ": 0.005421766965026276,
+     "choices": 51
+    },
+    {
+     "seed": 399,
+     "start": 367,
+     "q": 0.00755566165817928,
+     "seedQ": 0.0050107000326656825,
+     "choices": 34
+    },
+    {
+     "seed": 423,
+     "start": 413,
+     "q": 0.00919964797859174,
+     "seedQ": 0.006418125228865312,
+     "choices": 49
+    },
+    {
+     "seed": 447,
+     "start": 424,
+     "q": 0.012459286349503357,
+     "seedQ": 0.0067485557617908976,
+     "choices": 27
+    },
+    {
+     "seed": 488,
+     "start": 451,
+     "q": 0.009436853921458016,
+     "seedQ": 0.006183916353472707,
+     "choices": 57
+    },
+    {
+     "seed": 517,
+     "start": 480,
+     "q": 0.012281879866462536,
+     "seedQ": 0.004914565154599981,
+     "choices": 59
+    },
+    {
+     "seed": 533,
+     "start": 507,
+     "q": 0.009386593136535337,
+     "seedQ": 0.003630611358570013,
+     "choices": 46
+    },
+    {
+     "seed": 566,
+     "start": 554,
+     "q": 0.00874542757160357,
+     "seedQ": 0.006040698496517671,
+     "choices": 52
+    },
+    {
+     "seed": 582,
+     "start": 567,
+     "q": 0.013115934311298427,
+     "seedQ": 0.003602759155800661,
+     "choices": 21
+    }
+   ],
+   "64/1": [
+    {
+     "seed": 21,
+     "start": 11,
+     "q": 0.007463270577142883,
+     "seedQ": 0.0040577417688387185,
+     "choices": 14
+    },
+    {
+     "seed": 45,
+     "start": 28,
+     "q": 0.006843065984917074,
+     "seedQ": 0.0058496051232487245,
+     "choices": 27
+    },
+    {
+     "seed": 70,
+     "start": 52,
+     "q": 0.005118376597977536,
+     "seedQ": 0.0038847939295265643,
+     "choices": 35
+    },
+    {
+     "seed": 89,
+     "start": 77,
+     "q": 0.008496135276714667,
+     "seedQ": 0.0036112281338034347,
+     "choices": 30
+    },
+    {
+     "seed": 140,
+     "start": 118,
+     "q": 0.006338429051589045,
+     "seedQ": 0.004258581567054054,
+     "choices": 56
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.013377739287290913,
+     "seedQ": 0.00431966082856261,
+     "choices": 39
+    },
+    {
+     "seed": 176,
+     "start": 160,
+     "q": 0.00798762176140111,
+     "seedQ": 0.0036893652943115196,
+     "choices": 18
+    },
+    {
+     "seed": 196,
+     "start": 181,
+     "q": 0.015090531546876729,
+     "seedQ": 0.007200323490605731,
+     "choices": 29
+    },
+    {
+     "seed": 207,
+     "start": 189,
+     "q": 0.009538924442324265,
+     "seedQ": 0.0032902444662447072,
+     "choices": 19
+    },
+    {
+     "seed": 227,
+     "start": 211,
+     "q": 0.00820055565362987,
+     "seedQ": 0.004677790060445219,
+     "choices": 31
+    },
+    {
+     "seed": 236,
+     "start": 221,
+     "q": 0.0067773527093965835,
+     "seedQ": 0.003231814406221667,
+     "choices": 18
+    },
+    {
+     "seed": 258,
+     "start": 245,
+     "q": 0.012108606152235801,
+     "seedQ": 0.004166255784048722,
+     "choices": 30
+    },
+    {
+     "seed": 287,
+     "start": 278,
+     "q": 0.013862047519926202,
+     "seedQ": 0.008124416865001538,
+     "choices": 35
+    },
+    {
+     "seed": 329,
+     "start": 288,
+     "q": 0.008562895965368564,
+     "seedQ": 0.004619815996550813,
+     "choices": 44
+    },
+    {
+     "seed": 362,
+     "start": 324,
+     "q": 0.011878360888787104,
+     "seedQ": 0.00927180471759892,
+     "choices": 67
+    },
+    {
+     "seed": 382,
+     "start": 358,
+     "q": 0.014919490781469702,
+     "seedQ": 0.005421766965026276,
+     "choices": 51
+    },
+    {
+     "seed": 413,
+     "start": 413,
+     "q": 0.0066232598374816876,
+     "seedQ": 0.0066232598374816876,
+     "choices": 48
+    },
+    {
+     "seed": 456,
+     "start": 424,
+     "q": 0.010815930968589488,
+     "seedQ": 0.0052232881148895904,
+     "choices": 36
+    },
+    {
+     "seed": 471,
+     "start": 451,
+     "q": 0.01007205118703186,
+     "seedQ": 0.004897818068537396,
+     "choices": 40
+    },
+    {
+     "seed": 500,
+     "start": 480,
+     "q": 0.011585447486052391,
+     "seedQ": 0.006446214138344453,
+     "choices": 42
+    },
+    {
+     "seed": 517,
+     "start": 508,
+     "q": 0.012045800698724407,
+     "seedQ": 0.00543052405558575,
+     "choices": 30
+    },
+    {
+     "seed": 532,
+     "start": 516,
+     "q": 0.005996582850621768,
+     "seedQ": 0.0031152670452770925,
+     "choices": 17
+    },
+    {
+     "seed": 553,
+     "start": 535,
+     "q": 0.00946216475746145,
+     "seedQ": 0.006032825620898907,
+     "choices": 30
+    },
+    {
+     "seed": 566,
+     "start": 554,
+     "q": 0.014332998907600814,
+     "seedQ": 0.008765471545843062,
+     "choices": 24
+    }
+   ],
+   "64/2": [
+    {
+     "seed": 48,
+     "start": 44,
+     "q": 0.006408260350641626,
+     "seedQ": 0.005420731863024775,
+     "choices": 41
+    },
+    {
+     "seed": 92,
+     "start": 77,
+     "q": 0.00816339269339783,
+     "seedQ": 0.0038124703514826885,
+     "choices": 41
+    },
+    {
+     "seed": 140,
+     "start": 118,
+     "q": 0.006338429051589045,
+     "seedQ": 0.004258581567054054,
+     "choices": 56
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.013377739287290913,
+     "seedQ": 0.00431966082856261,
+     "choices": 39
+    },
+    {
+     "seed": 180,
+     "start": 160,
+     "q": 0.009256400640705709,
+     "seedQ": 0.008133546242820144,
+     "choices": 22
+    },
+    {
+     "seed": 196,
+     "start": 181,
+     "q": 0.015090531546876729,
+     "seedQ": 0.007200323490605731,
+     "choices": 29
+    },
+    {
+     "seed": 236,
+     "start": 189,
+     "q": 0.007312632861719126,
+     "seedQ": 0.003861371917262768,
+     "choices": 48
+    },
+    {
+     "seed": 259,
+     "start": 245,
+     "q": 0.00495279260696091,
+     "seedQ": 0.0024823963630612456,
+     "choices": 63
+    },
+    {
+     "seed": 302,
+     "start": 281,
+     "q": 0.011801762597724752,
+     "seedQ": 0.00444250236883692,
+     "choices": 50
+    },
+    {
+     "seed": 382,
+     "start": 324,
+     "q": 0.008387886638222958,
+     "seedQ": 0.0028096279979126226,
+     "choices": 94
+    },
+    {
+     "seed": 399,
+     "start": 357,
+     "q": 0.009010366254135038,
+     "seedQ": 0.002310824661617361,
+     "choices": 68
+    },
+    {
+     "seed": 423,
+     "start": 413,
+     "q": 0.007879381983147138,
+     "seedQ": 0.0053897155211591885,
+     "choices": 59
+    },
+    {
+     "seed": 447,
+     "start": 424,
+     "q": 0.012459286349503357,
+     "seedQ": 0.0067485557617908976,
+     "choices": 27
+    },
+    {
+     "seed": 489,
+     "start": 451,
+     "q": 0.00937050980041887,
+     "seedQ": 0.006168879021946183,
+     "choices": 58
+    },
+    {
+     "seed": 517,
+     "start": 480,
+     "q": 0.012281879866462536,
+     "seedQ": 0.004914565154599981,
+     "choices": 59
+    },
+    {
+     "seed": 533,
+     "start": 507,
+     "q": 0.009386593136535337,
+     "seedQ": 0.003630611358570013,
+     "choices": 46
+    },
+    {
+     "seed": 566,
+     "start": 554,
+     "q": 0.00874542757160357,
+     "seedQ": 0.006040698496517671,
+     "choices": 52
+    },
+    {
+     "seed": 582,
+     "start": 567,
+     "q": 0.013115934311298427,
+     "seedQ": 0.003602759155800661,
+     "choices": 21
+    }
+   ],
+   "128/1": [
+    {
+     "seed": 21,
+     "start": 11,
+     "q": 0.007463270577142883,
+     "seedQ": 0.0040577417688387185,
+     "choices": 14
+    },
+    {
+     "seed": 45,
+     "start": 28,
+     "q": 0.006843065984917074,
+     "seedQ": 0.0058496051232487245,
+     "choices": 27
+    },
+    {
+     "seed": 89,
+     "start": 77,
+     "q": 0.00829294878721959,
+     "seedQ": 0.004701139242822672,
+     "choices": 54
+    },
+    {
+     "seed": 140,
+     "start": 118,
+     "q": 0.006338429051589045,
+     "seedQ": 0.004258581567054054,
+     "choices": 56
+    },
+    {
+     "seed": 164,
+     "start": 151,
+     "q": 0.013377739287290913,
+     "seedQ": 0.00431966082856261,
+     "choices": 39
+    },
+    {
+     "seed": 176,
+     "start": 160,
+     "q": 0.00798762176140111,
+     "seedQ": 0.0036893652943115196,
+     "choices": 18
+    },
+    {
+     "seed": 196,
+     "start": 181,
+     "q": 0.015090531546876729,
+     "seedQ": 0.007200323490605731,
+     "choices": 29
+    },
+    {
+     "seed": 227,
+     "start": 192,
+     "q": 0.009817888732548491,
+     "seedQ": 0.004175283258519125,
+     "choices": 39
+    },
+    {
+     "seed": 236,
+     "start": 211,
+     "q": 0.00769827757894842,
+     "seedQ": 0.004070769230359428,
+     "choices": 37
+    },
+    {
+     "seed": 258,
+     "start": 244,
+     "q": 0.012783016396690827,
+     "seedQ": 0.005178002365237133,
+     "choices": 40
+    },
+    {
+     "seed": 287,
+     "start": 278,
+     "q": 0.013632023669161886,
+     "seedQ": 0.007978437588792797,
+     "choices": 36
+    },
+    {
+     "seed": 362,
+     "start": 324,
+     "q": 0.01088715829054726,
+     "seedQ": 0.00883336854113026,
+     "choices": 77
+    },
+    {
+     "seed": 382,
+     "start": 358,
+     "q": 0.014919490781469702,
+     "seedQ": 0.005421766965026276,
+     "choices": 51
+    },
+    {
+     "seed": 413,
+     "start": 413,
+     "q": 0.0066232598374816876,
+     "seedQ": 0.0066232598374816876,
+     "choices": 48
+    },
+    {
+     "seed": 456,
+     "start": 424,
+     "q": 0.010815930968589488,
+     "seedQ": 0.0052232881148895904,
+     "choices": 36
+    },
+    {
+     "seed": 471,
+     "start": 451,
+     "q": 0.01007205118703186,
+     "seedQ": 0.004897818068537396,
+     "choices": 40
+    },
+    {
+     "seed": 500,
+     "start": 480,
+     "q": 0.011585447486052391,
+     "seedQ": 0.006446214138344453,
+     "choices": 42
+    },
+    {
+     "seed": 517,
+     "start": 508,
+     "q": 0.012045800698724407,
+     "seedQ": 0.00543052405558575,
+     "choices": 30
+    },
+    {
+     "seed": 532,
+     "start": 516,
+     "q": 0.005996582850621768,
+     "seedQ": 0.0031152670452770925,
+     "choices": 17
+    },
+    {
+     "seed": 553,
+     "start": 535,
+     "q": 0.00946216475746145,
+     "seedQ": 0.006032825620898907,
+     "choices": 30
+    },
+    {
+     "seed": 566,
+     "start": 554,
+     "q": 0.014332998907600814,
+     "seedQ": 0.008765471545843062,
+     "choices": 24
+    }
+   ],
+   "128/2": [
+    {
+     "seed": 48,
+     "start": 44,
+     "q": 0.006408260350641626,
+     "seedQ": 0.005420731863024775,
+     "choices": 41
+    },
+    {
+     "seed": 92,
+     "start": 77,
+     "q": 0.00816339269339783,
+     "seedQ": 0.0038124703514826885,
+     "choices": 41
+    },
+    {
+     "seed": 147,
+     "start": 118,
+     "q": 0.00664060110885506,
+     "seedQ": 0.005143264800877789,
+     "choices": 63
+    },
+    {
+     "seed": 165,
+     "start": 151,
+     "q": 0.01310521026513134,
+     "seedQ": 0.0037375774197864198,
+     "choices": 40
+    },
+    {
+     "seed": 196,
+     "start": 180,
+     "q": 0.01165046102618511,
+     "seedQ": 0.0056289642526869965,
+     "choices": 38
+    },
+    {
+     "seed": 236,
+     "start": 188,
+     "q": 0.007815347559848515,
+     "seedQ": 0.003649484345406573,
+     "choices": 49
+    },
+    {
+     "seed": 266,
+     "start": 245,
+     "q": 0.0049135435237848135,
+     "seedQ": 0.0026835929549894333,
+     "choices": 71
+    },
+    {
+     "seed": 302,
+     "start": 281,
+     "q": 0.011801762597724752,
+     "seedQ": 0.00444250236883692,
+     "choices": 50
+    },
+    {
+     "seed": 382,
+     "start": 324,
+     "q": 0.008387886638222958,
+     "seedQ": 0.0028096279979126226,
+     "choices": 94
+    },
+    {
+     "seed": 423,
+     "start": 357,
+     "q": 0.005246560359637192,
+     "seedQ": 0.002850786276241468,
+     "choices": 92
+    },
+    {
+     "seed": 447,
+     "start": 413,
+     "q": 0.007831743417691939,
+     "seedQ": 0.005387499929467521,
+     "choices": 83
+    },
+    {
+     "seed": 488,
+     "start": 451,
+     "q": 0.009889764874627782,
+     "seedQ": 0.005700333752269859,
+     "choices": 68
+    },
+    {
+     "seed": 517,
+     "start": 480,
+     "q": 0.012281879866462536,
+     "seedQ": 0.004914565154599981,
+     "choices": 59
+    },
+    {
+     "seed": 533,
+     "start": 507,
+     "q": 0.009386593136535337,
+     "seedQ": 0.003630611358570013,
+     "choices": 46
+    },
+    {
+     "seed": 566,
+     "start": 554,
+     "q": 0.00874542757160357,
+     "seedQ": 0.006040698496517671,
+     "choices": 52
+    },
+    {
+     "seed": 582,
+     "start": 567,
+     "q": 0.013115934311298427,
+     "seedQ": 0.003602759155800661,
+     "choices": 21
+    }
+   ]
+  }
+ },
+ {
+  "text": "Morning handover, Thursday. The first delivery arrived at 06:20. We checked the seals, counted twelve crates and put the milk away. Two crates of peaches were soft on one side. I marked them for the kitchen and left a note on the invoice.\n\nAt 07:10 the freezer alarm sounded. The display read minus eight and the temperature was rising. Ana moved the ice cream to the spare freezer while I called maintenance. The engineer asked me to look behind the door. A strip of cardboard had caught under the seal. Once we pulled it free, the door closed properly. We wrote down the temperature every ten minutes until it was back in range.\n\nThe afternoon delivery is due at two. The driver has a new route and may come to the front entrance. Please leave the side gate open and the empty crates by the ramp. Ana has the signed invoice in her blue folder.",
+  "tokens": [
+   {
+    "text": "Morning",
+    "bytes": [
+     77,
+     111,
+     114,
+     110,
+     105,
+     110,
+     103
+    ],
+    "id": 84344,
+    "surprise": null
+   },
+   {
+    "text": " hand",
+    "bytes": [
+     32,
+     104,
+     97,
+     110,
+     100
+    ],
+    "id": 1424,
+    "surprise": 12.39729118347168
+   },
+   {
+    "text": "over",
+    "bytes": [
+     111,
+     118,
+     101,
+     114
+    ],
+    "id": 1975,
+    "surprise": 5.575461387634277
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 3.9102773666381836
+   },
+   {
+    "text": " Thursday",
+    "bytes": [
+     32,
+     84,
+     104,
+     117,
+     114,
+     115,
+     100,
+     97,
+     121
+    ],
+    "id": 7794,
+    "surprise": 9.79876708984375
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 3.6117286682128906
+   },
+   {
+    "text": " The",
+    "bytes": [
+     32,
+     84,
+     104,
+     101
+    ],
+    "id": 576,
+    "surprise": 2.176541328430176
+   },
+   {
+    "text": " first",
+    "bytes": [
+     32,
+     102,
+     105,
+     114,
+     115,
+     116
+    ],
+    "id": 1156,
+    "surprise": 3.803988456726074
+   },
+   {
+    "text": " delivery",
+    "bytes": [
+     32,
+     100,
+     101,
+     108,
+     105,
+     118,
+     101,
+     114,
+     121
+    ],
+    "id": 9691,
+    "surprise": 8.738911628723145
+   },
+   {
+    "text": " arrived",
+    "bytes": [
+     32,
+     97,
+     114,
+     114,
+     105,
+     118,
+     101,
+     100
+    ],
+    "id": 11465,
+    "surprise": 5.628398895263672
+   },
+   {
+    "text": " at",
+    "bytes": [
+     32,
+     97,
+     116
+    ],
+    "id": 518,
+    "surprise": 0.8448410034179688
+   },
+   {
+    "text": " ",
+    "bytes": [
+     32
+    ],
+    "id": 220,
+    "surprise": 0.5826606750488281
+   },
+   {
+    "text": "0",
+    "bytes": [
+     48
+    ],
+    "id": 15,
+    "surprise": 3.256885528564453
+   },
+   {
+    "text": "6",
+    "bytes": [
+     54
+    ],
+    "id": 21,
+    "surprise": 2.721263885498047
+   },
+   {
+    "text": ":",
+    "bytes": [
+     58
+    ],
+    "id": 25,
+    "surprise": 0.06822776794433594
+   },
+   {
+    "text": "2",
+    "bytes": [
+     50
+    ],
+    "id": 17,
+    "surprise": 4.0550537109375
+   },
+   {
+    "text": "0",
+    "bytes": [
+     48
+    ],
+    "id": 15,
+    "surprise": 0.35858154296875
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.6655406951904297
+   },
+   {
+    "text": " We",
+    "bytes": [
+     32,
+     87,
+     101
+    ],
+    "id": 1205,
+    "surprise": 4.966848373413086
+   },
+   {
+    "text": " checked",
+    "bytes": [
+     32,
+     99,
+     104,
+     101,
+     99,
+     107,
+     101,
+     100
+    ],
+    "id": 10067,
+    "surprise": 5.298427581787109
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.7290019989013672
+   },
+   {
+    "text": " seals",
+    "bytes": [
+     32,
+     115,
+     101,
+     97,
+     108,
+     115
+    ],
+    "id": 56777,
+    "surprise": 8.317644119262695
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 1.960611343383789
+   },
+   {
+    "text": " counted",
+    "bytes": [
+     32,
+     99,
+     111,
+     117,
+     110,
+     116,
+     101,
+     100
+    ],
+    "id": 29994,
+    "surprise": 5.104709625244141
+   },
+   {
+    "text": " twelve",
+    "bytes": [
+     32,
+     116,
+     119,
+     101,
+     108,
+     118,
+     101
+    ],
+    "id": 29235,
+    "surprise": 8.613418579101562
+   },
+   {
+    "text": " crates",
+    "bytes": [
+     32,
+     99,
+     114,
+     97,
+     116,
+     101,
+     115
+    ],
+    "id": 81720,
+    "surprise": 5.420137405395508
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 2.8098983764648438
+   },
+   {
+    "text": " put",
+    "bytes": [
+     32,
+     112,
+     117,
+     116
+    ],
+    "id": 2182,
+    "surprise": 4.481573104858398
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 3.0281124114990234
+   },
+   {
+    "text": " milk",
+    "bytes": [
+     32,
+     109,
+     105,
+     108,
+     107
+    ],
+    "id": 14074,
+    "surprise": 7.627481460571289
+   },
+   {
+    "text": " away",
+    "bytes": [
+     32,
+     97,
+     119,
+     97,
+     121
+    ],
+    "id": 3123,
+    "surprise": 4.422320365905762
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.17090415954589844
+   },
+   {
+    "text": " Two",
+    "bytes": [
+     32,
+     84,
+     119,
+     111
+    ],
+    "id": 9043,
+    "surprise": 6.449275970458984
+   },
+   {
+    "text": " crates",
+    "bytes": [
+     32,
+     99,
+     114,
+     97,
+     116,
+     101,
+     115
+    ],
+    "id": 81720,
+    "surprise": 2.17324161529541
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 2.659393310546875
+   },
+   {
+    "text": " pe",
+    "bytes": [
+     32,
+     112,
+     101
+    ],
+    "id": 1051,
+    "surprise": 7.132260322570801
+   },
+   {
+    "text": "aches",
+    "bytes": [
+     97,
+     99,
+     104,
+     101,
+     115
+    ],
+    "id": 14242,
+    "surprise": 0.043216705322265625
+   },
+   {
+    "text": " were",
+    "bytes": [
+     32,
+     119,
+     101,
+     114,
+     101
+    ],
+    "id": 1033,
+    "surprise": 1.3661746978759766
+   },
+   {
+    "text": " soft",
+    "bytes": [
+     32,
+     115,
+     111,
+     102,
+     116
+    ],
+    "id": 8413,
+    "surprise": 12.465368270874023
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 4.1983232498168945
+   },
+   {
+    "text": " one",
+    "bytes": [
+     32,
+     111,
+     110,
+     101
+    ],
+    "id": 825,
+    "surprise": 5.842281341552734
+   },
+   {
+    "text": " side",
+    "bytes": [
+     32,
+     115,
+     105,
+     100,
+     101
+    ],
+    "id": 3108,
+    "surprise": 0.49013710021972656
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 2.4917068481445312
+   },
+   {
+    "text": " I",
+    "bytes": [
+     32,
+     73
+    ],
+    "id": 358,
+    "surprise": 5.2061920166015625
+   },
+   {
+    "text": " marked",
+    "bytes": [
+     32,
+     109,
+     97,
+     114,
+     107,
+     101,
+     100
+    ],
+    "id": 12864,
+    "surprise": 8.119311332702637
+   },
+   {
+    "text": " them",
+    "bytes": [
+     32,
+     116,
+     104,
+     101,
+     109
+    ],
+    "id": 1105,
+    "surprise": 2.4254283905029297
+   },
+   {
+    "text": " for",
+    "bytes": [
+     32,
+     102,
+     111,
+     114
+    ],
+    "id": 369,
+    "surprise": 2.833005905151367
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.5874786376953125
+   },
+   {
+    "text": " kitchen",
+    "bytes": [
+     32,
+     107,
+     105,
+     116,
+     99,
+     104,
+     101,
+     110
+    ],
+    "id": 9780,
+    "surprise": 4.816746711730957
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 2.5160446166992188
+   },
+   {
+    "text": " left",
+    "bytes": [
+     32,
+     108,
+     101,
+     102,
+     116
+    ],
+    "id": 2115,
+    "surprise": 3.900895118713379
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 4.721230506896973
+   },
+   {
+    "text": " note",
+    "bytes": [
+     32,
+     110,
+     111,
+     116,
+     101
+    ],
+    "id": 5185,
+    "surprise": 1.6674165725708008
+   },
+   {
+    "text": " on",
+    "bytes": [
+     32,
+     111,
+     110
+    ],
+    "id": 389,
+    "surprise": 2.6663570404052734
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.06472396850585938
+   },
+   {
+    "text": " invoice",
+    "bytes": [
+     32,
+     105,
+     110,
+     118,
+     111,
+     105,
+     99,
+     101
+    ],
+    "id": 24615,
+    "surprise": 10.137088775634766
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 6.090435981750488
+   },
+   {
+    "text": "At",
+    "bytes": [
+     65,
+     116
+    ],
+    "id": 1655,
+    "surprise": 4.428896903991699
+   },
+   {
+    "text": " ",
+    "bytes": [
+     32
+    ],
+    "id": 220,
+    "surprise": 1.8526782989501953
+   },
+   {
+    "text": "0",
+    "bytes": [
+     48
+    ],
+    "id": 15,
+    "surprise": 0.799835205078125
+   },
+   {
+    "text": "7",
+    "bytes": [
+     55
+    ],
+    "id": 22,
+    "surprise": 0.9769630432128906
+   },
+   {
+    "text": ":",
+    "bytes": [
+     58
+    ],
+    "id": 25,
+    "surprise": 0.0002346038818359375
+   },
+   {
+    "text": "1",
+    "bytes": [
+     49
+    ],
+    "id": 16,
+    "surprise": 1.7730998992919922
+   },
+   {
+    "text": "0",
+    "bytes": [
+     48
+    ],
+    "id": 15,
+    "surprise": 0.8219032287597656
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 3.136049270629883
+   },
+   {
+    "text": " freezer",
+    "bytes": [
+     32,
+     102,
+     114,
+     101,
+     101,
+     122,
+     101,
+     114
+    ],
+    "id": 49585,
+    "surprise": 10.440775871276855
+   },
+   {
+    "text": " alarm",
+    "bytes": [
+     32,
+     97,
+     108,
+     97,
+     114,
+     109
+    ],
+    "id": 16624,
+    "surprise": 6.882027626037598
+   },
+   {
+    "text": " sounded",
+    "bytes": [
+     32,
+     115,
+     111,
+     117,
+     110,
+     100,
+     101,
+     100
+    ],
+    "id": 34308,
+    "surprise": 1.543731689453125
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.19840621948242188
+   },
+   {
+    "text": " The",
+    "bytes": [
+     32,
+     84,
+     104,
+     101
+    ],
+    "id": 576,
+    "surprise": 0.9362277984619141
+   },
+   {
+    "text": " display",
+    "bytes": [
+     32,
+     100,
+     105,
+     115,
+     112,
+     108,
+     97,
+     121
+    ],
+    "id": 3037,
+    "surprise": 6.147215843200684
+   },
+   {
+    "text": " read",
+    "bytes": [
+     32,
+     114,
+     101,
+     97,
+     100
+    ],
+    "id": 1349,
+    "surprise": 5.267947196960449
+   },
+   {
+    "text": " minus",
+    "bytes": [
+     32,
+     109,
+     105,
+     110,
+     117,
+     115
+    ],
+    "id": 27283,
+    "surprise": 9.742551803588867
+   },
+   {
+    "text": " eight",
+    "bytes": [
+     32,
+     101,
+     105,
+     103,
+     104,
+     116
+    ],
+    "id": 8063,
+    "surprise": 3.257059097290039
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 4.23802375793457
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.6416168212890625
+   },
+   {
+    "text": " temperature",
+    "bytes": [
+     32,
+     116,
+     101,
+     109,
+     112,
+     101,
+     114,
+     97,
+     116,
+     117,
+     114,
+     101
+    ],
+    "id": 9315,
+    "surprise": 2.2253494262695312
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 0.5415515899658203
+   },
+   {
+    "text": " rising",
+    "bytes": [
+     32,
+     114,
+     105,
+     115,
+     105,
+     110,
+     103
+    ],
+    "id": 16062,
+    "surprise": 6.0806684494018555
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.13916015625
+   },
+   {
+    "text": " Ana",
+    "bytes": [
+     32,
+     65,
+     110,
+     97
+    ],
+    "id": 32138,
+    "surprise": 10.374617576599121
+   },
+   {
+    "text": " moved",
+    "bytes": [
+     32,
+     109,
+     111,
+     118,
+     101,
+     100
+    ],
+    "id": 7726,
+    "surprise": 2.933614730834961
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 1.19488525390625
+   },
+   {
+    "text": " ice",
+    "bytes": [
+     32,
+     105,
+     99,
+     101
+    ],
+    "id": 9853,
+    "surprise": 3.186617851257324
+   },
+   {
+    "text": " cream",
+    "bytes": [
+     32,
+     99,
+     114,
+     101,
+     97,
+     109
+    ],
+    "id": 12644,
+    "surprise": 2.4977664947509766
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 2.5874404907226562
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.06187248229980469
+   },
+   {
+    "text": " spare",
+    "bytes": [
+     32,
+     115,
+     112,
+     97,
+     114,
+     101
+    ],
+    "id": 23863,
+    "surprise": 13.71652603149414
+   },
+   {
+    "text": " freezer",
+    "bytes": [
+     32,
+     102,
+     114,
+     101,
+     101,
+     122,
+     101,
+     114
+    ],
+    "id": 49585,
+    "surprise": 2.154247283935547
+   },
+   {
+    "text": " while",
+    "bytes": [
+     32,
+     119,
+     104,
+     105,
+     108,
+     101
+    ],
+    "id": 1393,
+    "surprise": 8.98643970489502
+   },
+   {
+    "text": " I",
+    "bytes": [
+     32,
+     73
+    ],
+    "id": 358,
+    "surprise": 3.566769599914551
+   },
+   {
+    "text": " called",
+    "bytes": [
+     32,
+     99,
+     97,
+     108,
+     108,
+     101,
+     100
+    ],
+    "id": 2598,
+    "surprise": 5.170454025268555
+   },
+   {
+    "text": " maintenance",
+    "bytes": [
+     32,
+     109,
+     97,
+     105,
+     110,
+     116,
+     101,
+     110,
+     97,
+     110,
+     99,
+     101
+    ],
+    "id": 13404,
+    "surprise": 7.028131484985352
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.33008766174316406
+   },
+   {
+    "text": " The",
+    "bytes": [
+     32,
+     84,
+     104,
+     101
+    ],
+    "id": 576,
+    "surprise": 0.8742694854736328
+   },
+   {
+    "text": " engineer",
+    "bytes": [
+     32,
+     101,
+     110,
+     103,
+     105,
+     110,
+     101,
+     101,
+     114
+    ],
+    "id": 23576,
+    "surprise": 9.054564476013184
+   },
+   {
+    "text": " asked",
+    "bytes": [
+     32,
+     97,
+     115,
+     107,
+     101,
+     100
+    ],
+    "id": 4588,
+    "surprise": 5.062497138977051
+   },
+   {
+    "text": " me",
+    "bytes": [
+     32,
+     109,
+     101
+    ],
+    "id": 752,
+    "surprise": 0.7726612091064453
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 0.1848163604736328
+   },
+   {
+    "text": " look",
+    "bytes": [
+     32,
+     108,
+     111,
+     111,
+     107
+    ],
+    "id": 1401,
+    "surprise": 4.807000160217285
+   },
+   {
+    "text": " behind",
+    "bytes": [
+     32,
+     98,
+     101,
+     104,
+     105,
+     110,
+     100
+    ],
+    "id": 4815,
+    "surprise": 6.91392707824707
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.49985313415527344
+   },
+   {
+    "text": " door",
+    "bytes": [
+     32,
+     100,
+     111,
+     111,
+     114
+    ],
+    "id": 6006,
+    "surprise": 2.3814172744750977
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 1.2188491821289062
+   },
+   {
+    "text": " A",
+    "bytes": [
+     32,
+     65
+    ],
+    "id": 362,
+    "surprise": 5.026649475097656
+   },
+   {
+    "text": " strip",
+    "bytes": [
+     32,
+     115,
+     116,
+     114,
+     105,
+     112
+    ],
+    "id": 13316,
+    "surprise": 10.47507095336914
+   },
+   {
+    "text": " of",
+    "bytes": [
+     32,
+     111,
+     102
+    ],
+    "id": 315,
+    "surprise": 0.4047355651855469
+   },
+   {
+    "text": " cardboard",
+    "bytes": [
+     32,
+     99,
+     97,
+     114,
+     100,
+     98,
+     111,
+     97,
+     114,
+     100
+    ],
+    "id": 53943,
+    "surprise": 5.4684906005859375
+   },
+   {
+    "text": " had",
+    "bytes": [
+     32,
+     104,
+     97,
+     100
+    ],
+    "id": 1030,
+    "surprise": 4.831683158874512
+   },
+   {
+    "text": " caught",
+    "bytes": [
+     32,
+     99,
+     97,
+     117,
+     103,
+     104,
+     116
+    ],
+    "id": 10568,
+    "surprise": 7.386285781860352
+   },
+   {
+    "text": " under",
+    "bytes": [
+     32,
+     117,
+     110,
+     100,
+     101,
+     114
+    ],
+    "id": 1212,
+    "surprise": 5.409487724304199
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.0267181396484375
+   },
+   {
+    "text": " seal",
+    "bytes": [
+     32,
+     115,
+     101,
+     97,
+     108
+    ],
+    "id": 25349,
+    "surprise": 7.829934120178223
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.6349010467529297
+   },
+   {
+    "text": " Once",
+    "bytes": [
+     32,
+     79,
+     110,
+     99,
+     101
+    ],
+    "id": 9646,
+    "surprise": 8.288162231445312
+   },
+   {
+    "text": " we",
+    "bytes": [
+     32,
+     119,
+     101
+    ],
+    "id": 582,
+    "surprise": 2.3704490661621094
+   },
+   {
+    "text": " pulled",
+    "bytes": [
+     32,
+     112,
+     117,
+     108,
+     108,
+     101,
+     100
+    ],
+    "id": 13238,
+    "surprise": 5.392605781555176
+   },
+   {
+    "text": " it",
+    "bytes": [
+     32,
+     105,
+     116
+    ],
+    "id": 432,
+    "surprise": 1.7661209106445312
+   },
+   {
+    "text": " free",
+    "bytes": [
+     32,
+     102,
+     114,
+     101,
+     101
+    ],
+    "id": 1910,
+    "surprise": 2.1205482482910156
+   },
+   {
+    "text": ",",
+    "bytes": [
+     44
+    ],
+    "id": 11,
+    "surprise": 0.10741043090820312
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 1.0474700927734375
+   },
+   {
+    "text": " door",
+    "bytes": [
+     32,
+     100,
+     111,
+     111,
+     114
+    ],
+    "id": 6006,
+    "surprise": 5.057029724121094
+   },
+   {
+    "text": " closed",
+    "bytes": [
+     32,
+     99,
+     108,
+     111,
+     115,
+     101,
+     100
+    ],
+    "id": 7877,
+    "surprise": 4.054355621337891
+   },
+   {
+    "text": " properly",
+    "bytes": [
+     32,
+     112,
+     114,
+     111,
+     112,
+     101,
+     114,
+     108,
+     121
+    ],
+    "id": 10277,
+    "surprise": 3.4054603576660156
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.5899715423583984
+   },
+   {
+    "text": " We",
+    "bytes": [
+     32,
+     87,
+     101
+    ],
+    "id": 1205,
+    "surprise": 1.7420597076416016
+   },
+   {
+    "text": " wrote",
+    "bytes": [
+     32,
+     119,
+     114,
+     111,
+     116,
+     101
+    ],
+    "id": 6139,
+    "surprise": 8.722799301147461
+   },
+   {
+    "text": " down",
+    "bytes": [
+     32,
+     100,
+     111,
+     119,
+     110
+    ],
+    "id": 1495,
+    "surprise": 1.6938152313232422
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.14524078369140625
+   },
+   {
+    "text": " temperature",
+    "bytes": [
+     32,
+     116,
+     101,
+     109,
+     112,
+     101,
+     114,
+     97,
+     116,
+     117,
+     114,
+     101
+    ],
+    "id": 9315,
+    "surprise": 6.107436180114746
+   },
+   {
+    "text": " every",
+    "bytes": [
+     32,
+     101,
+     118,
+     101,
+     114,
+     121
+    ],
+    "id": 1449,
+    "surprise": 9.164472579956055
+   },
+   {
+    "text": " ten",
+    "bytes": [
+     32,
+     116,
+     101,
+     110
+    ],
+    "id": 5779,
+    "surprise": 6.103597640991211
+   },
+   {
+    "text": " minutes",
+    "bytes": [
+     32,
+     109,
+     105,
+     110,
+     117,
+     116,
+     101,
+     115
+    ],
+    "id": 4420,
+    "surprise": 0.0122528076171875
+   },
+   {
+    "text": " until",
+    "bytes": [
+     32,
+     117,
+     110,
+     116,
+     105,
+     108
+    ],
+    "id": 3080,
+    "surprise": 3.633169174194336
+   },
+   {
+    "text": " it",
+    "bytes": [
+     32,
+     105,
+     116
+    ],
+    "id": 432,
+    "surprise": 3.517195701599121
+   },
+   {
+    "text": " was",
+    "bytes": [
+     32,
+     119,
+     97,
+     115
+    ],
+    "id": 572,
+    "surprise": 1.7935371398925781
+   },
+   {
+    "text": " back",
+    "bytes": [
+     32,
+     98,
+     97,
+     99,
+     107
+    ],
+    "id": 1182,
+    "surprise": 5.729294776916504
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 5.228839874267578
+   },
+   {
+    "text": " range",
+    "bytes": [
+     32,
+     114,
+     97,
+     110,
+     103,
+     101
+    ],
+    "id": 2088,
+    "surprise": 3.688262939453125
+   },
+   {
+    "text": ".\n\n",
+    "bytes": [
+     46,
+     10,
+     10
+    ],
+    "id": 382,
+    "surprise": 1.5367717742919922
+   },
+   {
+    "text": "The",
+    "bytes": [
+     84,
+     104,
+     101
+    ],
+    "id": 785,
+    "surprise": 1.5940685272216797
+   },
+   {
+    "text": " afternoon",
+    "bytes": [
+     32,
+     97,
+     102,
+     116,
+     101,
+     114,
+     110,
+     111,
+     111,
+     110
+    ],
+    "id": 13354,
+    "surprise": 5.893781661987305
+   },
+   {
+    "text": " delivery",
+    "bytes": [
+     32,
+     100,
+     101,
+     108,
+     105,
+     118,
+     101,
+     114,
+     121
+    ],
+    "id": 9691,
+    "surprise": 5.487831115722656
+   },
+   {
+    "text": " is",
+    "bytes": [
+     32,
+     105,
+     115
+    ],
+    "id": 374,
+    "surprise": 7.695164680480957
+   },
+   {
+    "text": " due",
+    "bytes": [
+     32,
+     100,
+     117,
+     101
+    ],
+    "id": 4152,
+    "surprise": 2.5515193939208984
+   },
+   {
+    "text": " at",
+    "bytes": [
+     32,
+     97,
+     116
+    ],
+    "id": 518,
+    "surprise": 3.9068336486816406
+   },
+   {
+    "text": " two",
+    "bytes": [
+     32,
+     116,
+     119,
+     111
+    ],
+    "id": 1378,
+    "surprise": 5.182906150817871
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.7522144317626953
+   },
+   {
+    "text": " The",
+    "bytes": [
+     32,
+     84,
+     104,
+     101
+    ],
+    "id": 576,
+    "surprise": 1.4150142669677734
+   },
+   {
+    "text": " driver",
+    "bytes": [
+     32,
+     100,
+     114,
+     105,
+     118,
+     101,
+     114
+    ],
+    "id": 5579,
+    "surprise": 3.5932626724243164
+   },
+   {
+    "text": " has",
+    "bytes": [
+     32,
+     104,
+     97,
+     115
+    ],
+    "id": 702,
+    "surprise": 4.568487167358398
+   },
+   {
+    "text": " a",
+    "bytes": [
+     32,
+     97
+    ],
+    "id": 264,
+    "surprise": 2.4676856994628906
+   },
+   {
+    "text": " new",
+    "bytes": [
+     32,
+     110,
+     101,
+     119
+    ],
+    "id": 501,
+    "surprise": 3.1578140258789062
+   },
+   {
+    "text": " route",
+    "bytes": [
+     32,
+     114,
+     111,
+     117,
+     116,
+     101
+    ],
+    "id": 6021,
+    "surprise": 6.14525032043457
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 1.9831428527832031
+   },
+   {
+    "text": " may",
+    "bytes": [
+     32,
+     109,
+     97,
+     121
+    ],
+    "id": 1231,
+    "surprise": 5.709573745727539
+   },
+   {
+    "text": " come",
+    "bytes": [
+     32,
+     99,
+     111,
+     109,
+     101
+    ],
+    "id": 2525,
+    "surprise": 2.829854965209961
+   },
+   {
+    "text": " to",
+    "bytes": [
+     32,
+     116,
+     111
+    ],
+    "id": 311,
+    "surprise": 2.248994827270508
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.6066761016845703
+   },
+   {
+    "text": " front",
+    "bytes": [
+     32,
+     102,
+     114,
+     111,
+     110,
+     116
+    ],
+    "id": 4065,
+    "surprise": 5.397395133972168
+   },
+   {
+    "text": " entrance",
+    "bytes": [
+     32,
+     101,
+     110,
+     116,
+     114,
+     97,
+     110,
+     99,
+     101
+    ],
+    "id": 19809,
+    "surprise": 8.479962348937988
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.59295654296875
+   },
+   {
+    "text": " Please",
+    "bytes": [
+     32,
+     80,
+     108,
+     101,
+     97,
+     115,
+     101
+    ],
+    "id": 5209,
+    "surprise": 5.316061019897461
+   },
+   {
+    "text": " leave",
+    "bytes": [
+     32,
+     108,
+     101,
+     97,
+     118,
+     101
+    ],
+    "id": 5274,
+    "surprise": 4.551405906677246
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.8113117218017578
+   },
+   {
+    "text": " side",
+    "bytes": [
+     32,
+     115,
+     105,
+     100,
+     101
+    ],
+    "id": 3108,
+    "surprise": 6.2921295166015625
+   },
+   {
+    "text": " gate",
+    "bytes": [
+     32,
+     103,
+     97,
+     116,
+     101
+    ],
+    "id": 18126,
+    "surprise": 3.3808536529541016
+   },
+   {
+    "text": " open",
+    "bytes": [
+     32,
+     111,
+     112,
+     101,
+     110
+    ],
+    "id": 1787,
+    "surprise": 0.32787513732910156
+   },
+   {
+    "text": " and",
+    "bytes": [
+     32,
+     97,
+     110,
+     100
+    ],
+    "id": 323,
+    "surprise": 2.8850784301757812
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 2.136627197265625
+   },
+   {
+    "text": " empty",
+    "bytes": [
+     32,
+     101,
+     109,
+     112,
+     116,
+     121
+    ],
+    "id": 4287,
+    "surprise": 7.146733283996582
+   },
+   {
+    "text": " crates",
+    "bytes": [
+     32,
+     99,
+     114,
+     97,
+     116,
+     101,
+     115
+    ],
+    "id": 81720,
+    "surprise": 4.644748687744141
+   },
+   {
+    "text": " by",
+    "bytes": [
+     32,
+     98,
+     121
+    ],
+    "id": 553,
+    "surprise": 5.103361129760742
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 0.00774383544921875
+   },
+   {
+    "text": " ramp",
+    "bytes": [
+     32,
+     114,
+     97,
+     109,
+     112
+    ],
+    "id": 22294,
+    "surprise": 8.560768127441406
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.6882457733154297
+   },
+   {
+    "text": " Ana",
+    "bytes": [
+     32,
+     65,
+     110,
+     97
+    ],
+    "id": 32138,
+    "surprise": 7.892269134521484
+   },
+   {
+    "text": " has",
+    "bytes": [
+     32,
+     104,
+     97,
+     115
+    ],
+    "id": 702,
+    "surprise": 3.1677722930908203
+   },
+   {
+    "text": " the",
+    "bytes": [
+     32,
+     116,
+     104,
+     101
+    ],
+    "id": 279,
+    "surprise": 3.6019630432128906
+   },
+   {
+    "text": " signed",
+    "bytes": [
+     32,
+     115,
+     105,
+     103,
+     110,
+     101,
+     100
+    ],
+    "id": 8499,
+    "surprise": 10.51633358001709
+   },
+   {
+    "text": " invoice",
+    "bytes": [
+     32,
+     105,
+     110,
+     118,
+     111,
+     105,
+     99,
+     101
+    ],
+    "id": 24615,
+    "surprise": 2.2935781478881836
+   },
+   {
+    "text": " in",
+    "bytes": [
+     32,
+     105,
+     110
+    ],
+    "id": 304,
+    "surprise": 4.567897796630859
+   },
+   {
+    "text": " her",
+    "bytes": [
+     32,
+     104,
+     101,
+     114
+    ],
+    "id": 1059,
+    "surprise": 1.0107421875
+   },
+   {
+    "text": " blue",
+    "bytes": [
+     32,
+     98,
+     108,
+     117,
+     101
+    ],
+    "id": 6303,
+    "surprise": 9.6095552444458
+   },
+   {
+    "text": " folder",
+    "bytes": [
+     32,
+     102,
+     111,
+     108,
+     100,
+     101,
+     114
+    ],
+    "id": 8527,
+    "surprise": 5.257808685302734
+   },
+   {
+    "text": ".",
+    "bytes": [
+     46
+    ],
+    "id": 13,
+    "surprise": 0.2906970977783203
+   }
+  ],
+  "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61",
+  "episodes": {
+   "8/1": [
+    {
+     "seed": 18,
+     "start": 10,
+     "q": 0.010541193055267517,
+     "seedQ": 0.008569598995998351,
+     "choices": 11
+    },
+    {
+     "seed": 55,
+     "start": 53,
+     "q": 0.005979374329089293,
+     "seedQ": 0.0058633978616595694,
+     "choices": 38
+    },
+    {
+     "seed": 65,
+     "start": 61,
+     "q": 0.009712370874706111,
+     "seedQ": 0.008530933203210633,
+     "choices": 5
+    },
+    {
+     "seed": 80,
+     "start": 80,
+     "q": 0.0076907430542062505,
+     "seedQ": 0.0076907430542062505,
+     "choices": 12
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.006325744876428174,
+     "seedQ": 0.0041624399049049465,
+     "choices": 18
+    },
+    {
+     "seed": 126,
+     "start": 124,
+     "q": 0.007143499666163344,
+     "seedQ": 0.0068602437976715835,
+     "choices": 30
+    },
+    {
+     "seed": 141,
+     "start": 132,
+     "q": 0.017646280683111693,
+     "seedQ": 0.012187807128627215,
+     "choices": 10
+    },
+    {
+     "seed": 153,
+     "start": 140,
+     "q": 0.01591633071373799,
+     "seedQ": 0.00532331834658617,
+     "choices": 14
+    },
+    {
+     "seed": 170,
+     "start": 148,
+     "q": 0.01010871078224812,
+     "seedQ": 0.0054114382705103825,
+     "choices": 23
+    }
+   ],
+   "8/2": [
+    {
+     "seed": 18,
+     "start": 10,
+     "q": 0.010541193055267517,
+     "seedQ": 0.008569598995998351,
+     "choices": 11
+    },
+    {
+     "seed": 38,
+     "start": 23,
+     "q": 0.012100660967995752,
+     "seedQ": 0.005390480784877916,
+     "choices": 21
+    },
+    {
+     "seed": 55,
+     "start": 53,
+     "q": 0.006157491070888255,
+     "seedQ": 0.0060799379315723545,
+     "choices": 25
+    },
+    {
+     "seed": 65,
+     "start": 61,
+     "q": 0.009712370874706111,
+     "seedQ": 0.008530933203210633,
+     "choices": 5
+    },
+    {
+     "seed": 80,
+     "start": 80,
+     "q": 0.0076907430542062505,
+     "seedQ": 0.0076907430542062505,
+     "choices": 12
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.006325744876428174,
+     "seedQ": 0.0041624399049049465,
+     "choices": 18
+    },
+    {
+     "seed": 126,
+     "start": 124,
+     "q": 0.007143499666163344,
+     "seedQ": 0.0068602437976715835,
+     "choices": 30
+    },
+    {
+     "seed": 160,
+     "start": 141,
+     "q": 0.01778452474847414,
+     "seedQ": 0.006351343919621777,
+     "choices": 29
+    },
+    {
+     "seed": 174,
+     "start": 149,
+     "q": 0.009796641216223367,
+     "seedQ": 0.0041346563883443155,
+     "choices": 26
+    }
+   ],
+   "16/1": [
+    {
+     "seed": 21,
+     "start": 18,
+     "q": 0.011012127141754091,
+     "seedQ": 0.009834844456293568,
+     "choices": 14
+    },
+    {
+     "seed": 55,
+     "start": 26,
+     "q": 0.005489426091006291,
+     "seedQ": 0.005270140254641342,
+     "choices": 30
+    },
+    {
+     "seed": 65,
+     "start": 56,
+     "q": 0.007043668730282171,
+     "seedQ": 0.0044256045034285485,
+     "choices": 32
+    },
+    {
+     "seed": 80,
+     "start": 65,
+     "q": 0.006030918268873864,
+     "seedQ": 0.0047214291420818455,
+     "choices": 17
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.004966767080577583,
+     "seedQ": 0.004233306825492611,
+     "choices": 33
+    },
+    {
+     "seed": 126,
+     "start": 124,
+     "q": 0.007143499666163344,
+     "seedQ": 0.0068602437976715835,
+     "choices": 30
+    },
+    {
+     "seed": 143,
+     "start": 139,
+     "q": 0.016910090469547612,
+     "seedQ": 0.010249480595238114,
+     "choices": 12
+    },
+    {
+     "seed": 153,
+     "start": 148,
+     "q": 0.012997245891059273,
+     "seedQ": 0.005711511258083779,
+     "choices": 7
+    }
+   ],
+   "16/2": [
+    {
+     "seed": 21,
+     "start": 18,
+     "q": 0.011012127141754091,
+     "seedQ": 0.009834844456293568,
+     "choices": 14
+    },
+    {
+     "seed": 38,
+     "start": 26,
+     "q": 0.01032249857040557,
+     "seedQ": 0.004832427224600866,
+     "choices": 13
+    },
+    {
+     "seed": 55,
+     "start": 53,
+     "q": 0.007049065011706768,
+     "seedQ": 0.007005298146420591,
+     "choices": 22
+    },
+    {
+     "seed": 65,
+     "start": 61,
+     "q": 0.009712370874706111,
+     "seedQ": 0.008530933203210633,
+     "choices": 5
+    },
+    {
+     "seed": 87,
+     "start": 80,
+     "q": 0.006029948272607721,
+     "seedQ": 0.004197294370509863,
+     "choices": 19
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.006325744876428174,
+     "seedQ": 0.0041624399049049465,
+     "choices": 18
+    },
+    {
+     "seed": 126,
+     "start": 124,
+     "q": 0.007143499666163344,
+     "seedQ": 0.0068602437976715835,
+     "choices": 30
+    },
+    {
+     "seed": 160,
+     "start": 141,
+     "q": 0.01778452474847414,
+     "seedQ": 0.006351343919621777,
+     "choices": 29
+    },
+    {
+     "seed": 179,
+     "start": 149,
+     "q": 0.010127678702823079,
+     "seedQ": 0.0023525418084520133,
+     "choices": 31
+    }
+   ],
+   "32/1": [
+    {
+     "seed": 21,
+     "start": 18,
+     "q": 0.011012127141754091,
+     "seedQ": 0.009834844456293568,
+     "choices": 14
+    },
+    {
+     "seed": 55,
+     "start": 26,
+     "q": 0.005489426091006291,
+     "seedQ": 0.005270140254641342,
+     "choices": 30
+    },
+    {
+     "seed": 65,
+     "start": 56,
+     "q": 0.007043668730282171,
+     "seedQ": 0.0044256045034285485,
+     "choices": 32
+    },
+    {
+     "seed": 80,
+     "start": 65,
+     "q": 0.006030918268873864,
+     "seedQ": 0.0047214291420818455,
+     "choices": 17
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.004966767080577583,
+     "seedQ": 0.004233306825492611,
+     "choices": 33
+    },
+    {
+     "seed": 126,
+     "start": 124,
+     "q": 0.007143499666163344,
+     "seedQ": 0.0068602437976715835,
+     "choices": 30
+    },
+    {
+     "seed": 143,
+     "start": 139,
+     "q": 0.016910090469547612,
+     "seedQ": 0.010249480595238114,
+     "choices": 12
+    },
+    {
+     "seed": 153,
+     "start": 148,
+     "q": 0.012997245891059273,
+     "seedQ": 0.005711511258083779,
+     "choices": 7
+    }
+   ],
+   "32/2": [
+    {
+     "seed": 38,
+     "start": 23,
+     "q": 0.01080136876475013,
+     "seedQ": 0.005904613162932892,
+     "choices": 31
+    },
+    {
+     "seed": 55,
+     "start": 53,
+     "q": 0.006157491070888255,
+     "seedQ": 0.0060799379315723545,
+     "choices": 25
+    },
+    {
+     "seed": 65,
+     "start": 61,
+     "q": 0.009712370874706111,
+     "seedQ": 0.008530933203210633,
+     "choices": 5
+    },
+    {
+     "seed": 80,
+     "start": 80,
+     "q": 0.0076907430542062505,
+     "seedQ": 0.0076907430542062505,
+     "choices": 12
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.006325744876428174,
+     "seedQ": 0.0041624399049049465,
+     "choices": 18
+    },
+    {
+     "seed": 160,
+     "start": 130,
+     "q": 0.011286990807279407,
+     "seedQ": 0.004731113026506084,
+     "choices": 64
+    },
+    {
+     "seed": 174,
+     "start": 141,
+     "q": 0.016338033962097903,
+     "seedQ": 0.003224714012985963,
+     "choices": 37
+    }
+   ],
+   "64/1": [
+    {
+     "seed": 21,
+     "start": 18,
+     "q": 0.011012127141754091,
+     "seedQ": 0.009834844456293568,
+     "choices": 14
+    },
+    {
+     "seed": 38,
+     "start": 26,
+     "q": 0.01032249857040557,
+     "seedQ": 0.004832427224600866,
+     "choices": 13
+    },
+    {
+     "seed": 55,
+     "start": 53,
+     "q": 0.007049065011706768,
+     "seedQ": 0.007005298146420591,
+     "choices": 22
+    },
+    {
+     "seed": 65,
+     "start": 61,
+     "q": 0.009712370874706111,
+     "seedQ": 0.008530933203210633,
+     "choices": 5
+    },
+    {
+     "seed": 80,
+     "start": 80,
+     "q": 0.0076907430542062505,
+     "seedQ": 0.0076907430542062505,
+     "choices": 12
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.006325744876428174,
+     "seedQ": 0.0041624399049049465,
+     "choices": 18
+    },
+    {
+     "seed": 126,
+     "start": 124,
+     "q": 0.007143499666163344,
+     "seedQ": 0.0068602437976715835,
+     "choices": 30
+    },
+    {
+     "seed": 143,
+     "start": 139,
+     "q": 0.016910090469547612,
+     "seedQ": 0.010249480595238114,
+     "choices": 12
+    },
+    {
+     "seed": 160,
+     "start": 148,
+     "q": 0.011143924351053408,
+     "seedQ": 0.004880299950575706,
+     "choices": 14
+    },
+    {
+     "seed": 170,
+     "start": 163,
+     "q": 0.007993775843269713,
+     "seedQ": 0.004288530116977496,
+     "choices": 15
+    }
+   ],
+   "64/2": [
+    {
+     "seed": 38,
+     "start": 23,
+     "q": 0.01080136876475013,
+     "seedQ": 0.005904613162932892,
+     "choices": 31
+    },
+    {
+     "seed": 55,
+     "start": 53,
+     "q": 0.006157491070888255,
+     "seedQ": 0.0060799379315723545,
+     "choices": 25
+    },
+    {
+     "seed": 65,
+     "start": 61,
+     "q": 0.009712370874706111,
+     "seedQ": 0.008530933203210633,
+     "choices": 5
+    },
+    {
+     "seed": 80,
+     "start": 80,
+     "q": 0.0076907430542062505,
+     "seedQ": 0.0076907430542062505,
+     "choices": 12
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.006325744876428174,
+     "seedQ": 0.0041624399049049465,
+     "choices": 18
+    },
+    {
+     "seed": 179,
+     "start": 130,
+     "q": 0.010912525414672913,
+     "seedQ": 0.000592825914334516,
+     "choices": 83
+    }
+   ],
+   "128/1": [
+    {
+     "seed": 21,
+     "start": 18,
+     "q": 0.011012127141754091,
+     "seedQ": 0.009834844456293568,
+     "choices": 14
+    },
+    {
+     "seed": 38,
+     "start": 26,
+     "q": 0.01032249857040557,
+     "seedQ": 0.004832427224600866,
+     "choices": 13
+    },
+    {
+     "seed": 55,
+     "start": 53,
+     "q": 0.007049065011706768,
+     "seedQ": 0.007005298146420591,
+     "choices": 22
+    },
+    {
+     "seed": 65,
+     "start": 61,
+     "q": 0.009712370874706111,
+     "seedQ": 0.008530933203210633,
+     "choices": 5
+    },
+    {
+     "seed": 80,
+     "start": 80,
+     "q": 0.0076907430542062505,
+     "seedQ": 0.0076907430542062505,
+     "choices": 12
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.006325744876428174,
+     "seedQ": 0.0041624399049049465,
+     "choices": 18
+    },
+    {
+     "seed": 126,
+     "start": 124,
+     "q": 0.007143499666163344,
+     "seedQ": 0.0068602437976715835,
+     "choices": 30
+    },
+    {
+     "seed": 143,
+     "start": 139,
+     "q": 0.016910090469547612,
+     "seedQ": 0.010249480595238114,
+     "choices": 12
+    },
+    {
+     "seed": 160,
+     "start": 148,
+     "q": 0.011143924351053408,
+     "seedQ": 0.004880299950575706,
+     "choices": 14
+    },
+    {
+     "seed": 170,
+     "start": 163,
+     "q": 0.007993775843269713,
+     "seedQ": 0.004288530116977496,
+     "choices": 15
+    }
+   ],
+   "128/2": [
+    {
+     "seed": 38,
+     "start": 23,
+     "q": 0.01080136876475013,
+     "seedQ": 0.005904613162932892,
+     "choices": 31
+    },
+    {
+     "seed": 55,
+     "start": 53,
+     "q": 0.006157491070888255,
+     "seedQ": 0.0060799379315723545,
+     "choices": 25
+    },
+    {
+     "seed": 65,
+     "start": 61,
+     "q": 0.009712370874706111,
+     "seedQ": 0.008530933203210633,
+     "choices": 5
+    },
+    {
+     "seed": 80,
+     "start": 80,
+     "q": 0.0076907430542062505,
+     "seedQ": 0.0076907430542062505,
+     "choices": 12
+    },
+    {
+     "seed": 105,
+     "start": 89,
+     "q": 0.006325744876428174,
+     "seedQ": 0.0041624399049049465,
+     "choices": 18
+    },
+    {
+     "seed": 179,
+     "start": 130,
+     "q": 0.010912525414672913,
+     "seedQ": 0.000592825914334516,
+     "choices": 83
+    }
+   ]
+  }
  }
 ]

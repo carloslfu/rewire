@@ -7,6 +7,7 @@ import { ModelFiles } from "../live/files";
 import { FULL, runUnits } from "../live/pace";
 import release from "../live/release.json";
 import { manifest_hash } from "../path/experiments.json";
+import { EpisodeBuilder, FIRST_KEY_LAYER, KEY_BLOCK } from "./episodes";
 import { CONTEXT, MAX_TOKENS, MAX_CHARS, OVERLAP, type ScoredToken, type Update } from "./data";
 
 declare const self: DedicatedWorkerGlobalScope;
@@ -57,6 +58,11 @@ async function score(text: string) {
       `This passage has ${ids.length.toLocaleString("en-US")} tokens. The limit is ${MAX_TOKENS.toLocaleString("en-US")} per run.`,
     );
   const tokens: ScoredToken[] = ids.map((id) => ({ ...tokenizer.pieceData(id), id, surprise: null }));
+  const config = configOf(manifest, CONTEXT);
+  const headWidth = config.kvHeads * config.headSize;
+  const layers = config.floors - FIRST_KEY_LAYER;
+  const width = layers * headWidth;
+  const builder = new EpisodeBuilder(tokens, width);
   if (ids.length > 1) {
     if (!conversation) {
       let before = 0,
@@ -70,37 +76,56 @@ async function score(text: string) {
         before += file.bytes;
         return buffer;
       });
-      conversation = new Model(device, configOf(manifest, CONTEXT), weights.weights).conversation();
+      conversation = new Model(device, config, weights.weights).conversation();
+      conversation.enableKeyCapture(FIRST_KEY_LAYER);
     }
     const c = conversation;
     c.rewind(0);
-    let next = 1;
-    while (next < ids.length) {
-      if (c.length === CONTEXT) {
-        c.rewind(0);
-        c.read(ids.slice(next - OVERLAP, next - 1));
+    for (let begin = 0; begin < ids.length; begin += KEY_BLOCK) {
+      const end = Math.min(begin + KEY_BLOCK, ids.length);
+      const block = new Float32Array((end - begin) * width);
+      let pos = begin;
+      while (pos < end) {
+        if (c.length === CONTEXT) {
+          c.rewind(0);
+          c.read(ids.slice(pos - OVERLAP + 1, pos));
+        }
+        const local = c.length;
+        const count = Math.min(end - pos, CONTEXT - local);
+        const predictions = Math.min(count, ids.length - 1 - pos);
+        await runUnits({
+          count: predictions,
+          ring: RING,
+          stale: () => false,
+          pace: () => FULL,
+          submit: (i) => c.compareStep(ids[pos + i], ids[pos + i + 1], i),
+          take: async (i) => {
+            const index = pos + i + 1;
+            const result = await c.result(i);
+            if (result.token !== ids[index] || !Number.isFinite(result.lp1) || result.lp1 > 0.00001)
+              throw new Error("The GPU returned an invalid token score. Try another browser.");
+            tokens[index].surprise = Math.max(0, -result.lp1);
+            if (i % 8 === 0 || i === predictions - 1)
+              status(`Scoring token ${index + 1} of ${ids.length}…`);
+            return false;
+          },
+        });
+        // Predicting the last token reads its predecessor. Read the last token itself for its key.
+        if (predictions < count) c.read([ids[ids.length - 1]]);
+        const raw = await c.readCapturedKeys(local, count);
+        for (let t = 0; t < count; t++)
+          for (let l = 0; l < layers; l++) {
+            const off = (l * count + t) * headWidth;
+            block.set(raw.subarray(off, off + headWidth), (pos - begin + t) * width + l * headWidth);
+          }
+        pos += count;
       }
-      const count = Math.min(ids.length - next, CONTEXT - c.length);
-      await runUnits({
-        count,
-        ring: RING,
-        stale: () => false,
-        pace: () => FULL,
-        submit: (i) => c.compareStep(ids[next + i - 1], ids[next + i], i),
-        take: async (i) => {
-          const index = next + i;
-          const result = await c.result(i);
-          if (result.token !== ids[index] || !Number.isFinite(result.lp1) || result.lp1 > 0.00001)
-            throw new Error("The GPU returned an invalid token score. Try another browser.");
-          tokens[index].surprise = Math.max(0, -result.lp1);
-          if (i % 8 === 0 || i === count - 1) status(`Scoring token ${index + 1} of ${ids.length}…`);
-          return false;
-        },
-      });
-      next += count;
+      builder.add(block);
     }
   }
-  post({ kind: "result", measurement: { text, tokens, manifest: manifest_hash } });
+  status("Finding episode boundaries…");
+  const episodes = ids.length === 1 ? builder.runs : builder.finish();
+  post({ kind: "result", measurement: { text, tokens, manifest: manifest_hash, episodes } });
 }
 
 let busy = false;

@@ -60,8 +60,7 @@ export function Custom({
     try {
       const loaded = await Promise.all(
         files.map(async (f) => {
-          if (f.size > 4 * MAX_CHARS)
-            throw new Error(`${f.name} is too large. Choose a shorter passage.`);
+          if (f.size > 4 * MAX_CHARS) throw new Error(`${f.name} is too large. Choose a shorter passage.`);
           const text = new TextDecoder("utf-8", { fatal: true }).decode(await f.arrayBuffer());
           if (!text.trim() || text.length > MAX_CHARS)
             throw new Error(
@@ -85,7 +84,7 @@ export function Custom({
     setError("");
     if (!navigator.gpu) {
       setError(
-        "Scoring your text needs WebGPU. Use a browser with WebGPU enabled, or explore the three measured examples.",
+        "Scoring your text needs WebGPU. Use a browser with WebGPU enabled, or explore the measured examples.",
       );
       return;
     }
@@ -203,8 +202,8 @@ export function Custom({
       )}
       {!doc.measured && (
         <p className="custom-limit">
-          Up to {MAX_TOKENS.toLocaleString("en-US")} tokens per passage. Open several .txt files to
-          compare them one at a time.
+          Up to {MAX_TOKENS.toLocaleString("en-US")} tokens per passage. Open several .txt files to compare
+          them one at a time.
         </p>
       )}
     </section>

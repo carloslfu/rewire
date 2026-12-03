@@ -707,3 +707,159 @@ footer {
 .doc-select select {
   min-width: 0;
 }
+.view-row,
+.marker-key,
+.view-switch,
+.episode-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.view-row {
+  gap: 0.45rem 1rem;
+  margin: 0.95rem 0 0.85rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.view-switch {
+  border: 1px solid #bdbab3;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.view-switch button {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.82rem;
+  color: #46433e;
+}
+.view-switch button[aria-pressed="true"] {
+  background: #343b3a;
+  color: white;
+}
+.view-switch button:focus-visible {
+  outline-offset: -3px;
+}
+.marker-key {
+  gap: 0.3rem 1.1rem;
+  color: #484640;
+  font-size: 0.82rem;
+  margin-top: 0.4rem;
+}
+.marker-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.marker-key b {
+  inline-size: 1em;
+  text-align: center;
+}
+.key-dot {
+  color: #086662;
+  font-size: 0.8em;
+}
+.key-start,
+.key-match,
+.episode-origin .key-match {
+  color: #334f72;
+}
+.episode-pins {
+  position: absolute;
+  top: -0.32em;
+  left: 0;
+  right: 0;
+  display: flex;
+  height: 0.35em;
+  pointer-events: none;
+}
+.episode-pins > span {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+}
+.pin {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 7px;
+  height: 7px;
+  border-top: 2px solid #334f72;
+  border-left: 2px solid #334f72;
+}
+.pin.matched {
+  background: #334f72;
+  border: 0;
+  width: 6px;
+  height: 6px;
+  transform: translate(1px, -1px) rotate(45deg);
+}
+.boundary-note {
+  border-top: 1px solid #d6d2cb;
+  margin-top: 0.7rem;
+  padding-top: 0.65rem;
+  font-size: 0.85rem;
+  color: #46433e;
+  line-height: 1.6;
+}
+.boundary-note strong {
+  color: #334f72;
+  display: block;
+}
+.boundary-note span {
+  display: block;
+}
+.boundary-note button,
+.episode-origin button {
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  color: #304d70;
+}
+.boundary-note details {
+  font-size: 0.8rem;
+  margin-top: 0.2rem;
+}
+.episode-list {
+  padding: 0;
+  list-style: none;
+  margin: 1.4rem 0 2rem;
+}
+.episode-list li {
+  margin: 0 0 1.4rem;
+  padding: 0 0 0 1rem;
+  border-left: 2px solid #9daec0;
+}
+.episode-title {
+  gap: 0.3rem 0.8rem;
+  color: #334f72;
+}
+.episode-title h3 {
+  margin: 0;
+  font-size: 0.93rem;
+  font-weight: 650;
+}
+.episode-title span,
+.episode-list small,
+.episode-origin {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.episode-text {
+  font:
+    1.2rem/1.65 Georgia,
+    serif;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0.2rem 0 0.35rem;
+}
+.episode-origin {
+  line-height: 1.7;
+}
+
+.jump-buttons {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+.chart-foot {
+  flex-wrap: wrap;
+}

@@ -7,8 +7,8 @@ import measurements from "./examples.json";
 import "./style.css";
 
 const samples: Measurement[] = measurements;
-const order = [2, 0, 1];
-const targets = [" porter", " porter", " apr"];
+const order = [0, 1, 2, 3, 4];
+const targets = [".\n\n", " porter", " apr", " counted", " freezer"];
 const exampleCeiling = Math.max(...samples.map((s) => scaleCeiling(s.tokens)));
 
 function Method() {
@@ -16,8 +16,8 @@ function Method() {
     <section className="method" id="paper">
       <h2>What the paper used</h2>
       <p>
-        EM-LLM treats a spike as a possible start of a new episode. The authors tested several thresholds
-        and chose one per model in Appendix D.1.
+        EM-LLM treats a spike as a possible start of a new episode. The authors tested several
+        thresholds and chose one per model in Appendix D.1.
       </p>
       <dl className="published">
         <div>
@@ -57,20 +57,36 @@ function Method() {
           sets γ to 1, while the published appendix reports 2. The table above follows the paper.
         </p>
         <p>
-          The bands show the initial signal. EM-LLM then refines boundaries using attention and retrieves
-          past episodes during generation. Those later stages are outside this experiment.
+          For each eligible crossing, the model compares nearby ways to divide the text into two groups.
+          It uses dot products between attention keys from all eight KV heads in Qwen layers 20–27
+          (zero-based, before position rotation). A higher modularity score means more similarity falls
+          within groups than expected from their total connections. The winning split starts a new
+          episode.
+        </p>
+        <p>
+          This Qwen adaptation uses the paper’s inclusive search. This means a split can stay on the
+          original token or move earlier. The released implementation generally stops one token before
+          the crossing. Here the passage start anchors the first search. We skip crossings less than
+          eight tokens after the previous crossing or passage start. Each search leaves at least eight
+          tokens after the previous split. Skipped crossings keep their dots. Changing the cutoff can
+          change which crossings meet the spacing rule. For the gap from the previous split to
+          this crossing, the graph starts half a gap before the previous split and ends half a gap after
+          the crossing. We limit that graph to 256 tokens before the crossing and 128 from it onward.
+          Ties with the original position keep it. These episodes describe this model’s segmentation.
+          Memory retrieval is a separate stage.
         </p>
         <p>
           Scores come from Rewire’s 4-bit Qwen3-0.6B, with plain text and no chat prompt. The examples
           were measured with the same browser engine. For long inputs, Qwen reads up to 512 tokens of
           context and carries 256 across each restart. The threshold window continues across restarts.
-          Qwen’s tokenizer normalizes Unicode text to NFC. Token inspection uses a middle dot for a space
-          and ↵ for a line break. A character split across tokens shares a label, with one band column
-          per token.
+          Qwen’s tokenizer normalizes Unicode text to NFC. Token inspection uses a middle dot for a
+          space and ↵ for a line break. A character split across tokens shares a label, with one band
+          column per token.
         </p>
       </details>
       <nav aria-label="Sources and related material">
         <a href="https://arxiv.org/html/2407.09450#S3.SS2">Paper · Equation 1</a>
+        <a href="https://arxiv.org/html/2407.09450#S3.SS3">Boundary refinement · Algorithm 1</a>
         <a href="https://arxiv.org/html/2407.09450#A4.SS1">Appendix D.1</a>
         <a href="https://em-llm.github.io/">Authors’ walkthrough</a>
         <a href="https://github.com/em-llm/EM-LLM-model">EM-LLM code</a>
@@ -81,11 +97,13 @@ function Method() {
 }
 
 function App() {
-  const [choice, choose] = useState(2);
+  const [choice, choose] = useState(0);
   const [window, setWindow] = useState(16);
   const [compare, setCompare] = useState(false);
   const [ceiling, setCeiling] = useState(exampleCeiling);
-  const settings = { window, compare, ceiling };
+  const [gamma, setGamma] = useState(1);
+  const [view, setView] = useState<"tokens" | "episodes">("tokens");
+  const settings = { window, compare, ceiling, gamma: compare ? gamma : 1, view, setView };
   const custom = choice === -1;
   return (
     <>
@@ -97,8 +115,8 @@ function App() {
       <header>
         <h1>Token surprise</h1>
         <p>
-          Does a language model notice the same scene changes you do? See where Qwen’s surprise rises
-          more than one standard deviation above its recent average.
+          Where would you split a story into episodes? Compare the tokens that surprise Qwen with the
+          episode boundaries it finds from its attention keys.
         </p>
       </header>
       <div className="choices" role="group" aria-label="Choose a passage">
@@ -127,6 +145,19 @@ function App() {
           <input type="checkbox" checked={compare} onChange={(e) => setCompare(e.target.checked)} />
           Compare +2σ
         </label>
+        {compare && (
+          <label>
+            Split with{" "}
+            <select
+              aria-label="Episode cutoff"
+              value={gamma}
+              onChange={(e) => setGamma(Number(e.target.value))}
+            >
+              <option value={1}>+1σ</option>
+              <option value={2}>+2σ</option>
+            </select>
+          </label>
+        )}
         <a href="#paper">Experimental on Qwen</a>
       </div>
       {!custom && (
