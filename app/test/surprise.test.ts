@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { crossing, examples, thresholds, type ScoredToken } from "../src/surprise/data";
+import {
+  crossing,
+  examples,
+  scaleCeiling,
+  WINDOWS,
+  thresholds,
+  type ScoredToken,
+} from "../src/surprise/data";
 import samples from "../src/surprise/examples.json";
 import { manifest_hash } from "../src/path/experiments.json";
 import { textSegments } from "@rewire/engine/src/token-text.ts";
@@ -26,6 +33,26 @@ describe("token surprise", () => {
     const varied = thresholds(series(2, 4, 12), 8)[2]!;
     expect(crossing(varied.one, varied)).toBe(0);
     expect(crossing(varied.two, varied)).toBe(1);
+  });
+  it("shares a scale large enough for both thresholds at every window", () => {
+    const ceiling = Math.max(...samples.map((s) => scaleCeiling(s.tokens)));
+    expect(ceiling).toBe(50);
+    for (const s of samples)
+      for (const w of WINDOWS) {
+        const stats = thresholds(s.tokens, w);
+        expect(s.tokens.every((t, i) => Math.max(t.surprise ?? 0, stats[i]?.two ?? 0) <= ceiling)).toBe(
+          true,
+        );
+      }
+    expect(scaleCeiling(series(null, 0, 80, 0))).toBe(155);
+  });
+  it("compares the same sentences with a break after the third sentence", () => {
+    const stories = examples
+      .slice(0, 2)
+      .map((e) => e.text.split("\n\n").map((p) => p.match(/[^.]+\./g)!.map((s) => s.trim())));
+    for (const story of stories) expect(story.map((p) => p.length)).toEqual([3, 3]);
+    expect(stories[0].flat().sort()).toEqual(stories[1].flat().sort());
+    expect(stories[0]).not.toEqual(stories[1]);
   });
   it("keeps all example text and traces tied to the same pinned release", () => {
     samples.forEach((s, i) => {

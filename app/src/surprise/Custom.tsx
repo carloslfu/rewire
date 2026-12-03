@@ -1,11 +1,19 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { MAX_CHARS, MAX_TOKENS, type Measurement, type Update } from "./data";
+import { MAX_CHARS, MAX_TOKENS, type Measurement, type ReadingSettings, type Update } from "./data";
 import { Reader } from "./Reader";
 
 type Doc = { name: string; text: string; measured?: Measurement };
 const empty: Doc = { name: "Pasted text", text: "" };
 
-export function Custom({ shown }: { shown: boolean }) {
+export function Custom({
+  shown,
+  settings,
+  onMeasured,
+}: {
+  shown: boolean;
+  settings: ReadingSettings;
+  onMeasured: (m: Measurement) => void;
+}) {
   const [docs, setDocs] = useState<Doc[]>([empty]);
   const [index, setIndex] = useState(0);
   const [busy, setBusy] = useState(false);
@@ -98,6 +106,7 @@ export function Custom({ shown }: { shown: boolean }) {
         if (worker.current !== w) return;
         if (data.kind === "error") return fail(data.message);
         if (data.kind === "status") return setStatus(data.message);
+        onMeasured(data.measurement);
         setDocs((all) => all.map((d, i) => (i === index ? { ...d, measured: data.measurement } : d)));
         setBusy(false);
         setStatus("Scored on this device.");
@@ -187,8 +196,9 @@ export function Custom({ shown }: { shown: boolean }) {
           key={index + doc.measured.text}
           measurement={doc.measured}
           source="Scored on device"
+          settings={settings}
           initial={Math.min(3, doc.measured.tokens.length - 1)}
-          hint="Choose a token and compare its score with both thresholds."
+          hint="Select a token to see how its score compares with the recent baseline."
         />
       )}
       {!doc.measured && (

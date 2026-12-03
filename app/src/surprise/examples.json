@@ -683,7 +683,7 @@
   "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61"
  },
  {
-  "text": "Mara filled the kettle and set it on the stove. A porter walked the empty platform. She took two cups from the shelf. He switched off the lights and locked the gate. Across town, the last train pulled out of the station. When the water boiled, she poured the tea.",
+  "text": "Mara filled the kettle and set it on the stove. A porter walked the empty platform. She took two cups from the shelf.\n\nHe switched off the lights and locked the gate. Across town, the last train pulled out of the station. When the water boiled, she poured the tea.",
   "tokens": [
    {
     "text": "M",
@@ -984,22 +984,23 @@
     "surprise": 6.868321418762207
    },
    {
-    "text": ".",
+    "text": ".\n\n",
     "bytes": [
-     46
+     46,
+     10,
+     10
     ],
-    "id": 13,
-    "surprise": 0.6717205047607422
+    "id": 382,
+    "surprise": 5.419551849365234
    },
    {
-    "text": " He",
+    "text": "He",
     "bytes": [
-     32,
      72,
      101
     ],
-    "id": 1260,
-    "surprise": 5.238307952880859
+    "id": 1519,
+    "surprise": 7.634515762329102
    },
    {
     "text": " switched",
@@ -1015,7 +1016,7 @@
      100
     ],
     "id": 29875,
-    "surprise": 7.258435249328613
+    "surprise": 6.996984481811523
    },
    {
     "text": " off",
@@ -1026,7 +1027,7 @@
      102
     ],
     "id": 1007,
-    "surprise": 2.3697376251220703
+    "surprise": 2.9325199127197266
    },
    {
     "text": " the",
@@ -1037,7 +1038,7 @@
      101
     ],
     "id": 279,
-    "surprise": 0.012834548950195312
+    "surprise": 0.016063690185546875
    },
    {
     "text": " lights",
@@ -1051,7 +1052,7 @@
      115
     ],
     "id": 12711,
-    "surprise": 4.214249610900879
+    "surprise": 4.32900333404541
    },
    {
     "text": " and",
@@ -1062,7 +1063,7 @@
      100
     ],
     "id": 323,
-    "surprise": 2.0892467498779297
+    "surprise": 1.4053497314453125
    },
    {
     "text": " locked",
@@ -1076,7 +1077,7 @@
      100
     ],
     "id": 16061,
-    "surprise": 5.706252098083496
+    "surprise": 5.404191970825195
    },
    {
     "text": " the",
@@ -1087,7 +1088,7 @@
      101
     ],
     "id": 279,
-    "surprise": 0.028614044189453125
+    "surprise": 0.03845024108886719
    },
    {
     "text": " gate",
@@ -1099,7 +1100,7 @@
      101
     ],
     "id": 18126,
-    "surprise": 5.77242374420166
+    "surprise": 5.69417667388916
    },
    {
     "text": ".",
@@ -1107,7 +1108,7 @@
      46
     ],
     "id": 13,
-    "surprise": 0.05668830871582031
+    "surprise": 0.3288402557373047
    },
    {
     "text": " Across",
@@ -1121,7 +1122,7 @@
      115
     ],
     "id": 57137,
-    "surprise": 12.017616271972656
+    "surprise": 11.43172836303711
    },
    {
     "text": " town",
@@ -1133,7 +1134,7 @@
      110
     ],
     "id": 6290,
-    "surprise": 8.220720291137695
+    "surprise": 7.979259490966797
    },
    {
     "text": ",",
@@ -1141,7 +1142,7 @@
      44
     ],
     "id": 11,
-    "surprise": 0.23010826110839844
+    "surprise": 0.21240997314453125
    },
    {
     "text": " the",
@@ -1152,7 +1153,7 @@
      101
     ],
     "id": 279,
-    "surprise": 2.241091728210449
+    "surprise": 2.0303354263305664
    },
    {
     "text": " last",
@@ -1164,7 +1165,7 @@
      116
     ],
     "id": 1537,
-    "surprise": 7.228167533874512
+    "surprise": 6.715516090393066
    },
    {
     "text": " train",
@@ -1177,7 +1178,7 @@
      110
     ],
     "id": 5426,
-    "surprise": 2.6314916610717773
+    "surprise": 2.7392616271972656
    },
    {
     "text": " pulled",
@@ -1191,7 +1192,7 @@
      100
     ],
     "id": 13238,
-    "surprise": 5.408148765563965
+    "surprise": 5.596957206726074
    },
    {
     "text": " out",
@@ -1202,7 +1203,7 @@
      116
     ],
     "id": 700,
-    "surprise": 3.746853828430176
+    "surprise": 3.9300689697265625
    },
    {
     "text": " of",
@@ -1212,7 +1213,7 @@
      102
     ],
     "id": 315,
-    "surprise": 0.6347408294677734
+    "surprise": 0.6974449157714844
    },
    {
     "text": " the",
@@ -1223,7 +1224,7 @@
      101
     ],
     "id": 279,
-    "surprise": 0.04811668395996094
+    "surprise": 0.05318450927734375
    },
    {
     "text": " station",
@@ -1238,7 +1239,7 @@
      110
     ],
     "id": 8056,
-    "surprise": 0.08911895751953125
+    "surprise": 0.10623741149902344
    },
    {
     "text": ".",
@@ -1246,7 +1247,7 @@
      46
     ],
     "id": 13,
-    "surprise": 0.2069416046142578
+    "surprise": 0.5959682464599609
    },
    {
     "text": " When",
@@ -1258,7 +1259,7 @@
      110
     ],
     "id": 3197,
-    "surprise": 4.217347145080566
+    "surprise": 5.568234443664551
    },
    {
     "text": " the",
@@ -1269,7 +1270,7 @@
      101
     ],
     "id": 279,
-    "surprise": 0.47252464294433594
+    "surprise": 0.5691299438476562
    },
    {
     "text": " water",
@@ -1282,7 +1283,7 @@
      114
     ],
     "id": 3015,
-    "surprise": 5.39788818359375
+    "surprise": 5.794465065002441
    },
    {
     "text": " boiled",
@@ -1296,7 +1297,7 @@
      100
     ],
     "id": 65085,
-    "surprise": 2.4756507873535156
+    "surprise": 2.6979904174804688
    },
    {
     "text": ",",
@@ -1304,7 +1305,7 @@
      44
     ],
     "id": 11,
-    "surprise": 0.096527099609375
+    "surprise": 0.12262916564941406
    },
    {
     "text": " she",
@@ -1315,7 +1316,7 @@
      101
     ],
     "id": 1340,
-    "surprise": 2.6461639404296875
+    "surprise": 2.8614206314086914
    },
    {
     "text": " poured",
@@ -1329,7 +1330,7 @@
      100
     ],
     "id": 42933,
-    "surprise": 2.284181594848633
+    "surprise": 2.3643951416015625
    },
    {
     "text": " the",
@@ -1340,7 +1341,7 @@
      101
     ],
     "id": 279,
-    "surprise": 0.5260295867919922
+    "surprise": 0.5486164093017578
    },
    {
     "text": " tea",
@@ -1351,7 +1352,7 @@
      97
     ],
     "id": 15243,
-    "surprise": 0.7837142944335938
+    "surprise": 0.6890792846679688
    },
    {
     "text": ".",
@@ -1359,7 +1360,7 @@
      46
     ],
     "id": 13,
-    "surprise": 0.3987598419189453
+    "surprise": 0.693572998046875
    }
   ],
   "manifest": "88f069237c4d548d41953cbd7f9e8a07b73abd94a104a433154939c4d5f81f61"

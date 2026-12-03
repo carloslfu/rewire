@@ -2,13 +2,14 @@ import { useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Reader } from "./Reader";
 import { Custom } from "./Custom";
-import { examples, type Measurement } from "./data";
+import { WINDOWS, examples, scaleCeiling, type Measurement } from "./data";
 import measurements from "./examples.json";
 import "./style.css";
 
 const samples: Measurement[] = measurements;
 const order = [2, 0, 1];
-const targets = ["Across", " porter", " apr"];
+const targets = [" porter", " porter", " apr"];
+const exampleCeiling = Math.max(...samples.map((s) => scaleCeiling(s.tokens)));
 
 function Method() {
   return (
@@ -30,7 +31,7 @@ function Method() {
       </dl>
       <p>
         <strong>Experimental on Qwen.</strong> The paper reports no chosen threshold for Qwen3-0.6B. You
-        can compare both settings here.
+        can try the most common paper setting first, then add the stricter cutoff with “Compare +2σ.”
       </p>
       <details>
         <summary>How the scores are calculated</summary>
@@ -44,7 +45,8 @@ function Method() {
           The two thresholds are <code>mean + γ × σ</code>, with γ set to 1 or 2. Here σ is the sample
           standard deviation of earlier scores. A token must strictly exceed the threshold to count. The
           default window uses up to 16 previous scores and starts after two. The window control changes
-          both lines without rescoring the passage.
+          both cutoffs without rescoring the passage. The examples share a scale. If your text needs a
+          higher maximum, the scale expands for all passages in this tab.
         </p>
         <p>
           This is a token-by-token illustration of Equation 1. The released EM-LLM code updates its
@@ -80,6 +82,10 @@ function Method() {
 
 function App() {
   const [choice, choose] = useState(2);
+  const [window, setWindow] = useState(16);
+  const [compare, setCompare] = useState(false);
+  const [ceiling, setCeiling] = useState(exampleCeiling);
+  const settings = { window, compare, ceiling };
   const custom = choice === -1;
   return (
     <>
@@ -91,8 +97,8 @@ function App() {
       <header>
         <h1>Token surprise</h1>
         <p>
-          Does a language model notice the same scene changes you do? See which tokens surprise Qwen and
-          where EM-LLM would flag a possible boundary.
+          Does a language model notice the same scene changes you do? See where Qwen’s surprise rises
+          more than one standard deviation above its recent average.
         </p>
       </header>
       <div className="choices" role="group" aria-label="Choose a passage">
@@ -102,10 +108,32 @@ function App() {
           </button>
         ))}
       </div>
+      <div className="reader-options" role="group" aria-label="Reading settings">
+        <label>
+          Look back{" "}
+          <select
+            aria-label="Baseline window"
+            value={window}
+            onChange={(e) => setWindow(Number(e.target.value))}
+          >
+            {WINDOWS.map((n) => (
+              <option key={n} value={n}>
+                {n} tokens
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="compare-option">
+          <input type="checkbox" checked={compare} onChange={(e) => setCompare(e.target.checked)} />
+          Compare +2σ
+        </label>
+        <a href="#paper">Experimental on Qwen</a>
+      </div>
       {!custom && (
         <Reader
           key={choice}
           measurement={samples[choice]}
+          settings={settings}
           hint={examples[choice].hint}
           source="Measured example"
           initial={Math.max(
@@ -114,7 +142,14 @@ function App() {
           )}
         />
       )}
-      <Custom shown={custom} />
+      <Custom
+        shown={custom}
+        settings={settings}
+        onMeasured={(m) => {
+          const value = scaleCeiling(m.tokens);
+          setCeiling((previous) => Math.max(previous, value));
+        }}
+      />
       <Method />
       <footer>
         <a href="https://www.carlosgalarza.com/">Carlos Galarza</a>

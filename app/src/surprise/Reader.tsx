@@ -1,6 +1,6 @@
 import { Fragment, useMemo, useRef, useState, type CSSProperties } from "react";
 import { textSegments, type TextSegment } from "@rewire/engine/src/token-text.ts";
-import { crossing, thresholds, type Measurement, type Stats } from "./data";
+import { crossing, thresholds, type Measurement, type ReadingSettings, type Stats } from "./data";
 
 const ink = ["#a44313", "#086662", "#554987"];
 const names = ["Surprise", "Mean + 1σ", "Mean + 2σ"];
@@ -13,12 +13,14 @@ function AxisPlot({
   pick,
   ceiling,
   start,
+  description,
 }: {
   series: (number | null)[][];
   active: number;
   pick: (i: number) => void;
   ceiling: number;
   start: number;
+  description: string;
 }) {
   const width = 720,
     height = 126,
@@ -26,18 +28,40 @@ function AxisPlot({
     count = series[0].length;
   const x = (i: number) => (count === 1 ? width / 2 : pad + (i * (width - 2 * pad)) / (count - 1));
   const y = (v: number) => height - pad - (v / ceiling) * (height - 2 * pad);
+  const ticks = Array.from({ length: 6 }, (_, i) => ceiling - (i * ceiling) / 5);
   return (
     <div className="plot">
       <div className="tick-labels">
-        <span>{ceiling}</span>
-        <span>{ceiling / 2}</span>
-        <span>0</span>
+        {ticks.map((t) => (
+          <span key={t} style={{ top: `${(100 * y(t)) / height}%` }}>
+            {t}
+          </span>
+        ))}
       </div>
       <svg
         viewBox={`0 0 ${width} ${height}`}
         preserveAspectRatio="none"
-        role="img"
-        aria-label={`Surprise and thresholds for tokens ${start + 1} through ${start + count}. Select tokens in the passage for values.`}
+        role="slider"
+        tabIndex={0}
+        aria-label="Inspect tokens on the chart"
+        aria-valuemin={start + 1}
+        aria-valuemax={start + count}
+        aria-valuenow={active + 1}
+        aria-valuetext={description}
+        onKeyDown={(e) => {
+          const keys: Record<string, number> = {
+            ArrowLeft: active - 1,
+            ArrowDown: active - 1,
+            ArrowRight: active + 1,
+            ArrowUp: active + 1,
+            Home: start,
+            End: start + count - 1,
+          };
+          if (Object.hasOwn(keys, e.key)) {
+            e.preventDefault();
+            pick(Math.min(start + count - 1, Math.max(start, keys[e.key])));
+          }
+        }}
         onClick={(e) => {
           const r = e.currentTarget.getBoundingClientRect();
           pick(
@@ -54,25 +78,28 @@ function AxisPlot({
           );
         }}
       >
-        {[0, ceiling / 2, ceiling].map((t) => (
+        {ticks.map((t) => (
           <line key={t} x1="0" x2={width} y1={y(t)} y2={y(t)} stroke="#dcd9d3" strokeDasharray="2 4" />
         ))}
-        {[2, 1, 0].map((k) => {
-          const points = series[k].flatMap((v, i) => (v === null ? [] : [[x(i), y(v)]]));
-          return points.length === 1 ? (
-            <circle key={k} cx={points[0][0]} cy={points[0][1]} r="2" fill={ink[k]} />
-          ) : (
-            <polyline
-              key={k}
-              points={points.map((p) => p.join(",")).join(" ")}
-              fill="none"
-              stroke={ink[k]}
-              strokeWidth={k ? 1.6 : 2.1}
-              strokeDasharray={k === 2 ? "3 4" : k === 1 ? "7 3" : undefined}
-              vectorEffect="non-scaling-stroke"
-            />
-          );
-        })}
+        {series
+          .map((_, k) => k)
+          .reverse()
+          .map((k) => {
+            const points = series[k].flatMap((v, i) => (v === null ? [] : [[x(i), y(v)]]));
+            return points.length === 1 ? (
+              <circle key={k} cx={points[0][0]} cy={points[0][1]} r="2" fill={ink[k]} />
+            ) : (
+              <polyline
+                key={k}
+                points={points.map((p) => p.join(",")).join(" ")}
+                fill="none"
+                stroke={ink[k]}
+                strokeWidth={k ? 1.6 : 2.1}
+                strokeDasharray={k === 2 ? "3 4" : k === 1 ? "7 3" : undefined}
+                vectorEffect="non-scaling-stroke"
+              />
+            );
+          })}
         <line
           x1={x(active - start)}
           x2={x(active - start)}
@@ -84,7 +111,16 @@ function AxisPlot({
         {series.map(
           (row, k) =>
             row[active - start] != null && (
-              <circle key={k} cx={x(active - start)} cy={y(row[active - start]!)} r="3" fill={ink[k]} />
+              <circle
+                key={k}
+                cx={x(active - start)}
+                cy={y(row[active - start]!)}
+                r="1.8"
+                fill={ink[k]}
+                stroke={ink[k]}
+                strokeWidth="1.8"
+                vectorEffect="non-scaling-stroke"
+              />
             ),
         )}
       </svg>
@@ -96,10 +132,11 @@ function AxisPlot({
   );
 }
 
-function statusText(s: number | null, b: Stats | null) {
+function statusText(s: number | null, b: Stats | null, compare: boolean) {
   if (s === null) return "First token. It provides the starting context.";
   if (!b) return "Collecting the first two scores for the baseline.";
-  return ["Below or at both thresholds.", "Crosses the +1σ threshold only.", "Crosses both thresholds."][
+  if (!compare) return s > b.one ? "Crosses the +1σ threshold." : "At or below the +1σ threshold.";
+  return ["At or below both thresholds.", "Crosses the +1σ threshold only.", "Crosses both thresholds."][
     crossing(s, b)
   ];
 }
@@ -137,14 +174,15 @@ export function Reader({
   hint,
   initial,
   source,
+  settings: { window, compare, ceiling },
 }: {
   measurement: Measurement;
   hint: string;
   initial: number;
   source: string;
+  settings: ReadingSettings;
 }) {
   const { tokens } = measurement;
-  const [window, setWindow] = useState(16);
   const [active, setActive] = useState(initial);
   const area = useRef<HTMLDivElement>(null);
   const stats = useMemo(() => thresholds(tokens, window), [tokens, window]);
@@ -158,20 +196,14 @@ export function Reader({
   const selectedSegment = page.find((g) => g.from <= active && active < g.to)!;
   const groups = useMemo(() => tokens.map((t, i) => crossing(t.surprise, stats[i])), [tokens, stats]);
   const spikes = useMemo(() => groups.flatMap((g, i) => (g ? [i] : [])), [groups]);
-  const ceiling = useMemo(
-    () =>
-      Math.max(
-        5,
-        Math.ceil(tokens.reduce((v, t, i) => Math.max(v, t.surprise ?? 0, stats[i]?.two ?? 0), 0) / 5) *
-          5,
-      ),
-    [tokens, stats],
-  );
+  const metrics = compare ? names : names.slice(0, 2);
+  const piece = visiblePiece(selected.fragment ? selectedSegment.text : selected.text);
   const values = [selected.surprise, baseline?.one ?? null, baseline?.two ?? null];
   const series = [
     tokens.slice(start, end).map((t) => t.surprise),
-    ...(["one", "two"] as const).map((key) => stats.slice(start, end).map((s) => s?.[key] ?? null)),
+    stats.slice(start, end).map((b) => b?.one ?? null),
   ];
+  if (compare) series.push(stats.slice(start, end).map((b) => b?.two ?? null));
   const probability = selected.surprise === null ? null : Math.exp(-selected.surprise) * 100;
   const odds =
     probability === null
@@ -198,13 +230,13 @@ export function Reader({
         </span>
       </div>
       <div className="legend" aria-label="Bands below each token, from top to bottom">
-        {names.map((name, i) => (
+        {metrics.map((name, i) => (
           <span key={name}>
             <i style={{ background: ink[i] }} />
             {name}
           </span>
         ))}
-        <a href="#paper">Experimental on Qwen</a>
+        <span className="scale-note">0–{ceiling} nats · shared scale</span>
       </div>
       <div
         className="passage"
@@ -266,20 +298,29 @@ export function Reader({
                           const b = stats[from + j];
                           return (
                             <span className="column" key={j}>
-                              {[t.surprise, b?.one, b?.two].map((v, k) => (
-                                <i
-                                  key={k}
-                                  className={v == null ? "unmeasured" : ""}
-                                  style={
-                                    v == null
-                                      ? {}
-                                      : {
-                                          background: ink[k],
-                                          opacity: 0.1 + 0.9 * Math.sqrt(v / ceiling),
-                                        }
-                                  }
-                                />
-                              ))}
+                              {metrics.map((_, k) => {
+                                const v = [t.surprise, b?.one, b?.two][k];
+                                return (
+                                  <i
+                                    key={k}
+                                    className={
+                                      v == null
+                                        ? "unmeasured"
+                                        : k > 0 && groups[from + j] >= k
+                                          ? "exceeded"
+                                          : ""
+                                    }
+                                    style={
+                                      v == null
+                                        ? {}
+                                        : {
+                                            backgroundColor: `color-mix(in srgb, ${ink[k]} ${100 * (0.1 + 0.9 * Math.sqrt(v / ceiling))}%, #fafaf9)`,
+                                            color: ink[k],
+                                          }
+                                    }
+                                  />
+                                );
+                              })}
                             </span>
                           );
                         })}
@@ -312,7 +353,8 @@ export function Reader({
         </div>
       )}
       <div className="reading-tip">
-        Darker bands mean larger values. Bold pieces cross a threshold. Select any piece for its numbers.
+        Darker bands mean larger values. Bold tokens cross +1σ. A dot marks each cutoff the token
+        crosses.
       </div>
       <section className="inspector" aria-label="Selected token">
         <div className="selection">
@@ -320,9 +362,7 @@ export function Reader({
             <span className="eyebrow">
               Token {num(active + 1)} of {num(tokens.length)}
             </span>
-            <strong className="piece">
-              {visiblePiece(selected.fragment ? selectedSegment.text : selected.text)}
-            </strong>
+            <strong className="piece">{piece}</strong>
           </div>
           <div className="stepper">
             <button aria-label="Previous token" disabled={!active} onClick={() => setActive(active - 1)}>
@@ -337,25 +377,30 @@ export function Reader({
             </button>
           </div>
         </div>
-        <dl className="meters">
-          {names.map((name, i) => (
+        <dl className="meters" aria-label="Selected values on the shared scale">
+          {metrics.map((name, i) => (
             <div key={name} style={{ "--ink": ink[i] } as CSSProperties}>
               <dt>{name}</dt>
               <dd>
-                {fmt(values[i])}
-                <small> nats</small>
+                <span className="meter-track" aria-hidden="true">
+                  {values[i] != null && <i style={{ width: `${(100 * values[i]!) / ceiling}%` }} />}
+                </span>
+                <span className="meter-number">
+                  {fmt(values[i])}
+                  <small> nats</small>
+                </span>
               </dd>
             </div>
           ))}
         </dl>
         <div className="readout">
-          <strong>{statusText(selected.surprise, baseline)}</strong>{" "}
+          <strong>{statusText(selected.surprise, baseline, compare)}</strong>{" "}
           {probability !== null && <>Qwen gave this token {odds}.</>}
           {baseline && (
             <>
               {" "}
-              The previous {baseline.count} scores averaged {fmt(baseline.mean)} nats, with σ ={" "}
-              {fmt(baseline.sd)}.
+              For the previous {baseline.count} scores, the mean was {fmt(baseline.mean)} nats and the
+              standard deviation was {fmt(baseline.sd)}.
             </>
           )}
         </div>
@@ -372,7 +417,7 @@ export function Reader({
                 <dd>{selected.text}</dd>
               </div>
             )}
-            {names.map((name, i) => (
+            {metrics.map((name, i) => (
               <div key={name}>
                 <dt>{name}</dt>
                 <dd>{values[i] == null ? "Unavailable" : `${values[i]} nats`}</dd>
@@ -386,31 +431,41 @@ export function Reader({
           <div>
             <h2>How the threshold moves</h2>
             <p>
-              The cutoffs sit one and two standard deviations above recent surprise. Change the window to
-              see how quickly they adapt.
+              Select a point or use the arrow keys. A token crosses a cutoff whenever its orange point
+              sits above that line.
             </p>
           </div>
-          <label>
-            Look back{" "}
-            <select
-              aria-label="Baseline window"
-              value={window}
-              onChange={(e) => setWindow(Number(e.target.value))}
-            >
-              {[8, 16, 32, 64, 128].map((n) => (
-                <option key={n} value={n}>
-                  {n} tokens
-                </option>
-              ))}
-            </select>
-          </label>
+        </div>
+        <div className="chart-key">
+          <strong>
+            Token {num(active + 1)} <bdi>{piece}</bdi>
+          </strong>
+          {metrics.map((name, i) => (
+            <span key={name} style={{ "--ink": ink[i] } as CSSProperties}>
+              <i className={`line-key key-${i}`} aria-hidden="true" />
+              {name} <b>{fmt(values[i])}</b>
+            </span>
+          ))}
         </div>
         <div className="chart-label">Nats</div>
-        <AxisPlot series={series} ceiling={ceiling} active={active} start={start} pick={setActive} />
+        <AxisPlot
+          description={`Token ${active + 1}, ${piece}. ${statusText(selected.surprise, baseline, compare)} ${metrics.map((m, i) => m + " " + (values[i] == null ? "unavailable" : fmt(values[i]) + " nats")).join(", ")}`}
+          series={series}
+          ceiling={ceiling}
+          active={active}
+          start={start}
+          pick={setActive}
+        />
         <div className="chart-foot">
           <span>
-            <b>{spikes.length}</b> above +1σ <span className="sep">/</span>{" "}
-            <b>{groups.filter((g) => g === 2).length}</b> above +2σ
+            <b>{spikes.length}</b> above +1σ
+            {compare && (
+              <>
+                {" "}
+                <span className="sep">/</span> <b>{groups.filter((g) => g === 2).length}</b> above +2σ
+              </>
+            )}{" "}
+            across the passage
           </span>
           <button
             disabled={!spikes.some((i) => i !== active)}
