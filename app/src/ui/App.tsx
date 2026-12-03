@@ -95,11 +95,14 @@ export function App() {
               <Chips />
               <Composer />
             </section>
-            {model.id === "qwen" && <details className="work-examples">
-              <summary>Guided experiments</summary>
-              <ExampleSelector />
-              <button type="button" className="linkish" onClick={() => store.set({ pathOpen: true })}>Explore all experiments</button>
-            </details>}
+            {model.id === "qwen" && <div className="work-examples">
+              <details>
+                <summary>Guided experiments</summary>
+                <ExampleSelector />
+                <button type="button" className="linkish" onClick={() => store.set({ pathOpen: true })}>Explore all experiments</button>
+              </details>
+              <a className="linkish" href={import.meta.env.DEV ? "/surprise/" : "/rewire/surprise"}>Explore token surprise</a>
+            </div>}
             {turns.length > 0 && <div className="conversation-tools">
               <strong>{model.id === "tiny" ? "Generated text" : `${turns.length} ${turns.length === 1 ? "sample" : "samples"}`}</strong>
               <button type="button" className="btn quiet" onClick={() => {

@@ -124,8 +124,11 @@
   .model-scene .stage-bench:not(.immersive) .replay-scrub input { min-width: 0; width: 100%; }
   .model-scene .stage-bench:not(.immersive) .replay-readout { flex: 1 1 148px; min-height: 2.9em; align-content: center; }
 }
-.work-examples { margin-block: 10px 20px; padding-block: 3px; border-block: 1px solid var(--line); }
-.work-examples summary { min-height: 42px; align-content: center; cursor: pointer; font-size: 14px; font-weight: 550; }
+.work-examples { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; margin-block: 10px 20px; padding-block: 3px; border-block: 1px solid var(--line); }
+.work-examples details { grid-area: 1 / 1 / 2 / -1; display: grid; grid-template-columns: subgrid; }
+.work-examples details::details-content { grid-column: 1 / -1; }
+.work-examples > a { grid-area: 1 / 2; place-self: start; display: inline-flex; align-items: center; min-height: 42px; }
+.work-examples summary { grid-column: 1; min-height: 42px; align-content: center; cursor: pointer; font-size: 14px; font-weight: 550; }
 .workspace-content .lab-heading:first-child { margin-top: 0; }
 .workspace-content .lab-heading + .chat-entry .composer-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .workspace-content .lab-heading + .chat-entry .sample-independence { margin-block: 4px 8px; }
