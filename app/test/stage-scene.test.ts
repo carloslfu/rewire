@@ -1,6 +1,7 @@
 // The 3D scene without a GPU: Three.js geometry, instancing and ray casting run in Node, and the
 // stage's renderer and controls are replaced by recording fakes.
 import * as THREE from "three";
+import type { LineSegments2 } from "three/examples/jsm/lines/LineSegments2.js";
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
 import { QWEN_INFO, TINY_INFO } from "../src/model/info.ts";
 import { plate } from "../src/stage/adapters.ts";
@@ -33,6 +34,32 @@ it("draws the whole model in a fixed, small number of draw calls", () => {
     expect(counts.reduce((a, b) => a + b, 0)).toBeLessThan(model.floors * 130 + 400);
     s.dispose();
   }
+});
+
+it("keeps the hidden selection stroke behind solid surfaces and the box around the cooling fins", () => {
+  const arch = buildArch(QWEN_INFO), specimen = new Specimen(arch, DARK, { shadows: false });
+  const { selectBox, hoverBox, sinks } = specimen as unknown as {
+    selectBox: LineSegments2; hoverBox: LineSegments2; sinks: THREE.InstancedMesh;
+  };
+  const hidden = selectBox.children[0] as LineSegments2;
+  expect(selectBox.material).toMatchObject({ depthTest: true, depthWrite: false, depthFunc: THREE.LessEqualDepth, dashed: false });
+  expect(hidden.material).toMatchObject({ depthTest: true, depthWrite: false, depthFunc: THREE.GreaterDepth, dashed: true });
+  expect(hidden.material.opacity).toBeLessThan(selectBox.material.opacity);
+  expect(hoverBox.material.depthTest).toBe(true);
+
+  const floor = 8;
+  sinks.geometry.computeBoundingBox();
+  const transform = new THREE.Matrix4();
+  sinks.getMatrixAt(floor, transform);
+  const fins = sinks.geometry.boundingBox!.clone().applyMatrix4(transform);
+  for (const kind of ["mlp", "layer"] as const) {
+    specimen.setSelection(partIndex(arch, { kind, floor }));
+    const box = new THREE.Box3(new THREE.Vector3(-0.5, -0.5, -0.5), new THREE.Vector3(0.5, 0.5, 0.5));
+    expect(box.applyMatrix4(selectBox.matrix).containsBox(fins)).toBe(true);
+  }
+  specimen.setSelection(-1);
+  expect(selectBox.visible).toBe(false);
+  specimen.dispose();
 });
 
 it("picks the part under the pointer, through decoration, for every kind of part", () => {

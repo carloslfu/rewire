@@ -59,6 +59,7 @@ export class Specimen {
   private readonly lookupTile: THREE.Mesh;
   private readonly tubes: THREE.Mesh[]; private readonly flow: THREE.Mesh; private readonly pulse: THREE.Mesh;
   private readonly selectBox: LineSegments2; private readonly hoverBox: LineSegments2; private readonly markBox: LineSegments2;
+  private readonly hiddenSelection: LineSegments2;
   private readonly tethers: THREE.LineSegments;
   /** Corner brackets around the part of the model the replay is at. */
   private readonly stepBox: LineSegments2;
@@ -95,6 +96,7 @@ export class Specimen {
   private readonly tileCount: number;
   private readonly anchors: Float32Array;
   private readonly u: number;
+  private readonly finHeight: number;
   private readonly stemLocal = new THREE.Matrix4(); private readonly mlpStemLocal = new THREE.Matrix4();
   private readonly M = new THREE.Matrix4(); private readonly M2 = new THREE.Matrix4(); private readonly M3 = new THREE.Matrix4();
   private readonly Q = new THREE.Quaternion(); private readonly E = new THREE.Euler(); private readonly V = new THREE.Vector3(); private readonly S = new THREE.Vector3();
@@ -151,7 +153,8 @@ export class Specimen {
     this.heads = inst(headShape.body, kit.ceramic, F * H, solid);
     this.headGlow = meter(headShape.glow, F * H, 6, 4);
     this.headParts = [this.heads, inst(headShape.trim, kit.gold, F * H), this.headGlow];
-    const mlpShape = mlpShapes(mlp, u, high, head[1] * 0.26, kit.nameplates.MLP);
+    this.finHeight = head[1] * 0.26;
+    const mlpShape = mlpShapes(mlp, u, high, this.finHeight, kit.nameplates.MLP);
     this.mlps = inst(mlpShape.body, kit.ceramic, F, solid);
     this.mlpGlow = meter(mlpShape.glow, F, 24);
     this.sinks = inst(mlpShape.sink, kit.aluminum, F, { cast: true, tint: true });
@@ -232,13 +235,30 @@ export class Specimen {
     const cube = new THREE.BoxGeometry(1, 1, 1), edges = new THREE.EdgesGeometry(cube), outline = new LineSegmentsGeometry().fromEdgesGeometry(edges);
     cube.dispose(); edges.dispose();
     const line = (width: number, opacity: number, dashed = false) => {
-      const l = new LineSegments2(outline, new LineMaterial({ linewidth: width, transparent: true, opacity, depthTest: false, toneMapped: false, dashed, dashSize: 0.09, gapSize: 0.06 }));
+      const l = new LineSegments2(outline, new LineMaterial({ linewidth: width, transparent: true, opacity, depthWrite: false, toneMapped: false, dashed, dashSize: 0.09, gapSize: 0.06 }));
       if (dashed) l.computeLineDistances();
       l.matrixAutoUpdate = false; l.visible = false; l.renderOrder = 5; l.frustumCulled = false;
       this.group.add(l);
       return l;
     };
-    this.selectBox = line(2.5, 1); this.hoverBox = line(1.5, 0.75); this.markBox = line(2.5, 1, true);
+    this.selectBox = line(2, 1); this.hoverBox = line(1.5, 0.75); this.markBox = line(2.5, 1, true);
+    this.markBox.material.depthTest = false; // A guided experiment can point to a part inside the rack.
+
+    // The solid stroke passes the scene depth test. Its child draws only the portions behind a surface.
+    const hidden = new LineMaterial({ linewidth: 1.25, transparent: true, opacity: 0.38, depthFunc: THREE.GreaterDepth,
+      depthWrite: false, toneMapped: false, dashed: true, dashSize: 4, gapSize: 4 });
+    // Measure dashes in viewport pixels: the same unit cube outlines a tiny head and a whole layer.
+    // Cancel perspective interpolation so even an edge running away from the camera keeps its rhythm.
+    hidden.vertexShader = hidden.vertexShader.replace("gl_Position = clip;", `
+      gl_Position = clip;
+      float edgePixels = length((ndcEnd.xy - ndcStart.xy) * 0.5 * resolution);
+      vLineDistance = position.y < 0.5 ? 0.0 : edgePixels * clip.w;
+    `);
+    hidden.fragmentShader = hidden.fragmentShader.replace("vLineDistance + dashOffset", "vLineDistance * gl_FragCoord.w + dashOffset");
+    this.hiddenSelection = new LineSegments2(outline, hidden);
+    this.hiddenSelection.frustumCulled = false;
+    this.hiddenSelection.renderOrder = 4;
+    this.selectBox.add(this.hiddenSelection);
     // Brackets, not a box: three short strokes at each corner, so they never read as a selection.
     const strokes: number[] = [];
     for (const x of [-0.5, 0.5]) for (const y of [-0.5, 0.5]) for (const z of [-0.5, 0.5]) {
@@ -407,6 +427,7 @@ export class Specimen {
     set(this.pulse.material as THREE.MeshBasicMaterial, theme.fg);
     set(this.belts.material as THREE.MeshBasicMaterial, theme.changed);
     set(this.selectBox.material, theme.fg);
+    set(this.hiddenSelection.material, theme.fg);
     set(this.hoverBox.material, theme.fg);
     set(this.markBox.material, theme.changed);
     set(this.tethers.material as THREE.LineBasicMaterial, theme.muted);
@@ -825,11 +846,10 @@ export class Specimen {
   /** Outline size for a part: a layer is outlined with everything on its deck. */
   private envelope(i: number, out: THREE.Matrix4, pad: number): THREE.Matrix4 {
     const a = this.arch, p = a.parts[i], m = a.m, [w, h, d] = a.size[i], M = this.place(i, out);
-    if (p.kind === "layer") {
-      const tall = m.deckT + m.saddleH + m.headH;
-      return M.multiply(this.M2.compose(this.V.set(0, (m.saddleH + m.headH) / 2, 0), this.Q.identity(), this.S.set(w + pad, tall + pad, d + pad)));
-    }
-    return M.multiply(this.M2.makeScale(w + pad, h + pad, d + pad));
+    let above = 0;
+    if (p.kind === "mlp") above = this.finHeight;
+    if (p.kind === "layer") above = m.saddleH + m.headH + this.finHeight;
+    return M.multiply(this.M2.compose(this.V.set(0, above / 2, 0), this.Q.identity(), this.S.set(w + pad, h + above + pad, d + pad)));
   }
 
   /** Bands on changed parts, tethers to parts away from their sockets, and the selection, hover and example outlines. */
