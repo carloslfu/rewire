@@ -22,6 +22,7 @@ for (const match of html.matchAll(/(?:src|href)="(\/rewire\/[^"?#]+)"/g)) {
 }
 const reader = readFileSync(resolve(dist, "surprise/index.html"), "utf8");
 assert.match(reader, /<title>Token surprise/);
+assert.ok(existsSync(resolve(dist, "licenses/plus-jakarta-sans.txt")), "Missing font license");
 for (const match of reader.matchAll(/(?:src|href)="(\/rewire\/[^"?#]+)"/g)) {
   assert.ok(existsSync(resolve(dist, match[1].slice("/rewire/".length))), `Missing ${match[1]}`);
 }

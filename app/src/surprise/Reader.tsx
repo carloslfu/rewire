@@ -177,7 +177,7 @@ export function Reader({
     probability === null
       ? ""
       : probability < 0.1
-        ? `about 1 chance in ${Math.round(100 / probability).toLocaleString("en-US")}`
+        ? `about 1 chance in ${(100 / probability).toLocaleString("en-US", { notation: "compact", compactDisplay: "long", maximumSignificantDigits: 2 })}`
         : `a ${probability.toFixed(2)}% chance`;
   function focusToken(i: number) {
     setActive(i);
@@ -385,7 +385,10 @@ export function Reader({
         <div className="chart-head">
           <div>
             <h2>How the threshold moves</h2>
-            <p>Each point is a token. The vertical line follows your selection.</p>
+            <p>
+              The cutoffs sit one and two standard deviations above recent surprise. Change the window to
+              see how quickly they adapt.
+            </p>
           </div>
           <label>
             Look back{" "}

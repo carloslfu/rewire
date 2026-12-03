@@ -31,3 +31,7 @@ Lessons, not code
   most; Rewire learned from it and does not use its code.
   LLM Visualization (Brendan Bycroft) showed the value of walking through a model's real architecture in
   three dimensions; Rewire's 3D view is its own design and does not use its code.
+
+Plus Jakarta Sans (typeface used in the token surprise experiment)
+  Copyright 2020 The Plus Jakarta Sans Project Authors.
+  SIL Open Font License 1.1. Full text: /rewire/licenses/plus-jakarta-sans.txt
