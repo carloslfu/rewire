@@ -4,6 +4,7 @@ import { crossing, thresholds, type Measurement, type ReadingSettings, type Stat
 
 import { runKey, type Boundary } from "./episodes";
 import { BoundaryNote, EpisodeList } from "./EpisodeReader";
+import { NatsHint } from "./NatsHint";
 
 const ink = ["#a44313", "#086662", "#554987"];
 const names = ["Surprise", "Mean + 1σ", "Mean + 2σ"];
@@ -303,7 +304,7 @@ export function Reader({
                 {name}
               </span>
             ))}
-            <span className="scale-note">0–{ceiling} nats · shared scale</span>
+            <span className="scale-note">0–{ceiling} <NatsHint /> · shared scale</span>
           </div>
           <div className="marker-key" aria-label="Passage markers">
             <span>
@@ -515,7 +516,7 @@ export function Reader({
                     </span>
                     <span className="meter-number">
                       {fmt(values[i])}
-                      <small> nats</small>
+                      <small> {i === 0 ? <NatsHint /> : "nats"}</small>
                     </span>
                   </dd>
                 </div>
