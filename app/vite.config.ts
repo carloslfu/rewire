@@ -56,6 +56,6 @@ export default defineConfig(({ command }) => ({
   plugins: [react(), localWeights()],
   worker: { format: "es" },
   // Three.js and the scene arrive in their own chunk. The bench around them is part of the page, so it works when that chunk cannot load.
-  build: { target: "es2022", sourcemap: true, chunkSizeWarningLimit: 700 },
+  build: { rolldownOptions: { input: { index: resolve(import.meta.dirname, "index.html"), surprise: resolve(import.meta.dirname, "surprise/index.html") } }, target: "es2022", sourcemap: true, chunkSizeWarningLimit: 700 },
   server: { port: 5178 },
 }));

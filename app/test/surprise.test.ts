@@ -1,0 +1,45 @@
+import { describe, expect, it } from "vitest";
+import { crossing, examples, thresholds, type ScoredToken } from "../src/surprise/data";
+import samples from "../src/surprise/examples.json";
+import { manifest_hash } from "../src/path/experiments.json";
+import { textSegments } from "@rewire/engine/src/token-text.ts";
+
+const series = (...xs: (number | null)[]): ScoredToken[] =>
+  xs.map((surprise, id) => ({ text: "a", id, surprise }));
+
+describe("token surprise", () => {
+  it("withholds the first baseline and calculates sample SD from preceding scores only", () => {
+    const stats = thresholds(series(null, 1, 3, 99, 2), 2);
+    expect(stats.slice(0, 3)).toEqual([null, null, null]);
+    expect(stats[3]).toEqual({
+      count: 2,
+      mean: 2,
+      sd: Math.SQRT2,
+      one: 2 + Math.SQRT2,
+      two: 2 + 2 * Math.SQRT2,
+    });
+    expect(stats[4]?.mean).toBe(51);
+  });
+  it("uses strict comparisons, including when the window has no variation", () => {
+    const b = thresholds(series(null, 3, 3, 3), 16)[3];
+    expect([crossing(3, b), crossing(3.01, b)]).toEqual([0, 2]);
+    const varied = thresholds(series(2, 4, 12), 8)[2]!;
+    expect(crossing(varied.one, varied)).toBe(0);
+    expect(crossing(varied.two, varied)).toBe(1);
+  });
+  it("keeps all example text and traces tied to the same pinned release", () => {
+    samples.forEach((s, i) => {
+      expect(s.manifest).toBe(manifest_hash);
+      expect(
+        textSegments(s.tokens)
+          .map((g) => g.text)
+          .join(""),
+      ).toBe(examples[i].text);
+      expect(s.text).toBe(examples[i].text);
+      expect(s.tokens[0].surprise).toBeNull();
+      expect(s.tokens.slice(1).every((t) => Number.isFinite(t.surprise) && t.surprise! >= 0)).toBe(true);
+    });
+    const shared = samples[0].tokens.findIndex((t) => t.text === ".");
+    expect(samples[0].tokens.slice(0, shared + 1)).toEqual(samples[1].tokens.slice(0, shared + 1));
+  });
+});

@@ -20,6 +20,12 @@ assert.match(html, /src="\/rewire\/assets\//, "Production entry must use the web
 for (const match of html.matchAll(/(?:src|href)="(\/rewire\/[^"?#]+)"/g)) {
   assert.ok(existsSync(resolve(dist, match[1].slice("/rewire/".length))), `Missing ${match[1]}`);
 }
+const reader = readFileSync(resolve(dist, "surprise/index.html"), "utf8");
+assert.match(reader, /<title>Token surprise/);
+for (const match of reader.matchAll(/(?:src|href)="(\/rewire\/[^"?#]+)"/g)) {
+  assert.ok(existsSync(resolve(dist, match[1].slice("/rewire/".length))), `Missing ${match[1]}`);
+}
+assert.ok(readdirSync(resolve(dist, "assets")).some(x => x.startsWith("score.worker-") && x.endsWith(".js")), "Missing surprise scorer");
 assert.ok(readdirSync(resolve(dist, "assets")).some(x => x.startsWith("worker-")), "Missing inference worker");
 assert.ok(readdirSync(resolve(dist, "assets")).some(x => x.startsWith("train.worker-")), "Missing training worker");
 assert.ok(!existsSync(resolve(dist, "recordings")), "Recorded responses must not ship");

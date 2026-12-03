@@ -1,0 +1,127 @@
+import { useState } from "react";
+import { createRoot } from "react-dom/client";
+import { Reader } from "./Reader";
+import { Custom } from "./Custom";
+import { examples, type Measurement } from "./data";
+import measurements from "./examples.json";
+import "./style.css";
+
+const samples: Measurement[] = measurements;
+const order = [2, 0, 1];
+const targets = ["Across", " porter", " apr"];
+
+function Method() {
+  return (
+    <section className="method" id="paper">
+      <h2>What the paper used</h2>
+      <p>
+        EM-LLM treats a spike as a possible start of a new episode. The authors tested several thresholds
+        and chose one per model in Appendix D.1.
+      </p>
+      <dl className="published">
+        <div>
+          <dt>Mean + 1σ</dt>
+          <dd>Mistral, Llama 3.1, Phi-3 and Phi-3.5</dd>
+        </div>
+        <div>
+          <dt>Mean + 2σ</dt>
+          <dd>Llama 3</dd>
+        </div>
+      </dl>
+      <p>
+        <strong>Experimental on Qwen.</strong> The paper reports no chosen threshold for Qwen3-0.6B. You
+        can compare both settings here.
+      </p>
+      <details>
+        <summary>How the scores are calculated</summary>
+        <p>
+          For each token, Qwen sees the text before it. If it gave the token probability <i>p</i>, its
+          surprise is <code>−ln(p)</code>, measured in nats. A 10% chance gives 2.30 nats. A 1% chance
+          gives 4.61. A dotted band means the value is unavailable. The first token has no score because
+          it has no preceding text.
+        </p>
+        <p>
+          The two thresholds are <code>mean + γ × σ</code>, with γ set to 1 or 2. Here σ is the sample
+          standard deviation of earlier scores. A token must strictly exceed the threshold to count. The
+          default window uses up to 16 previous scores and starts after two. The window control changes
+          both lines without rescoring the passage.
+        </p>
+        <p>
+          This is a token-by-token illustration of Equation 1. The released EM-LLM code updates its
+          threshold in chunks. Its{" "}
+          <a href="https://github.com/em-llm/EM-LLM-model/blob/edb2e4a6988c0c2a15637d380e81f04f1a1a531a/config/llama3.yaml#L26">
+            public Llama 3 configuration
+          </a>{" "}
+          sets γ to 1, while the published appendix reports 2. The table above follows the paper.
+        </p>
+        <p>
+          The bands show the initial signal. EM-LLM then refines boundaries using attention and retrieves
+          past episodes during generation. Those later stages are outside this experiment.
+        </p>
+        <p>
+          Scores come from Rewire’s 4-bit Qwen3-0.6B, with plain text and no chat prompt. The examples
+          were measured with the same browser engine. For long inputs, Qwen reads up to 512 tokens of
+          context and carries 256 across each restart. The threshold window continues across restarts.
+          Qwen’s tokenizer normalizes Unicode text to NFC. Token inspection uses a middle dot for a space
+          and ↵ for a line break. A character split across tokens shares a label, with one band column
+          per token.
+        </p>
+      </details>
+      <nav aria-label="Sources and related material">
+        <a href="https://arxiv.org/html/2407.09450#S3.SS2">Paper · Equation 1</a>
+        <a href="https://arxiv.org/html/2407.09450#A4.SS1">Appendix D.1</a>
+        <a href="https://em-llm.github.io/">Authors’ walkthrough</a>
+        <a href="https://github.com/em-llm/EM-LLM-model">EM-LLM code</a>
+        <a href="https://huggingface.co/carloslfu/Qwen3-0.6B-Rewire-4bit">Qwen weights</a>
+      </nav>
+    </section>
+  );
+}
+
+function App() {
+  const [choice, choose] = useState(2);
+  const custom = choice === -1;
+  return (
+    <>
+      <nav className="crumb" aria-label="Breadcrumb">
+        <a href="https://www.carlosgalarza.com/">Carlos Galarza</a>
+        <span>/</span>
+        <a href="/rewire">Rewire</a>
+      </nav>
+      <header>
+        <h1>Token surprise</h1>
+        <p>
+          Does a language model notice the same scene changes you do? See which tokens surprise Qwen and
+          where EM-LLM would flag a possible boundary.
+        </p>
+      </header>
+      <div className="choices" role="group" aria-label="Choose a passage">
+        {[...order, -1].map((i) => (
+          <button key={i} aria-pressed={choice === i} onClick={() => choose(i)}>
+            {i === -1 ? "Your text" : examples[i].name}
+          </button>
+        ))}
+      </div>
+      {!custom && (
+        <Reader
+          key={choice}
+          measurement={samples[choice]}
+          hint={examples[choice].hint}
+          source="Measured example"
+          initial={Math.max(
+            0,
+            samples[choice].tokens.findIndex((t) => t.text === targets[choice]),
+          )}
+        />
+      )}
+      <Custom shown={custom} />
+      <Method />
+      <footer>
+        <a href="https://www.carlosgalarza.com/">Carlos Galarza</a>
+        <a href="/rewire">Rewire model lab</a>
+      </footer>
+    </>
+  );
+}
+
+createRoot(document.getElementById("root")!).render(<App />);

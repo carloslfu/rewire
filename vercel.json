@@ -10,6 +10,7 @@
   "rewrites": [
     { "source": "/rewire", "destination": "/index.html" },
     { "source": "/rewire/", "destination": "/index.html" },
+    { "source": "/rewire/surprise", "destination": "/surprise/index.html" },
     { "source": "/rewire/:path+", "destination": "/:path+" }
   ],
   "headers": [
