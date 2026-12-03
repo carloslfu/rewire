@@ -1,5 +1,4 @@
-// The step card, change chips, composer, device line, path list and "What's real here".
-import { useState } from "react";
+// The step card, change chips, composer, device line and path list.
 import { applyChips, chipsWith, checkDevice, openStep, pauseDownload, send, setFocus, shippingSteps,
   stepAction, stepData, stopReply, useExperiment, canUseInChat } from "../state/actions.ts";
 import { store, useStore } from "../state/store.ts";
@@ -270,12 +269,4 @@ export function PathList() {
       <button type="button" className="btn" onClick={() => { stopReply(); store.set({ tiny: true, pathOpen: false, sheet: false }); }}>Open training</button>
     </div>
   </Modal>;
-}
-
-export function WhatsReal({ expanded = false }: { expanded?: boolean }) {
-  const [open, setOpen] = useState(expanded);
-  return <div className="whats-real">
-    {!expanded && <button type="button" className="linkish small" aria-expanded={open} onClick={() => setOpen(!open)}>{S.whatsReal}</button>}
-    {open && <ul className="whatsreal note">{S.whatsRealBody.map((x) => <li key={x}>{x}</li>)}</ul>}
-  </div>;
 }

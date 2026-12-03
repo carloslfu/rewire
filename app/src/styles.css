@@ -224,9 +224,12 @@ html:has(dialog[open]) { overflow: hidden; }
 .training-invitation p { color: var(--muted); font-size: 13px; margin-top: 4px; }
 .training-invitation .btn { flex-shrink: 0; }
 .about-intro { font-size: 20px; }
-.about-modal p + p { margin-top: 16px; }
-.whatsreal { padding-left: 18px; margin-top: 22px; }
-.whatsreal li { margin-bottom: 12px; }
+.about-modal h3 { margin: 20px 0 6px; }
+.about-modal p + p { margin-top: 10px; }
+.about-measurements { margin: 16px 0; border-block: 1px solid var(--line); }
+.about-measurements summary { padding: 10px 0; font-weight: 600; }
+.about-measurements p { margin-bottom: 10px; }
+.about-credits { font-size: 13px; color: var(--muted); }
 .inspect-selection { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 13px; margin-bottom: 12px; }
 .inspect-selection select { padding: 7px 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; max-width: 100%; }
 .inspector-navigation { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 -8px 22px; }
@@ -523,7 +526,7 @@ html:has(dialog[open]) { overflow: hidden; }
   .modal .btn, .modal .linkish, .modal .seg button, .modal summary, .follow-toggle, .token-navigation .btn, .token-navigation h3 .linkish { min-height: 44px; }
   .token-navigation .btn { min-width: 36px; }
   .scope-part-footer .linkish { font-size: 13px; }
-  .detail, .modal-intro, .whatsreal { overflow-wrap: anywhere; }
+  .detail, .modal-intro { overflow-wrap: anywhere; }
   .kv { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .kv dd { overflow-wrap: anywhere; }
   .geometry-choice { flex-wrap: wrap; }

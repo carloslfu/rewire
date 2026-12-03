@@ -10,14 +10,6 @@ export const S = {
   live: "Live",
   liveHint: "The model is running on this device.",
   howItWorks: "How it works",
-  whatsReal: "What's real here",
-  whatsRealBody: [
-    "Replies are generated on your device by the model you are using: Qwen3-0.6B in 4-bit form, or the tiny model you trained in Grow. Sample questions use the same real inference. Nothing you type leaves the device.",
-    "Controls alter the computation used for your prompt and reply. Attention head, MLP and layer controls change activations. Weight controls change effective weights for that run; restoring them recovers the original. Grow trains a separate tiny model with backpropagation.",
-    "Lighting shows each part's direct push toward a word, holding the final normalization's scale fixed. Parts that work through later layers can stay pale.",
-    "The model uses 4-bit weight quantization, which changes its predictions relative to the original 16-bit model. A small model and damaged versions of it can make confident mistakes.",
-    "A changed model can say false or offensive things. Every changed reply names its changes.",
-  ],
 
   // device check and download (section 5.1)
   checking: "Checking whether this device can run the model…",

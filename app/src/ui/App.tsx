@@ -4,7 +4,7 @@ import { applyChips, backToQwen, clearSamples, freshStart, onPieces, stepData, s
 import { store, useStore } from "../state/store.ts";
 import { S } from "../strings.ts";
 import { Conversation, FinishedReplies } from "./Conversation.tsx";
-import { Chips, Composer, PathList, StepCard, WhatsReal } from "./Panels.tsx";
+import { Chips, Composer, PathList, StepCard } from "./Panels.tsx";
 import { Inspector } from "./Inspector.tsx";
 import { Modal } from "./Modal.tsx";
 import { LabScope } from "./Lab.tsx";
@@ -120,12 +120,29 @@ export function App() {
       <PathList />
       <Inspector />
       <Modal open={about} onClose={() => setAbout(false)} title="About Rewire" className="about-modal">
-        <p className="about-intro">A real, small language model you can talk to, take apart and change.</p>
-        <p>Qwen3-0.6B runs in your browser. Ask your own questions and change its computation. Teach trains a small addition to its final MLP using your examples. Grow trains a separate tiny transformer from random weights, then lets you physically scramble or erase its learned weights.</p>
-        <p>This is a small model for exploring how AI works. It can give confident, incorrect answers.</p>
-        <p>Conversations and changes last for this visit. Nothing you type leaves this device.</p>
-        <p>Made by <a href="https://www.carlosgalarza.com">Carlos Galarza</a>. <a href="https://github.com/carloslfu/rewire" target="_blank" rel="noreferrer">Source code</a> is available under the MIT license.</p>
-        <WhatsReal expanded />
+        <p className="about-intro">I built Rewire’s inference engine from scratch so you can ask Qwen a question,
+          switch off one attention head, and watch it answer again.</p>
+        <h3>From prompt to reply</h3>
+        <p>I converted Qwen3-0.6B’s pretrained weights to a 4-bit format. Hugging Face’s tokenizer splits
+          your prompt into tokens, the pieces of text the model reads.</p>
+        <p>I wrote the engine in TypeScript and its GPU programs in WGSL. A browser worker runs them
+          through WebGPU to unpack the weights, compute all 28 layers, and score the possible next tokens.
+          The engine samples one and feeds it back in, reusing attention keys and values from earlier tokens.</p>
+        <h3>Try it in the lab</h3>
+        <p>In <strong>Dismantle</strong>, choose <strong>Replay answer</strong> to follow a token through
+          the layers that produced it. <strong>Teach</strong> adapts Qwen to your examples. <strong>Grow</strong> trains
+          a separate tiny model from random weights.</p>
+        <p className="note">Your prompts and experiments stay on your device for this visit.</p>
+        <details className="about-measurements">
+          <summary>What the visualizer measures</summary>
+          <p>In Push view, each color shows a part’s direct contribution to the selected token’s score,
+            with the final normalization scale held fixed. A faint part can still matter through later
+            layers. Replay uses values measured as the model wrote the reply.</p>
+          <p>Head and layer controls change activations. Weight edits change the values used for that run.
+            The 4-bit model can answer differently from the original, and changes can produce false or offensive replies.</p>
+        </details>
+        <p className="about-credits">Built by <a href="https://www.carlosgalarza.com">Carlos Galarza</a>.
+          {" "}<a href="https://github.com/carloslfu/rewire/tree/main/engine/src" target="_blank" rel="noreferrer">Read the engine source</a> (MIT).</p>
       </Modal>
     </>
   );
